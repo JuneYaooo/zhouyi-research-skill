@@ -95,7 +95,7 @@ agent 可以 clone 或使用本地目录，再把 Skill 安装到对应的 skill
 ### 方式二：手动安装
 
 ```bash
-cd /Users/june/code/github/zhouyi-research-skill
+cd zhouyi-research-skill
 bash install_as_skill.sh --target codex
 # 或
 bash install_as_skill.sh --target claude
