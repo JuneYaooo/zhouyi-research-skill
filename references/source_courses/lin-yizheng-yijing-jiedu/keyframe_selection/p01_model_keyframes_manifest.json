@@ -3,7 +3,7 @@
   "candidate_interval_seconds": 60,
   "candidate_count": 76,
   "selected_count": 10,
-  "selected_dir": "keyframes_model_selected/p01",
+  "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p01",
   "selected": [
     {
       "frame": "frame_0026.jpg",
@@ -14,7 +14,7 @@
         "六爻",
         "爻题"
       ],
-      "selected_path": "keyframes_model_selected/p01/frame_0026.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0026.jpg"
     },
     {
       "frame": "frame_0035.jpg",
@@ -26,7 +26,7 @@
         "上九",
         "爻位"
       ],
-      "selected_path": "keyframes_model_selected/p01/frame_0035.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0035.jpg"
     },
     {
       "frame": "frame_0043.jpg",
@@ -38,7 +38,7 @@
         "人",
         "地"
       ],
-      "selected_path": "keyframes_model_selected/p01/frame_0043.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0043.jpg"
     },
     {
       "frame": "frame_0048.jpg",
@@ -48,7 +48,7 @@
         "卦解",
         "板书完整"
       ],
-      "selected_path": "keyframes_model_selected/p01/frame_0048.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0048.jpg"
     },
     {
       "frame": "frame_0053.jpg",
@@ -59,7 +59,7 @@
         "四象",
         "推演"
       ],
-      "selected_path": "keyframes_model_selected/p01/frame_0053.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0053.jpg"
     },
     {
       "frame": "frame_0058.jpg",
@@ -70,7 +70,7 @@
         "六爻",
         "爻位"
       ],
-      "selected_path": "keyframes_model_selected/p01/frame_0058.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0058.jpg"
     },
     {
       "frame": "frame_0063.jpg",
@@ -80,7 +80,7 @@
         "册",
         "文本载体"
       ],
-      "selected_path": "keyframes_model_selected/p01/frame_0063.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0063.jpg"
     },
     {
       "frame": "frame_0065.jpg",
@@ -91,7 +91,7 @@
         "册",
         "象形"
       ],
-      "selected_path": "keyframes_model_selected/p01/frame_0065.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0065.jpg"
     },
     {
       "frame": "frame_0069.jpg",
@@ -102,7 +102,7 @@
         "帛书",
         "简帛"
       ],
-      "selected_path": "keyframes_model_selected/p01/frame_0069.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0069.jpg"
     },
     {
       "frame": "frame_0073.jpg",
@@ -113,7 +113,7 @@
         "卷轴",
         "书籍形态"
       ],
-      "selected_path": "keyframes_model_selected/p01/frame_0073.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0073.jpg"
     }
   ],
   "sheets": [

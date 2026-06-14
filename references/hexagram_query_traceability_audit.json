@@ -59,7 +59,7 @@
         {
           "lesson": "p01",
           "timestamp": "25:00",
-          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0026.jpg",
+          "image_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0026.jpg",
           "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p01_model_keyframes_manifest.json",
           "keywords": [
             "乾卦",
@@ -70,7 +70,7 @@
         {
           "lesson": "p01",
           "timestamp": "34:00",
-          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0035.jpg",
+          "image_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0035.jpg",
           "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p01_model_keyframes_manifest.json",
           "keywords": [
             "乾卦",
@@ -82,7 +82,7 @@
         {
           "lesson": "p03",
           "timestamp": "127:00",
-          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0128.jpg",
+          "image_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0128.jpg",
           "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p03_model_keyframes_manifest.json",
           "keywords": [
             "筮数",
@@ -149,7 +149,7 @@
         {
           "lesson": "p05",
           "timestamp": "00:00",
-          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0001.jpg",
+          "image_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0001.jpg",
           "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p05_model_keyframes_manifest.json",
           "keywords": [
             "成数",
@@ -160,7 +160,7 @@
         {
           "lesson": "p06",
           "timestamp": "49:00",
-          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0050.jpg",
+          "image_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0050.jpg",
           "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p06_model_keyframes_manifest.json",
           "keywords": [
             "八卦"
@@ -169,7 +169,7 @@
         {
           "lesson": "p10",
           "timestamp": "96:00",
-          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0097.jpg",
+          "image_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0097.jpg",
           "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p10_model_keyframes_manifest.json",
           "keywords": [
             "六爻",
@@ -1559,7 +1559,7 @@
         {
           "lesson": "p05",
           "timestamp": "00:00",
-          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0001.jpg",
+          "image_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0001.jpg",
           "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p05_model_keyframes_manifest.json",
           "keywords": [
             "成数",
@@ -1570,7 +1570,7 @@
         {
           "lesson": "p06",
           "timestamp": "49:00",
-          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0050.jpg",
+          "image_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0050.jpg",
           "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p06_model_keyframes_manifest.json",
           "keywords": [
             "八卦"
@@ -2702,7 +2702,7 @@
         {
           "lesson": "p05",
           "timestamp": "00:00",
-          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0001.jpg",
+          "image_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0001.jpg",
           "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p05_model_keyframes_manifest.json",
           "keywords": [
             "成数",
@@ -2713,7 +2713,7 @@
         {
           "lesson": "p06",
           "timestamp": "49:00",
-          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0050.jpg",
+          "image_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0050.jpg",
           "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p06_model_keyframes_manifest.json",
           "keywords": [
             "八卦"
@@ -2774,7 +2774,7 @@
         {
           "lesson": "p05",
           "timestamp": "00:00",
-          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0001.jpg",
+          "image_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0001.jpg",
           "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p05_model_keyframes_manifest.json",
           "keywords": [
             "成数",
@@ -2785,7 +2785,7 @@
         {
           "lesson": "p06",
           "timestamp": "49:00",
-          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0050.jpg",
+          "image_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0050.jpg",
           "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p06_model_keyframes_manifest.json",
           "keywords": [
             "八卦"
@@ -3050,7 +3050,7 @@
         {
           "lesson": "p06",
           "timestamp": "49:00",
-          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0050.jpg",
+          "image_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0050.jpg",
           "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p06_model_keyframes_manifest.json",
           "keywords": [
             "八卦"

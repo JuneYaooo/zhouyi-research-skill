@@ -3,7 +3,7 @@
   "candidate_interval_seconds": 60,
   "candidate_count": 86,
   "selected_count": 13,
-  "selected_dir": "keyframes_model_selected/p06",
+  "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p06",
   "selected": [
     {
       "frame": "frame_0021.jpg",
@@ -16,7 +16,7 @@
         "少阳",
         "少阴"
       ],
-      "selected_path": "keyframes_model_selected/p06/frame_0021.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0021.jpg"
     },
     {
       "frame": "frame_0027.jpg",
@@ -27,7 +27,7 @@
         "六七八九",
         "爻变"
       ],
-      "selected_path": "keyframes_model_selected/p06/frame_0027.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0027.jpg"
     },
     {
       "frame": "frame_0028.jpg",
@@ -37,7 +37,7 @@
         "爻变图表",
         "数字规律"
       ],
-      "selected_path": "keyframes_model_selected/p06/frame_0028.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0028.jpg"
     },
     {
       "frame": "frame_0034.jpg",
@@ -47,7 +47,7 @@
         "理象数占",
         "易学框架"
       ],
-      "selected_path": "keyframes_model_selected/p06/frame_0034.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0034.jpg"
     },
     {
       "frame": "frame_0042.jpg",
@@ -59,7 +59,7 @@
         "形而下",
         "道器"
       ],
-      "selected_path": "keyframes_model_selected/p06/frame_0042.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0042.jpg"
     },
     {
       "frame": "frame_0048.jpg",
@@ -69,7 +69,7 @@
         "大衍之数",
         "筮占流程"
       ],
-      "selected_path": "keyframes_model_selected/p06/frame_0048.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0048.jpg"
     },
     {
       "frame": "frame_0050.jpg",
@@ -78,7 +78,7 @@
       "keywords": [
         "八卦"
       ],
-      "selected_path": "keyframes_model_selected/p06/frame_0050.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0050.jpg"
     },
     {
       "frame": "frame_0053.jpg",
@@ -88,7 +88,7 @@
         "卦画",
         "筮数"
       ],
-      "selected_path": "keyframes_model_selected/p06/frame_0053.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0053.jpg"
     },
     {
       "frame": "frame_0060.jpg",
@@ -99,7 +99,7 @@
         "之卦",
         "变爻"
       ],
-      "selected_path": "keyframes_model_selected/p06/frame_0060.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0060.jpg"
     },
     {
       "frame": "frame_0064.jpg",
@@ -110,7 +110,7 @@
         "之卦",
         "变爻"
       ],
-      "selected_path": "keyframes_model_selected/p06/frame_0064.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0064.jpg"
     },
     {
       "frame": "frame_0072.jpg",
@@ -121,7 +121,7 @@
         "健",
         "顺"
       ],
-      "selected_path": "keyframes_model_selected/p06/frame_0072.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0072.jpg"
     },
     {
       "frame": "frame_0079.jpg",
@@ -135,7 +135,7 @@
         "正",
         "应"
       ],
-      "selected_path": "keyframes_model_selected/p06/frame_0079.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0079.jpg"
     },
     {
       "frame": "frame_0084.jpg",
@@ -145,7 +145,7 @@
         "爻位",
         "乘承比应"
       ],
-      "selected_path": "keyframes_model_selected/p06/frame_0084.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0084.jpg"
     }
   ],
   "sheets": [

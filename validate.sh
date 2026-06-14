@@ -19,7 +19,7 @@ assert sum(row["li_dingzuo"]["section_count"] for row in rows) == 580
 
 images = json.loads((root / "references/image_evidence_index.json").read_text())
 items = [item for lesson in images["lessons"] for item in lesson["selected"]]
-missing = [item["image_path"] for item in items if not (root / "references" / item["image_path"]).exists()]
+missing = [item["image_path"] for item in items if not (root / item["image_path"]).exists()]
 assert len(items) == 166, len(items)
 assert not missing, missing[:10]
 
@@ -55,6 +55,7 @@ forbidden_text = [
     quote + "package" + "_path" + quote,
     quote + "source" + "_package" + quote,
     "candidate" + "_path",
+    "keyframes_model" + "_selected",
 ]
 text_files = [
     p for p in root.rglob("*")
@@ -77,7 +78,9 @@ for rel in ["references/course_package.json", "references/evidence_map.json"]:
         if isinstance(value, dict):
             for key, item in value.items():
                 if key in {"path", "source"} and isinstance(item, str) and not item.startswith(("http://", "https://")):
-                    if not (root / "references" / item).exists():
+                    root_relative = root / item
+                    references_relative = root / "references" / item
+                    if not root_relative.exists() and not references_relative.exists():
                         missing_paths.add(item)
                 collect_paths(item)
         elif isinstance(value, list):

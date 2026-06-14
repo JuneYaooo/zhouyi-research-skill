@@ -3,7 +3,7 @@
   "candidate_interval_seconds": 60,
   "candidate_count": 145,
   "selected_count": 16,
-  "selected_dir": "keyframes_model_selected/p03",
+  "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p03",
   "selected": [
     {
       "frame": "frame_0011.jpg",
@@ -13,7 +13,7 @@
         "天地大德",
         "人"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0011.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0011.jpg"
     },
     {
       "frame": "frame_0023.jpg",
@@ -23,7 +23,7 @@
         "阴阳不测",
         "神"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0023.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0023.jpg"
     },
     {
       "frame": "frame_0039.jpg",
@@ -33,7 +33,7 @@
         "三才",
         "天地人"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0039.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0039.jpg"
     },
     {
       "frame": "frame_0041.jpg",
@@ -43,7 +43,7 @@
         "易",
         "日月"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0041.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0041.jpg"
     },
     {
       "frame": "frame_0047.jpg",
@@ -53,7 +53,7 @@
         "治乱",
         "一"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0047.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0047.jpg"
     },
     {
       "frame": "frame_0057.jpg",
@@ -63,7 +63,7 @@
         "卦",
         "画"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0057.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0057.jpg"
     },
     {
       "frame": "frame_0063.jpg",
@@ -73,7 +73,7 @@
         "上下卦",
         "内外卦"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0063.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0063.jpg"
     },
     {
       "frame": "frame_0069.jpg",
@@ -83,7 +83,7 @@
         "卦象关系",
         "图解"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0069.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0069.jpg"
     },
     {
       "frame": "frame_0078.jpg",
@@ -93,7 +93,7 @@
         "爻位",
         "六爻"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0078.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0078.jpg"
     },
     {
       "frame": "frame_0084.jpg",
@@ -103,7 +103,7 @@
         "阴爻",
         "爻名"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0084.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0084.jpg"
     },
     {
       "frame": "frame_0095.jpg",
@@ -114,7 +114,7 @@
         "七八九六",
         "老少阴阳"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0095.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0095.jpg"
     },
     {
       "frame": "frame_0116.jpg",
@@ -124,7 +124,7 @@
         "泥象固者",
         "推易"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0116.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0116.jpg"
     },
     {
       "frame": "frame_0128.jpg",
@@ -135,7 +135,7 @@
         "乾卦",
         "卦画"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0128.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0128.jpg"
     },
     {
       "frame": "frame_0139.jpg",
@@ -146,7 +146,7 @@
         "太极图形",
         "死活"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0139.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0139.jpg"
     },
     {
       "frame": "frame_0144.jpg",
@@ -157,7 +157,7 @@
         "虚实",
         "概念关系图"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0144.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0144.jpg"
     },
     {
       "frame": "frame_0145.jpg",
@@ -171,7 +171,7 @@
         "气",
         "象"
       ],
-      "selected_path": "keyframes_model_selected/p03/frame_0145.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0145.jpg"
     }
   ],
   "sheets": [

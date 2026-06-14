@@ -3,7 +3,7 @@
   "candidate_interval_seconds": 60,
   "candidate_count": 98,
   "selected_count": 14,
-  "selected_dir": "keyframes_model_selected/p08",
+  "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p08",
   "selected": [
     {
       "frame": "frame_0004.jpg",
@@ -14,7 +14,7 @@
         "本体",
         "Reality"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0004.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0004.jpg"
     },
     {
       "frame": "frame_0010.jpg",
@@ -25,7 +25,7 @@
         "Being",
         "上帝"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0010.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0010.jpg"
     },
     {
       "frame": "frame_0028.jpg",
@@ -36,7 +36,7 @@
         "A",
         "非A"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0028.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0028.jpg"
     },
     {
       "frame": "frame_0038.jpg",
@@ -46,7 +46,7 @@
         "卦画",
         "六爻"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0038.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0038.jpg"
     },
     {
       "frame": "frame_0048.jpg",
@@ -56,7 +56,7 @@
         "集合",
         "交集"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0048.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0048.jpg"
     },
     {
       "frame": "frame_0049.jpg",
@@ -66,7 +66,7 @@
         "集合",
         "逻辑"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0049.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0049.jpg"
     },
     {
       "frame": "frame_0058.jpg",
@@ -77,7 +77,7 @@
         "小人",
         "修养"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0058.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0058.jpg"
     },
     {
       "frame": "frame_0069.jpg",
@@ -88,7 +88,7 @@
         "实",
         "逻辑关系"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0069.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0069.jpg"
     },
     {
       "frame": "frame_0074.jpg",
@@ -99,7 +99,7 @@
         "信",
         "行"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0074.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0074.jpg"
     },
     {
       "frame": "frame_0084.jpg",
@@ -110,7 +110,7 @@
         "人",
         "图示"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0084.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0084.jpg"
     },
     {
       "frame": "frame_0088.jpg",
@@ -121,7 +121,7 @@
         "私欲",
         "心性"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0088.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0088.jpg"
     },
     {
       "frame": "frame_0095.jpg",
@@ -131,7 +131,7 @@
         "正",
         "全局板书"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0095.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0095.jpg"
     },
     {
       "frame": "frame_0097.jpg",
@@ -141,7 +141,7 @@
         "德",
         "诚"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0097.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0097.jpg"
     },
     {
       "frame": "frame_0098.jpg",
@@ -152,7 +152,7 @@
         "假",
         "正"
       ],
-      "selected_path": "keyframes_model_selected/p08/frame_0098.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0098.jpg"
     }
   ],
   "sheets": [

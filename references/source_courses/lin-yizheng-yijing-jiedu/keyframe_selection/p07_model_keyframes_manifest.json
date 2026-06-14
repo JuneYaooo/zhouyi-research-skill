@@ -3,7 +3,7 @@
   "candidate_interval_seconds": 60,
   "candidate_count": 81,
   "selected_count": 9,
-  "selected_dir": "keyframes_model_selected/p07",
+  "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p07",
   "selected": [
     {
       "frame": "frame_0018.jpg",
@@ -14,7 +14,7 @@
         "現象世界",
         "二元图式"
       ],
-      "selected_path": "keyframes_model_selected/p07/frame_0018.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0018.jpg"
     },
     {
       "frame": "frame_0027.jpg",
@@ -24,7 +24,7 @@
         "河图",
         "宇宙图式"
       ],
-      "selected_path": "keyframes_model_selected/p07/frame_0027.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0027.jpg"
     },
     {
       "frame": "frame_0035.jpg",
@@ -35,7 +35,7 @@
         "中庸",
         "易传"
       ],
-      "selected_path": "keyframes_model_selected/p07/frame_0035.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0035.jpg"
     },
     {
       "frame": "frame_0038.jpg",
@@ -45,7 +45,7 @@
         "哲学架构",
         "完整板书"
       ],
-      "selected_path": "keyframes_model_selected/p07/frame_0038.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0038.jpg"
     },
     {
       "frame": "frame_0043.jpg",
@@ -56,7 +56,7 @@
         "性",
         "命"
       ],
-      "selected_path": "keyframes_model_selected/p07/frame_0043.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0043.jpg"
     },
     {
       "frame": "frame_0047.jpg",
@@ -66,7 +66,7 @@
         "概念连线",
         "逻辑关系"
       ],
-      "selected_path": "keyframes_model_selected/p07/frame_0047.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0047.jpg"
     },
     {
       "frame": "frame_0056.jpg",
@@ -77,7 +77,7 @@
         "道",
         "概念关联图"
       ],
-      "selected_path": "keyframes_model_selected/p07/frame_0056.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0056.jpg"
     },
     {
       "frame": "frame_0072.jpg",
@@ -87,7 +87,7 @@
         "概念演化",
         "完整板书"
       ],
-      "selected_path": "keyframes_model_selected/p07/frame_0072.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0072.jpg"
     },
     {
       "frame": "frame_0076.jpg",
@@ -97,7 +97,7 @@
         "结构图示",
         "新板书"
       ],
-      "selected_path": "keyframes_model_selected/p07/frame_0076.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0076.jpg"
     }
   ],
   "sheets": [

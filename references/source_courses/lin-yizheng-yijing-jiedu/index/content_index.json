@@ -12613,7 +12613,7 @@
     {
       "lesson": "p01",
       "timestamp": "25:00",
-      "frame": "keyframes_model_selected/p01/frame_0026.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0026.jpg",
       "reason": "板书首次清晰展示乾卦六爻的结构与爻题（如初九等）",
       "keywords": [
         "乾卦",
@@ -12625,7 +12625,7 @@
     {
       "lesson": "p01",
       "timestamp": "34:00",
-      "frame": "keyframes_model_selected/p01/frame_0035.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0035.jpg",
       "reason": "完整且清晰地呈现乾卦六个爻的名称排列，无讲者遮挡",
       "keywords": [
         "乾卦",
@@ -12638,7 +12638,7 @@
     {
       "lesson": "p01",
       "timestamp": "42:00",
-      "frame": "keyframes_model_selected/p01/frame_0043.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0043.jpg",
       "reason": "讲者配合手势，明确标示出“天、人、地”三才结构与六爻的对应关系",
       "keywords": [
         "三才",
@@ -12651,7 +12651,7 @@
     {
       "lesson": "p01",
       "timestamp": "47:00",
-      "frame": "keyframes_model_selected/p01/frame_0048.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0048.jpg",
       "reason": "本阶段板书内容最丰富的画面，右侧补充了额外的卦解分析文字",
       "keywords": [
         "卦解",
@@ -12662,7 +12662,7 @@
     {
       "lesson": "p01",
       "timestamp": "52:00",
-      "frame": "keyframes_model_selected/p01/frame_0053.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0053.jpg",
       "reason": "板书右侧展示两仪生四象的推演过程",
       "keywords": [
         "两仪",
@@ -12674,7 +12674,7 @@
     {
       "lesson": "p01",
       "timestamp": "57:00",
-      "frame": "keyframes_model_selected/p01/frame_0058.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0058.jpg",
       "reason": "讲者在左侧板书六爻卦画并进行结构分组",
       "keywords": [
         "卦画",
@@ -12686,7 +12686,7 @@
     {
       "lesson": "p01",
       "timestamp": "62:00",
-      "frame": "keyframes_model_selected/p01/frame_0063.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0063.jpg",
       "reason": "板书新增“册”字，开始讲解《易经》的文本载体",
       "keywords": [
         "册",
@@ -12697,7 +12697,7 @@
     {
       "lesson": "p01",
       "timestamp": "64:00",
-      "frame": "keyframes_model_selected/p01/frame_0065.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0065.jpg",
       "reason": "讲者绘制多条竖线代表竹简（册）的形象",
       "keywords": [
         "竹简",
@@ -12709,7 +12709,7 @@
     {
       "lesson": "p01",
       "timestamp": "68:00",
-      "frame": "keyframes_model_selected/p01/frame_0069.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0069.jpg",
       "reason": "板书增加“卷”字，对比竹简与帛书等不同载体形态",
       "keywords": [
         "卷",
@@ -12721,7 +12721,7 @@
     {
       "lesson": "p01",
       "timestamp": "72:00",
-      "frame": "keyframes_model_selected/p01/frame_0073.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p01/frame_0073.jpg",
       "reason": "黑板呈现完整的“册”与“卷”展开状态的示意图形",
       "keywords": [
         "竹简",
@@ -12733,7 +12733,7 @@
     {
       "lesson": "p02",
       "timestamp": "13:00",
-      "frame": "keyframes_model_selected/p02/frame_0014.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0014.jpg",
       "reason": "板书展示阴阳爻、三才及八卦生成的演化过程",
       "keywords": [
         "阴阳",
@@ -12745,7 +12745,7 @@
     {
       "lesson": "p02",
       "timestamp": "19:00",
-      "frame": "keyframes_model_selected/p02/frame_0020.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0020.jpg",
       "reason": "PPT展示八卦卦名及对应的卦画特征取象歌",
       "keywords": [
         "八卦",
@@ -12757,7 +12757,7 @@
     {
       "lesson": "p02",
       "timestamp": "20:00",
-      "frame": "keyframes_model_selected/p02/frame_0021.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0021.jpg",
       "reason": "PPT展示京房易传的分宫卦象次序",
       "keywords": [
         "分宫",
@@ -12768,7 +12768,7 @@
     {
       "lesson": "p02",
       "timestamp": "22:00",
-      "frame": "keyframes_model_selected/p02/frame_0023.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0023.jpg",
       "reason": "PPT展示先天八卦与后天八卦的方位对比",
       "keywords": [
         "先天八卦",
@@ -12780,7 +12780,7 @@
     {
       "lesson": "p02",
       "timestamp": "27:00",
-      "frame": "keyframes_model_selected/p02/frame_0028.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0028.jpg",
       "reason": "板书详细讲解一卦六爻的结构及自下而上的爻位名称",
       "keywords": [
         "六爻",
@@ -12792,7 +12792,7 @@
     {
       "lesson": "p02",
       "timestamp": "35:00",
-      "frame": "keyframes_model_selected/p02/frame_0036.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0036.jpg",
       "reason": "PPT展示易经上下经六十四卦的次序歌诀",
       "keywords": [
         "上下经",
@@ -12804,7 +12804,7 @@
     {
       "lesson": "p02",
       "timestamp": "41:00",
-      "frame": "keyframes_model_selected/p02/frame_0042.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0042.jpg",
       "reason": "板书列出八卦及其对应的天地风雷水火山泽自然物象",
       "keywords": [
         "八卦",
@@ -12815,7 +12815,7 @@
     {
       "lesson": "p02",
       "timestamp": "42:00",
-      "frame": "keyframes_model_selected/p02/frame_0043.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0043.jpg",
       "reason": "PPT展示三代思想演变简述",
       "keywords": [
         "三代思想"
@@ -12825,7 +12825,7 @@
     {
       "lesson": "p02",
       "timestamp": "48:00",
-      "frame": "keyframes_model_selected/p02/frame_0049.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0049.jpg",
       "reason": "展示完整的黑板板书，包含神、理、气、先后本末、天道人事等易学哲学核心概念的框架。",
       "keywords": [
         "神",
@@ -12838,7 +12838,7 @@
     {
       "lesson": "p02",
       "timestamp": "74:00",
-      "frame": "keyframes_model_selected/p02/frame_0075.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0075.jpg",
       "reason": "切换至PPT讲义，引用《系辞传》明确解释《易经》的性质，是重要的文本证据。",
       "keywords": [
         "易经",
@@ -12850,7 +12850,7 @@
     {
       "lesson": "p02",
       "timestamp": "77:00",
-      "frame": "keyframes_model_selected/p02/frame_0078.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0078.jpg",
       "reason": "讲者在黑板上补充新的关键人物“胡适”，提示新的学术观点或背景引入。",
       "keywords": [
         "胡适"
@@ -12860,7 +12860,7 @@
     {
       "lesson": "p03",
       "timestamp": "10:00",
-      "frame": "keyframes_model_selected/p03/frame_0011.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0011.jpg",
       "reason": "完整展示“天地大德”与“人”关系的初期板书。",
       "keywords": [
         "天地大德",
@@ -12871,7 +12871,7 @@
     {
       "lesson": "p03",
       "timestamp": "22:00",
-      "frame": "keyframes_model_selected/p03/frame_0023.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0023.jpg",
       "reason": "黑板右侧新增“阴阳不测”相关经传内容板书。",
       "keywords": [
         "阴阳不测",
@@ -12882,7 +12882,7 @@
     {
       "lesson": "p03",
       "timestamp": "38:00",
-      "frame": "keyframes_model_selected/p03/frame_0039.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0039.jpg",
       "reason": "清晰呈现“天”、“地”、“人”三才互动关系的架构图。",
       "keywords": [
         "三才",
@@ -12893,7 +12893,7 @@
     {
       "lesson": "p03",
       "timestamp": "40:00",
-      "frame": "keyframes_model_selected/p03/frame_0041.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0041.jpg",
       "reason": "板书在三才图旁补充了“易”与“日月”的关系解析。",
       "keywords": [
         "易",
@@ -12904,7 +12904,7 @@
     {
       "lesson": "p03",
       "timestamp": "46:00",
-      "frame": "keyframes_model_selected/p03/frame_0047.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0047.jpg",
       "reason": "开始新的板书节点，写下“治”、“一”、“乱”等概念。",
       "keywords": [
         "治乱",
@@ -12915,7 +12915,7 @@
     {
       "lesson": "p03",
       "timestamp": "56:00",
-      "frame": "keyframes_model_selected/p03/frame_0057.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0057.jpg",
       "reason": "板书开始讲解卦与画的基本概念",
       "keywords": [
         "卦",
@@ -12926,7 +12926,7 @@
     {
       "lesson": "p03",
       "timestamp": "62:00",
-      "frame": "keyframes_model_selected/p03/frame_0063.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0063.jpg",
       "reason": "板书明确标示出六十四卦的上下卦（内外卦）结构",
       "keywords": [
         "上下卦",
@@ -12937,7 +12937,7 @@
     {
       "lesson": "p03",
       "timestamp": "68:00",
-      "frame": "keyframes_model_selected/p03/frame_0069.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0069.jpg",
       "reason": "板书绘制图解以说明卦象之间的推演或关联结构",
       "keywords": [
         "卦象关系",
@@ -12948,7 +12948,7 @@
     {
       "lesson": "p03",
       "timestamp": "77:00",
-      "frame": "keyframes_model_selected/p03/frame_0078.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0078.jpg",
       "reason": "板书在一卦旁边完整标示出从下到上的六个爻位",
       "keywords": [
         "爻位",
@@ -12959,7 +12959,7 @@
     {
       "lesson": "p03",
       "timestamp": "83:00",
-      "frame": "keyframes_model_selected/p03/frame_0084.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0084.jpg",
       "reason": "板书详细列出了阴爻在各爻位的命名规则（如初六、六二等）",
       "keywords": [
         "阴爻",
@@ -12970,7 +12970,7 @@
     {
       "lesson": "p03",
       "timestamp": "94:00",
-      "frame": "keyframes_model_selected/p03/frame_0095.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0095.jpg",
       "reason": "板书完整总结了筮占中的七、八、九、六之数及其对应的老少阴阳属性",
       "keywords": [
         "筮占之数",
@@ -12982,7 +12982,7 @@
     {
       "lesson": "p03",
       "timestamp": "115:00",
-      "frame": "keyframes_model_selected/p03/frame_0116.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0116.jpg",
       "reason": "板书出现“泥象固者”、“推易”等易学相关概念，画面清晰无遮挡。",
       "keywords": [
         "泥象固者",
@@ -12993,7 +12993,7 @@
     {
       "lesson": "p03",
       "timestamp": "127:00",
-      "frame": "keyframes_model_selected/p03/frame_0128.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0128.jpg",
       "reason": "板书新增“筮数”字样及六爻卦（乾卦）图形，讲者正指点讲解卦画。",
       "keywords": [
         "筮数",
@@ -13005,7 +13005,7 @@
     {
       "lesson": "p03",
       "timestamp": "138:00",
-      "frame": "keyframes_model_selected/p03/frame_0139.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0139.jpg",
       "reason": "板书大幅扩充，绘制了包含阴阳概念的图形，并列出“理气象数”、“死活”等重要范畴。",
       "keywords": [
         "理气象数",
@@ -13017,7 +13017,7 @@
     {
       "lesson": "p03",
       "timestamp": "143:00",
-      "frame": "keyframes_model_selected/p03/frame_0144.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0144.jpg",
       "reason": "原板书被擦除，演进为全新的概念推演关系图，包含“体”、“用”、“虚”、“实”等核心哲学概念。",
       "keywords": [
         "体用",
@@ -13029,7 +13029,7 @@
     {
       "lesson": "p03",
       "timestamp": "144:00",
-      "frame": "keyframes_model_selected/p03/frame_0145.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p03/frame_0145.jpg",
       "reason": "展示了黑板上关于太极、阴阳、三才等易经概念的图形和板书。",
       "keywords": [
         "太极",
@@ -13044,7 +13044,7 @@
     {
       "lesson": "p04",
       "timestamp": "05:00",
-      "frame": "keyframes_model_selected/p04/frame_0006.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0006.jpg",
       "reason": "板书初步呈现《易经》经传结构与“十翼”概念",
       "keywords": [
         "经传结构",
@@ -13056,7 +13056,7 @@
     {
       "lesson": "p04",
       "timestamp": "13:00",
-      "frame": "keyframes_model_selected/p04/frame_0014.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0014.jpg",
       "reason": "完整列出“十翼”的具体构成（彖、象、繫辭等）",
       "keywords": [
         "十翼篇目",
@@ -13069,7 +13069,7 @@
     {
       "lesson": "p04",
       "timestamp": "23:00",
-      "frame": "keyframes_model_selected/p04/frame_0024.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0024.jpg",
       "reason": "板书画出六爻，并标示对应的“三才”（天、人、地）位置",
       "keywords": [
         "六爻",
@@ -13081,7 +13081,7 @@
     {
       "lesson": "p04",
       "timestamp": "35:00",
-      "frame": "keyframes_model_selected/p04/frame_0036.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0036.jpg",
       "reason": "在“三才”图式基础上增加“理”、“事”等进一步的卦理分析",
       "keywords": [
         "三才",
@@ -13094,7 +13094,7 @@
     {
       "lesson": "p04",
       "timestamp": "47:00",
-      "frame": "keyframes_model_selected/p04/frame_0048.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0048.jpg",
       "reason": "开始新的板书主题，涉及“鬼神”、“陰陽”、“變化”等概念",
       "keywords": [
         "鬼神",
@@ -13106,7 +13106,7 @@
     {
       "lesson": "p04",
       "timestamp": "63:00",
-      "frame": "keyframes_model_selected/p04/frame_0064.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0064.jpg",
       "reason": "板书首次出现完整的六爻卦画，作为讲解基础图形",
       "keywords": [
         "卦画",
@@ -13117,7 +13117,7 @@
     {
       "lesson": "p04",
       "timestamp": "69:00",
-      "frame": "keyframes_model_selected/p04/frame_0070.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0070.jpg",
       "reason": "板书新增卦爻位置标注，出现“初”、“上”等爻位专有名词",
       "keywords": [
         "爻位",
@@ -13129,7 +13129,7 @@
     {
       "lesson": "p04",
       "timestamp": "76:00",
-      "frame": "keyframes_model_selected/p04/frame_0077.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0077.jpg",
       "reason": "板书新增变卦相关概念，出现“变”字及指示线条，讲解爻变",
       "keywords": [
         "变卦",
@@ -13141,7 +13141,7 @@
     {
       "lesson": "p04",
       "timestamp": "80:00",
-      "frame": "keyframes_model_selected/p04/frame_0081.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0081.jpg",
       "reason": "板书新增“正”、“反”等字样，引入卦象之间正反关系的概念",
       "keywords": [
         "正反卦",
@@ -13153,7 +13153,7 @@
     {
       "lesson": "p04",
       "timestamp": "82:00",
-      "frame": "keyframes_model_selected/p04/frame_0083.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0083.jpg",
       "reason": "板书新增对卦画结构的线条标注，用于区分和讲解上下卦（内外卦）",
       "keywords": [
         "卦象结构",
@@ -13165,7 +13165,7 @@
     {
       "lesson": "p05",
       "timestamp": "00:00",
-      "frame": "keyframes_model_selected/p05/frame_0001.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0001.jpg",
       "reason": "展示初始关于易卦成数规律的详细文字板书",
       "keywords": [
         "成数",
@@ -13177,7 +13177,7 @@
     {
       "lesson": "p05",
       "timestamp": "14:00",
-      "frame": "keyframes_model_selected/p05/frame_0015.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0015.jpg",
       "reason": "黑板中间新增完整的五行与方位对应图解",
       "keywords": [
         "五行",
@@ -13189,7 +13189,7 @@
     {
       "lesson": "p05",
       "timestamp": "24:00",
-      "frame": "keyframes_model_selected/p05/frame_0025.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0025.jpg",
       "reason": "黑板中右侧开始引入“和”、“同”等新的概念板书",
       "keywords": [
         "和",
@@ -13201,7 +13201,7 @@
     {
       "lesson": "p05",
       "timestamp": "31:00",
-      "frame": "keyframes_model_selected/p05/frame_0032.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0032.jpg",
       "reason": "关于“和”、“同”、“独”的核心概念板书框架书写完整",
       "keywords": [
         "和同",
@@ -13213,7 +13213,7 @@
     {
       "lesson": "p05",
       "timestamp": "36:00",
-      "frame": "keyframes_model_selected/p05/frame_0037.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0037.jpg",
       "reason": "黑板右侧开始大面积书写长段的解释性经传文本",
       "keywords": [
         "长文本",
@@ -13225,7 +13225,7 @@
     {
       "lesson": "p05",
       "timestamp": "41:00",
-      "frame": "keyframes_model_selected/p05/frame_0042.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0042.jpg",
       "reason": "长文本板书完成，且讲者对关键语句进行了圈画标记",
       "keywords": [
         "圈注",
@@ -13237,7 +13237,7 @@
     {
       "lesson": "p05",
       "timestamp": "46:00",
-      "frame": "keyframes_model_selected/p05/frame_0047.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0047.jpg",
       "reason": "展现本节课最终包含丰富连线关系与标记的全局完整板书",
       "keywords": [
         "综合板书",
@@ -13249,7 +13249,7 @@
     {
       "lesson": "p05",
       "timestamp": "55:00",
-      "frame": "keyframes_model_selected/p05/frame_0056.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0056.jpg",
       "reason": "讲者指示黑板中部大段文字板书，展示当前讲解的核心文本",
       "keywords": [
         "文字板书",
@@ -13260,7 +13260,7 @@
     {
       "lesson": "p05",
       "timestamp": "65:00",
-      "frame": "keyframes_model_selected/p05/frame_0066.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0066.jpg",
       "reason": "讲者移至黑板最右侧指示特定板书内容，展示黑板不同区域的布局",
       "keywords": [
         "文字板书",
@@ -13271,7 +13271,7 @@
     {
       "lesson": "p05",
       "timestamp": "72:00",
-      "frame": "keyframes_model_selected/p05/frame_0073.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0073.jpg",
       "reason": "黑板左侧出现清晰的“2^3=8”数学公式，用以解释八卦的生成原理，为关键知识点",
       "keywords": [
         "八卦生成",
@@ -13283,7 +13283,7 @@
     {
       "lesson": "p05",
       "timestamp": "78:00",
-      "frame": "keyframes_model_selected/p05/frame_0079.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0079.jpg",
       "reason": "讲者指示黑板左侧的“A→B→C”逻辑推演链条图示，解释事物的发展变化规律",
       "keywords": [
         "逻辑推演",
@@ -13295,7 +13295,7 @@
     {
       "lesson": "p05",
       "timestamp": "89:00",
-      "frame": "keyframes_model_selected/p05/frame_0090.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0090.jpg",
       "reason": "讲者指示黑板右侧的一个圆形图示，用于辅助讲解特定的循环或整体概念",
       "keywords": [
         "圆形图示",
@@ -13306,7 +13306,7 @@
     {
       "lesson": "p06",
       "timestamp": "20:00",
-      "frame": "keyframes_model_selected/p06/frame_0021.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0021.jpg",
       "reason": "完整展示“老阴、少阳、少阴、老阳”四象及其对应符号的初始板书",
       "keywords": [
         "四象",
@@ -13320,7 +13320,7 @@
     {
       "lesson": "p06",
       "timestamp": "26:00",
-      "frame": "keyframes_model_selected/p06/frame_0027.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0027.jpg",
       "reason": "在四象基础上补充了筮占对应的数字（6、7、8、9）及变爻规则",
       "keywords": [
         "占筮数字",
@@ -13332,7 +13332,7 @@
     {
       "lesson": "p06",
       "timestamp": "27:00",
-      "frame": "keyframes_model_selected/p06/frame_0028.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0028.jpg",
       "reason": "展示了与阴阳爻变化及数字规律相关的阶梯状图表",
       "keywords": [
         "爻变图表",
@@ -13343,7 +13343,7 @@
     {
       "lesson": "p06",
       "timestamp": "33:00",
-      "frame": "keyframes_model_selected/p06/frame_0034.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0034.jpg",
       "reason": "完整绘制了易学核心的“理、象、数、占”四维度三角框架图",
       "keywords": [
         "理象数占",
@@ -13354,7 +13354,7 @@
     {
       "lesson": "p06",
       "timestamp": "41:00",
-      "frame": "keyframes_model_selected/p06/frame_0042.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0042.jpg",
       "reason": "详细呈现了包含“道”、“太极”、“气”、“形”、“器”等概念的宇宙生成论板书",
       "keywords": [
         "太极",
@@ -13367,7 +13367,7 @@
     {
       "lesson": "p06",
       "timestamp": "47:00",
-      "frame": "keyframes_model_selected/p06/frame_0048.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0048.jpg",
       "reason": "开始书写并讲解筮法中关键的“大衍之数”概念",
       "keywords": [
         "大衍之数",
@@ -13378,7 +13378,7 @@
     {
       "lesson": "p06",
       "timestamp": "49:00",
-      "frame": "keyframes_model_selected/p06/frame_0050.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0050.jpg",
       "reason": "板书列出八卦的名称（乾、坤、震、巽、坎、离、艮、兑）。",
       "keywords": [
         "八卦"
@@ -13388,7 +13388,7 @@
     {
       "lesson": "p06",
       "timestamp": "52:00",
-      "frame": "keyframes_model_selected/p06/frame_0053.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0053.jpg",
       "reason": "板书画出六爻卦画，并在一旁标出6、7、8、9四个筮占数字。",
       "keywords": [
         "卦画",
@@ -13399,7 +13399,7 @@
     {
       "lesson": "p06",
       "timestamp": "59:00",
-      "frame": "keyframes_model_selected/p06/frame_0060.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0060.jpg",
       "reason": "板书详细展示由“本卦”通过变爻（9变8）推演至“之卦”的过程。",
       "keywords": [
         "本卦",
@@ -13411,7 +13411,7 @@
     {
       "lesson": "p06",
       "timestamp": "63:00",
-      "frame": "keyframes_model_selected/p06/frame_0064.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0064.jpg",
       "reason": "进一步完善了本卦与之卦的图示，增加了另一爻的变动（6变7）。",
       "keywords": [
         "本卦",
@@ -13423,7 +13423,7 @@
     {
       "lesson": "p06",
       "timestamp": "71:00",
-      "frame": "keyframes_model_selected/p06/frame_0072.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0072.jpg",
       "reason": "板书中新增了“健”、“顺”等用于描述卦德的重要概念。",
       "keywords": [
         "卦德",
@@ -13435,7 +13435,7 @@
     {
       "lesson": "p06",
       "timestamp": "78:00",
-      "frame": "keyframes_model_selected/p06/frame_0079.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0079.jpg",
       "reason": "板书开始在卦画旁标注“时”、“位”、“中”、“正”、“应”等核心的爻位分析术语。",
       "keywords": [
         "爻位",
@@ -13450,7 +13450,7 @@
     {
       "lesson": "p06",
       "timestamp": "83:00",
-      "frame": "keyframes_model_selected/p06/frame_0084.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p06/frame_0084.jpg",
       "reason": "讲者未遮挡，完整展示了包含本卦、之卦、筮数以及详细爻位关系（乘、承、比、应）的综合性板书。",
       "keywords": [
         "爻位",
@@ -13461,7 +13461,7 @@
     {
       "lesson": "p07",
       "timestamp": "17:00",
-      "frame": "keyframes_model_selected/p07/frame_0018.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0018.jpg",
       "reason": "板书清晰展现出“本體世界”与“現象世界”的核心二元对立及居间图式。",
       "keywords": [
         "本體世界",
@@ -13473,7 +13473,7 @@
     {
       "lesson": "p07",
       "timestamp": "26:00",
-      "frame": "keyframes_model_selected/p07/frame_0027.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0027.jpg",
       "reason": "左侧板书补充了“河图”等概念，整体宇宙图式更加复杂且完整。",
       "keywords": [
         "河图",
@@ -13484,7 +13484,7 @@
     {
       "lesson": "p07",
       "timestamp": "34:00",
-      "frame": "keyframes_model_selected/p07/frame_0035.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0035.jpg",
       "reason": "讲者在黑板右侧新增并列出了儒家核心经典《大学》、《中庸》、《易传》。",
       "keywords": [
         "大学",
@@ -13496,7 +13496,7 @@
     {
       "lesson": "p07",
       "timestamp": "37:00",
-      "frame": "keyframes_model_selected/p07/frame_0038.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0038.jpg",
       "reason": "第一阶段板书内容达到最饱满状态，呈现了连接多个核心概念的完整哲学架构图。",
       "keywords": [
         "哲学架构",
@@ -13507,7 +13507,7 @@
     {
       "lesson": "p07",
       "timestamp": "42:00",
-      "frame": "keyframes_model_selected/p07/frame_0043.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0043.jpg",
       "reason": "清空黑板后开启新篇章，板书出现包含“理”、“性”、“命”概念的全新关系图式。",
       "keywords": [
         "理",
@@ -13519,7 +13519,7 @@
     {
       "lesson": "p07",
       "timestamp": "46:00",
-      "frame": "keyframes_model_selected/p07/frame_0047.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0047.jpg",
       "reason": "关于“理、性、命”的图式进一步完善，清晰展示了各概念之间的逻辑连线与层级关系。",
       "keywords": [
         "概念连线",
@@ -13530,7 +13530,7 @@
     {
       "lesson": "p07",
       "timestamp": "55:00",
-      "frame": "keyframes_model_selected/p07/frame_0056.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0056.jpg",
       "reason": "板书逐渐丰富，讲者指点说明“道”、“阴阳”等核心概念的复杂关联图示",
       "keywords": [
         "阴阳",
@@ -13542,7 +13542,7 @@
     {
       "lesson": "p07",
       "timestamp": "71:00",
-      "frame": "keyframes_model_selected/p07/frame_0072.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0072.jpg",
       "reason": "呈现擦除前最完整、密集的易学概念演化板书全貌",
       "keywords": [
         "概念演化",
@@ -13553,7 +13553,7 @@
     {
       "lesson": "p07",
       "timestamp": "75:00",
-      "frame": "keyframes_model_selected/p07/frame_0076.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p07/frame_0076.jpg",
       "reason": "黑板被大面积擦除，开始绘制全新的三角结构图示，教学内容发生重大转换",
       "keywords": [
         "结构图示",
@@ -13564,7 +13564,7 @@
     {
       "lesson": "p08",
       "timestamp": "03:00",
-      "frame": "keyframes_model_selected/p08/frame_0004.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0004.jpg",
       "reason": "板书初步呈现“现象”与“本体”的哲学框架图示",
       "keywords": [
         "现象",
@@ -13576,7 +13576,7 @@
     {
       "lesson": "p08",
       "timestamp": "09:00",
-      "frame": "keyframes_model_selected/p08/frame_0010.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0010.jpg",
       "reason": "板书图示补充完整，增加了“beings”、“Being”与“上帝”等概念节点",
       "keywords": [
         "beings",
@@ -13588,7 +13588,7 @@
     {
       "lesson": "p08",
       "timestamp": "27:00",
-      "frame": "keyframes_model_selected/p08/frame_0028.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0028.jpg",
       "reason": "板书左下方新增了带有“A”与“非A”的逻辑关系方阵图",
       "keywords": [
         "逻辑方阵",
@@ -13600,7 +13600,7 @@
     {
       "lesson": "p08",
       "timestamp": "37:00",
-      "frame": "keyframes_model_selected/p08/frame_0038.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0038.jpg",
       "reason": "板书左侧画出了易经的核心元素——完整的六爻卦画",
       "keywords": [
         "卦画",
@@ -13611,7 +13611,7 @@
     {
       "lesson": "p08",
       "timestamp": "47:00",
-      "frame": "keyframes_model_selected/p08/frame_0048.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0048.jpg",
       "reason": "黑板内容发生大幅度更换，开始引入“集合”与“交集”的概念进行讲解",
       "keywords": [
         "集合",
@@ -13622,7 +13622,7 @@
     {
       "lesson": "p08",
       "timestamp": "48:00",
-      "frame": "keyframes_model_selected/p08/frame_0049.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0049.jpg",
       "reason": "展示前一阶段逻辑集合相关的板书残留，作为新内容的背景起始",
       "keywords": [
         "集合",
@@ -13633,7 +13633,7 @@
     {
       "lesson": "p08",
       "timestamp": "57:00",
-      "frame": "keyframes_model_selected/p08/frame_0058.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0058.jpg",
       "reason": "黑板右侧开始出现并完成了大量关于'君子'、'小人'修养相关的新板书",
       "keywords": [
         "君子",
@@ -13645,7 +13645,7 @@
     {
       "lesson": "p08",
       "timestamp": "68:00",
-      "frame": "keyframes_model_selected/p08/frame_0069.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0069.jpg",
       "reason": "板书增加了'名'与'实'之间的逻辑关系连线与注解",
       "keywords": [
         "名",
@@ -13657,7 +13657,7 @@
     {
       "lesson": "p08",
       "timestamp": "73:00",
-      "frame": "keyframes_model_selected/p08/frame_0074.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0074.jpg",
       "reason": "黑板中间偏下补充了'诚'、'信'、'行'等核心修身概念，板书群进一步完整",
       "keywords": [
         "诚",
@@ -13669,7 +13669,7 @@
     {
       "lesson": "p08",
       "timestamp": "83:00",
-      "frame": "keyframes_model_selected/p08/frame_0084.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0084.jpg",
       "reason": "讲者在黑板右侧绘制了包含'天'、'人'概念的新图示",
       "keywords": [
         "天",
@@ -13681,7 +13681,7 @@
     {
       "lesson": "p08",
       "timestamp": "87:00",
-      "frame": "keyframes_model_selected/p08/frame_0088.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0088.jpg",
       "reason": "右侧图示细化，标注了'情'、'私欲'等与心性修养相关的具体内容",
       "keywords": [
         "情",
@@ -13693,7 +13693,7 @@
     {
       "lesson": "p08",
       "timestamp": "94:00",
-      "frame": "keyframes_model_selected/p08/frame_0095.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0095.jpg",
       "reason": "黑板整体板书最为丰富完整，右下角进一步补充了'正'等概念",
       "keywords": [
         "正",
@@ -13704,7 +13704,7 @@
     {
       "lesson": "p08",
       "timestamp": "96:00",
-      "frame": "keyframes_model_selected/p08/frame_0097.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0097.jpg",
       "reason": "黑板上有关于‘德’、‘诚’等概念的板书，虽然部分被讲者遮挡，但可见核心术语。",
       "keywords": [
         "德",
@@ -13715,7 +13715,7 @@
     {
       "lesson": "p08",
       "timestamp": "97:00",
-      "frame": "keyframes_model_selected/p08/frame_0098.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p08/frame_0098.jpg",
       "reason": "黑板上有关于‘真’、‘假’、‘正’等概念的板书，展示了道德或逻辑概念的讨论。",
       "keywords": [
         "真",
@@ -13727,7 +13727,7 @@
     {
       "lesson": "p09",
       "timestamp": "11:00",
-      "frame": "keyframes_model_selected/p09/frame_0012.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0012.jpg",
       "reason": "第一阶段板书初步成型，讲解“生”、“正”与“造化”等基础概念",
       "keywords": [
         "生",
@@ -13739,7 +13739,7 @@
     {
       "lesson": "p09",
       "timestamp": "21:00",
-      "frame": "keyframes_model_selected/p09/frame_0022.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0022.jpg",
       "reason": "第一阶段板书完整呈现，展示天、地、人三才及性情心命等概念的复杂关系图",
       "keywords": [
         "天道",
@@ -13753,7 +13753,7 @@
     {
       "lesson": "p09",
       "timestamp": "30:00",
-      "frame": "keyframes_model_selected/p09/frame_0031.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0031.jpg",
       "reason": "清屏后开启新板块，板书《系辞》核心命题“一阴一阳之谓道”",
       "keywords": [
         "易",
@@ -13765,7 +13765,7 @@
     {
       "lesson": "p09",
       "timestamp": "34:00",
-      "frame": "keyframes_model_selected/p09/frame_0035.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0035.jpg",
       "reason": "在“道”的基础上，板书扩展出“形而上”、“形而下”及“器”的概念层级划分",
       "keywords": [
         "形而上",
@@ -13777,7 +13777,7 @@
     {
       "lesson": "p09",
       "timestamp": "42:00",
-      "frame": "keyframes_model_selected/p09/frame_0043.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0043.jpg",
       "reason": "板书体系进一步丰富，左侧加入“先天”、“后天”，右侧补充“体”、“用”的分析维度",
       "keywords": [
         "先天",
@@ -13790,7 +13790,7 @@
     {
       "lesson": "p09",
       "timestamp": "47:00",
-      "frame": "keyframes_model_selected/p09/frame_0048.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0048.jpg",
       "reason": "第二阶段复杂概念结构图最终完成，并加入了“世间”、“出世间”等概念，展现完整的易学哲学框架",
       "keywords": [
         "世间",
@@ -13802,7 +13802,7 @@
     {
       "lesson": "p09",
       "timestamp": "54:00",
-      "frame": "keyframes_model_selected/p09/frame_0055.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0055.jpg",
       "reason": "展示最初的板书，涉及世界观、神、创造等易经的哲学背景概念。",
       "keywords": [
         "世界观",
@@ -13814,7 +13814,7 @@
     {
       "lesson": "p09",
       "timestamp": "65:00",
-      "frame": "keyframes_model_selected/p09/frame_0066.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0066.jpg",
       "reason": "板书更新为完整的单卦及六爻结构，标示了内外卦以及天人地三才。",
       "keywords": [
         "卦画",
@@ -13827,7 +13827,7 @@
     {
       "lesson": "p09",
       "timestamp": "71:00",
-      "frame": "keyframes_model_selected/p09/frame_0072.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0072.jpg",
       "reason": "在六爻结构旁补充了分析爻位关系的重要术语，如中、正、乘、承、比、应。",
       "keywords": [
         "爻位",
@@ -13839,7 +13839,7 @@
     {
       "lesson": "p09",
       "timestamp": "77:00",
-      "frame": "keyframes_model_selected/p09/frame_0078.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0078.jpg",
       "reason": "板书增加了易经的占断辞层级，如吉、凶、悔、吝、无咎。",
       "keywords": [
         "吉凶悔吝",
@@ -13851,7 +13851,7 @@
     {
       "lesson": "p09",
       "timestamp": "83:00",
-      "frame": "keyframes_model_selected/p09/frame_0084.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0084.jpg",
       "reason": "讲者在黑板右侧开始绘制新的方形结构图，用于讲解其他维度的易理关系。",
       "keywords": [
         "结构图",
@@ -13862,7 +13862,7 @@
     {
       "lesson": "p09",
       "timestamp": "88:00",
-      "frame": "keyframes_model_selected/p09/frame_0089.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0089.jpg",
       "reason": "右侧结构图和相关文字进一步丰富，展示综合的分析框架。",
       "keywords": [
         "分析框架",
@@ -13873,7 +13873,7 @@
     {
       "lesson": "p09",
       "timestamp": "92:00",
-      "frame": "keyframes_model_selected/p09/frame_0093.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0093.jpg",
       "reason": "该阶段板书的最终完整状态，包含了六爻结构、爻位关系、占断辞及补充图解的所有内容，讲者未遮挡。",
       "keywords": [
         "板书全貌",
@@ -13884,7 +13884,7 @@
     {
       "lesson": "p10",
       "timestamp": "02:00",
-      "frame": "keyframes_model_selected/p10/frame_0003.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0003.jpg",
       "reason": "建立基础的“筮-卦-爻”流程及“元亨利贞”等核心概念。",
       "keywords": [
         "筮",
@@ -13897,7 +13897,7 @@
     {
       "lesson": "p10",
       "timestamp": "07:00",
-      "frame": "keyframes_model_selected/p10/frame_0008.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0008.jpg",
       "reason": "板书增加“经”与“传”的结构关系及连线，展示经传架构。",
       "keywords": [
         "经",
@@ -13909,7 +13909,7 @@
     {
       "lesson": "p10",
       "timestamp": "13:00",
-      "frame": "keyframes_model_selected/p10/frame_0014.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0014.jpg",
       "reason": "补充“十翼”、“彖”、“象”、“辞”等《易传》细节内容。",
       "keywords": [
         "十翼",
@@ -13922,7 +13922,7 @@
     {
       "lesson": "p10",
       "timestamp": "19:00",
-      "frame": "keyframes_model_selected/p10/frame_0020.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0020.jpg",
       "reason": "讲者在黑板右侧完成圆形示意图的绘制。",
       "keywords": [
         "示意图",
@@ -13933,7 +13933,7 @@
     {
       "lesson": "p10",
       "timestamp": "26:00",
-      "frame": "keyframes_model_selected/p10/frame_0027.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0027.jpg",
       "reason": "增加方形与圆形的“象数”图解结构，丰富理论框架。",
       "keywords": [
         "象数",
@@ -13944,7 +13944,7 @@
     {
       "lesson": "p10",
       "timestamp": "32:00",
-      "frame": "keyframes_model_selected/p10/frame_0033.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0033.jpg",
       "reason": "板书列出《易经》的四大应用：“言”、“动”、“制器”、“卜筮”。",
       "keywords": [
         "言",
@@ -13957,7 +13957,7 @@
     {
       "lesson": "p10",
       "timestamp": "37:00",
-      "frame": "keyframes_model_selected/p10/frame_0038.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0038.jpg",
       "reason": "右侧进一步补充“神”与“大衍之数”等相关概念。",
       "keywords": [
         "神",
@@ -13968,7 +13968,7 @@
     {
       "lesson": "p10",
       "timestamp": "42:00",
-      "frame": "keyframes_model_selected/p10/frame_0043.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0043.jpg",
       "reason": "在黑板最左侧补充内容，呈现擦除前最完整、信息量最大的板书全貌。",
       "keywords": [
         "板书全景",
@@ -13979,7 +13979,7 @@
     {
       "lesson": "p10",
       "timestamp": "49:00",
-      "frame": "keyframes_model_selected/p10/frame_0050.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0050.jpg",
       "reason": "讲者指引讲解左侧'天人地'与思想、意志等对应关系的板书",
       "keywords": [
         "天人地",
@@ -13991,7 +13991,7 @@
     {
       "lesson": "p10",
       "timestamp": "63:00",
-      "frame": "keyframes_model_selected/p10/frame_0064.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0064.jpg",
       "reason": "讲者指示中间板书，清晰展示六爻爻位与三才的对应结构",
       "keywords": [
         "爻位",
@@ -14003,7 +14003,7 @@
     {
       "lesson": "p10",
       "timestamp": "71:00",
-      "frame": "keyframes_model_selected/p10/frame_0072.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0072.jpg",
       "reason": "讲者指向黑板右侧，讲解相关的图示与文字",
       "keywords": [
         "图示",
@@ -14014,7 +14014,7 @@
     {
       "lesson": "p10",
       "timestamp": "95:00",
-      "frame": "keyframes_model_selected/p10/frame_0096.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0096.jpg",
       "reason": "讲者位于边缘，完整呈现满版板书全局，涵盖爻位、三才等核心概念",
       "keywords": [
         "板书全景",
@@ -14026,7 +14026,7 @@
     {
       "lesson": "p10",
       "timestamp": "96:00",
-      "frame": "keyframes_model_selected/p10/frame_0097.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0097.jpg",
       "reason": "黑板上展示了完整的六爻卦画及乾坤等卦解板书，讲者无明显遮挡，信息丰富。",
       "keywords": [
         "六爻",
@@ -14039,7 +14039,7 @@
     {
       "lesson": "p11",
       "timestamp": "11:00",
-      "frame": "keyframes_model_selected/p11/frame_0012.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p11/frame_0012.jpg",
       "reason": "开始板书，出现上下、位、始、终等基本概念",
       "keywords": [
         "上下",
@@ -14051,7 +14051,7 @@
     {
       "lesson": "p11",
       "timestamp": "15:00",
-      "frame": "keyframes_model_selected/p11/frame_0016.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p11/frame_0016.jpg",
       "reason": "详细标出六爻位置（初、二、三、四、五、上）及得位概念",
       "keywords": [
         "爻位",
@@ -14063,7 +14063,7 @@
     {
       "lesson": "p11",
       "timestamp": "23:00",
-      "frame": "keyframes_model_selected/p11/frame_0024.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p11/frame_0024.jpg",
       "reason": "板书增加相应、失位等卦爻关系分析",
       "keywords": [
         "相应",
@@ -14075,7 +14075,7 @@
     {
       "lesson": "p11",
       "timestamp": "30:00",
-      "frame": "keyframes_model_selected/p11/frame_0031.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p11/frame_0031.jpg",
       "reason": "明确列出三才（天、人、地）与爻位的对应关系",
       "keywords": [
         "三才",
@@ -14086,7 +14086,7 @@
     {
       "lesson": "p11",
       "timestamp": "40:00",
-      "frame": "keyframes_model_selected/p11/frame_0041.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p11/frame_0041.jpg",
       "reason": "擦除前第一部分板书的最完整状态，包含所有卦爻位图解",
       "keywords": [
         "综合图解",
@@ -14097,7 +14097,7 @@
     {
       "lesson": "p11",
       "timestamp": "45:00",
-      "frame": "keyframes_model_selected/p11/frame_0046.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p11/frame_0046.jpg",
       "reason": "擦黑板后开始新主题，板书乾卦与龙的意象",
       "keywords": [
         "乾卦",
@@ -14108,7 +14108,7 @@
     {
       "lesson": "p11",
       "timestamp": "47:00",
-      "frame": "keyframes_model_selected/p11/frame_0048.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p11/frame_0048.jpg",
       "reason": "进一步展开乾卦，画出卦画并讲解",
       "keywords": [
         "乾卦",
@@ -14120,7 +14120,7 @@
     {
       "lesson": "p11",
       "timestamp": "50:00",
-      "frame": "keyframes_model_selected/p11/frame_0051.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p11/frame_0051.jpg",
       "reason": "完整展示易经六爻位结构与天地人三才对应的核心板书图解",
       "keywords": [
         "六爻",
@@ -14133,7 +14133,7 @@
     {
       "lesson": "p11",
       "timestamp": "93:00",
-      "frame": "keyframes_model_selected/p11/frame_0094.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p11/frame_0094.jpg",
       "reason": "讲者在板书左下方新增补充了关于“进退”等动态变化的文字说明",
       "keywords": [
         "进退"
@@ -14143,7 +14143,7 @@
     {
       "lesson": "p12",
       "timestamp": "07:00",
-      "frame": "keyframes_model_selected/p12/frame_0008.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0008.jpg",
       "reason": "板书呈现了易学的基本概念架构，包括“易”的三义（变易、简易、不易）以及“理象数”三大要素。",
       "keywords": [
         "易",
@@ -14155,7 +14155,7 @@
     {
       "lesson": "p12",
       "timestamp": "12:00",
-      "frame": "keyframes_model_selected/p12/frame_0013.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0013.jpg",
       "reason": "在原有基础上增加了更详细的衍生概念，板书左侧第一板块关于易的定义与组成内容基本完整。",
       "keywords": [
         "理象数",
@@ -14167,7 +14167,7 @@
     {
       "lesson": "p12",
       "timestamp": "20:00",
-      "frame": "keyframes_model_selected/p12/frame_0021.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0021.jpg",
       "reason": "开始绘制“天”与“人”关系的结构图，引入“命”与“性”等核心哲学概念，是新的重要知识点。",
       "keywords": [
         "天人关系",
@@ -14179,7 +14179,7 @@
     {
       "lesson": "p12",
       "timestamp": "24:00",
-      "frame": "keyframes_model_selected/p12/frame_0025.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0025.jpg",
       "reason": "左侧“天-人-物”的哲学架构图板书完整清晰，展示了理、气、命、性、情等概念的层级与推演关系。",
       "keywords": [
         "天人物",
@@ -14191,7 +14191,7 @@
     {
       "lesson": "p12",
       "timestamp": "31:00",
-      "frame": "keyframes_model_selected/p12/frame_0032.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0032.jpg",
       "reason": "板书右侧出现了易经核心概念“乾”卦的四德“元亨利贞”，并配以循环图示解释其周期对应关系，此阶段全板信息量最丰富。",
       "keywords": [
         "乾卦",
@@ -14203,7 +14203,7 @@
     {
       "lesson": "p12",
       "timestamp": "47:00",
-      "frame": "keyframes_model_selected/p12/frame_0048.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0048.jpg",
       "reason": "黑板清空后开启全新主题，讲者开始板书“时”与“位”，这是易经六爻解卦的两个最核心维度。",
       "keywords": [
         "时",
@@ -14215,7 +14215,7 @@
     {
       "lesson": "p12",
       "timestamp": "58:00",
-      "frame": "keyframes_model_selected/p12/frame_0059.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0059.jpg",
       "reason": "板书呈现“时”、“位”、“守得住”等核心概念",
       "keywords": [
         "时",
@@ -14227,7 +14227,7 @@
     {
       "lesson": "p12",
       "timestamp": "67:00",
-      "frame": "keyframes_model_selected/p12/frame_0068.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0068.jpg",
       "reason": "右侧开始绘制复杂的概念关系箭头图",
       "keywords": [
         "关系图",
@@ -14238,7 +14238,7 @@
     {
       "lesson": "p12",
       "timestamp": "75:00",
-      "frame": "keyframes_model_selected/p12/frame_0076.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0076.jpg",
       "reason": "左侧补充了“太极”、“两仪”、“四象”等宇宙观概念",
       "keywords": [
         "太极",
@@ -14250,7 +14250,7 @@
     {
       "lesson": "p12",
       "timestamp": "84:00",
-      "frame": "keyframes_model_selected/p12/frame_0085.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0085.jpg",
       "reason": "左上角补充了“乾健”概念",
       "keywords": [
         "乾健"
@@ -14260,7 +14260,7 @@
     {
       "lesson": "p12",
       "timestamp": "90:00",
-      "frame": "keyframes_model_selected/p12/frame_0091.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0091.jpg",
       "reason": "左上角补充“失道凶”，右侧关系图进一步完善",
       "keywords": [
         "失道",
@@ -14271,7 +14271,7 @@
     {
       "lesson": "p12",
       "timestamp": "93:00",
-      "frame": "keyframes_model_selected/p12/frame_0094.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0094.jpg",
       "reason": "右侧绘制了完整的六爻卦画",
       "keywords": [
         "卦画",
@@ -14282,7 +14282,7 @@
     {
       "lesson": "p13",
       "timestamp": "27:00",
-      "frame": "keyframes_model_selected/p13/frame_0028.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0028.jpg",
       "reason": "板书初始成型，出现核心概念字眼",
       "keywords": [
         "辨",
@@ -14294,7 +14294,7 @@
     {
       "lesson": "p13",
       "timestamp": "31:00",
-      "frame": "keyframes_model_selected/p13/frame_0032.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0032.jpg",
       "reason": "画出六爻卦画，并标注天地等三才概念",
       "keywords": [
         "卦画",
@@ -14306,7 +14306,7 @@
     {
       "lesson": "p13",
       "timestamp": "37:00",
-      "frame": "keyframes_model_selected/p13/frame_0038.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0038.jpg",
       "reason": "卦画旁补充完整的爻位及相关概念连线图",
       "keywords": [
         "爻位",
@@ -14318,7 +14318,7 @@
     {
       "lesson": "p13",
       "timestamp": "43:00",
-      "frame": "keyframes_model_selected/p13/frame_0044.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0044.jpg",
       "reason": "使用红笔在卦画上标注特定结构，内容发生显著增加",
       "keywords": [
         "卦象分析",
@@ -14329,7 +14329,7 @@
     {
       "lesson": "p13",
       "timestamp": "47:00",
-      "frame": "keyframes_model_selected/p13/frame_0048.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0048.jpg",
       "reason": "黑板左侧补充关于“爻”的定义板书，为当前最完整画面",
       "keywords": [
         "爻",
@@ -14340,7 +14340,7 @@
     {
       "lesson": "p13",
       "timestamp": "50:00",
-      "frame": "keyframes_model_selected/p13/frame_0051.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0051.jpg",
       "reason": "板书展示了代表三才的‘天、人、地’与卦爻位置的对应关系。",
       "keywords": [
         "三才",
@@ -14351,7 +14351,7 @@
     {
       "lesson": "p13",
       "timestamp": "65:00",
-      "frame": "keyframes_model_selected/p13/frame_0066.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0066.jpg",
       "reason": "板书出现了‘太极生两仪，两仪生四象，四象生八卦’的经典易传语句及阴阳分支图雏形。",
       "keywords": [
         "太极",
@@ -14363,7 +14363,7 @@
     {
       "lesson": "p13",
       "timestamp": "70:00",
-      "frame": "keyframes_model_selected/p13/frame_0071.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0071.jpg",
       "reason": "完成了包含太极圆圈及阴阳不断分化的树状结构图解。",
       "keywords": [
         "太极图",
@@ -14374,7 +14374,7 @@
     {
       "lesson": "p13",
       "timestamp": "77:00",
-      "frame": "keyframes_model_selected/p13/frame_0078.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0078.jpg",
       "reason": "板书系统地列出了‘理、气、象、数、占’等核心易学概念及其关联体系。",
       "keywords": [
         "理气象数",
@@ -14385,7 +14385,7 @@
     {
       "lesson": "p13",
       "timestamp": "89:00",
-      "frame": "keyframes_model_selected/p13/frame_0090.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0090.jpg",
       "reason": "在黑板右侧新增了一个代表循环或整体易理的大圆圈图解。",
       "keywords": [
         "循环图解",
@@ -14396,7 +14396,7 @@
     {
       "lesson": "p13",
       "timestamp": "94:00",
-      "frame": "keyframes_model_selected/p13/frame_0095.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0095.jpg",
       "reason": "展示了本节课最完整的黑板板书，包含所有概念的综合关联与复杂图解。",
       "keywords": [
         "综合图解",
@@ -14407,7 +14407,7 @@
     {
       "lesson": "p13",
       "timestamp": "96:00",
-      "frame": "keyframes_model_selected/p13/frame_0097.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0097.jpg",
       "reason": "黑板上有关于'中'、'道'、'天地'等概念的板书，讲者在讲解，板书清晰度较高。",
       "keywords": [
         "中",
@@ -14420,7 +14420,7 @@
     {
       "lesson": "p13",
       "timestamp": "97:00",
-      "frame": "keyframes_model_selected/p13/frame_0098.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0098.jpg",
       "reason": "相比上一帧，黑板左侧新增了'大健'等板书，板书内容有变化且较为清晰。",
       "keywords": [
         "大健",
@@ -14433,7 +14433,7 @@
     {
       "lesson": "p14",
       "timestamp": "17:00",
-      "frame": "keyframes_model_selected/p14/frame_0018.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0018.jpg",
       "reason": "讲者开始进行实质性板书，出现“人”、“文”、“春”、“仁”等基础概念",
       "keywords": [
         "人文",
@@ -14445,7 +14445,7 @@
     {
       "lesson": "p14",
       "timestamp": "24:00",
-      "frame": "keyframes_model_selected/p14/frame_0025.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0025.jpg",
       "reason": "板书内容扩展，明确画出三才“天、地、人”架构及包含“极”字的圆圈",
       "keywords": [
         "天地人",
@@ -14457,7 +14457,7 @@
     {
       "lesson": "p14",
       "timestamp": "27:00",
-      "frame": "keyframes_model_selected/p14/frame_0028.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0028.jpg",
       "reason": "左侧黑板出现《系辞传》重要命题“生生之谓易”的清晰板书",
       "keywords": [
         "生生之谓易",
@@ -14468,7 +14468,7 @@
     {
       "lesson": "p14",
       "timestamp": "31:00",
-      "frame": "keyframes_model_selected/p14/frame_0032.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0032.jpg",
       "reason": "板书逻辑进一步完善，通过箭头将“生生之谓易”、“易”、“神”等概念建立结构性联系",
       "keywords": [
         "生生之谓易",
@@ -14481,7 +14481,7 @@
     {
       "lesson": "p14",
       "timestamp": "42:00",
-      "frame": "keyframes_model_selected/p14/frame_0043.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0043.jpg",
       "reason": "展示了高度完整的全景板书，系统整合了“生生之谓易”、三才架构与“元亨利贞”、“春夏秋冬”的对应关系",
       "keywords": [
         "元亨利贞",
@@ -14494,7 +14494,7 @@
     {
       "lesson": "p14",
       "timestamp": "47:00",
-      "frame": "keyframes_model_selected/p14/frame_0048.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0048.jpg",
       "reason": "黑板最右侧新增了疑似太极图或卦气图的圆形图示，提供了新的视觉证据",
       "keywords": [
         "圆形图示",
@@ -14506,7 +14506,7 @@
     {
       "lesson": "p14",
       "timestamp": "50:00",
-      "frame": "keyframes_model_selected/p14/frame_0051.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0051.jpg",
       "reason": "展现全景板书，包含乾元、正体等核心概念，讲者未遮挡",
       "keywords": [
         "乾元",
@@ -14518,7 +14518,7 @@
     {
       "lesson": "p14",
       "timestamp": "66:00",
-      "frame": "keyframes_model_selected/p14/frame_0067.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0067.jpg",
       "reason": "镜头右移，展现太极、两仪、四象、八卦的宇宙生成论板书",
       "keywords": [
         "太极",
@@ -14531,7 +14531,7 @@
     {
       "lesson": "p14",
       "timestamp": "76:00",
-      "frame": "keyframes_model_selected/p14/frame_0077.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0077.jpg",
       "reason": "讲者在左侧板书‘正体’下方新增圆形图示并进行讲解",
       "keywords": [
         "板书新增",
@@ -14543,7 +14543,7 @@
     {
       "lesson": "p14",
       "timestamp": "91:00",
-      "frame": "keyframes_model_selected/p14/frame_0092.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0092.jpg",
       "reason": "镜头拉近左侧板书，清晰展示‘明大’、‘正体’及新增图示的细节",
       "keywords": [
         "明大",
@@ -14555,7 +14555,7 @@
     {
       "lesson": "p14",
       "timestamp": "96:00",
-      "frame": "keyframes_model_selected/p14/frame_0097.jpg",
+      "frame": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0097.jpg",
       "reason": "展示了太极图和相关的板书，内容丰富，是《易经》课程的核心概念图示。",
       "keywords": [
         "太极图",

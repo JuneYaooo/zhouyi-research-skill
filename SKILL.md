@@ -39,7 +39,7 @@ Active role(s): Mentor.
 14. `references/source_courses/lin-yizheng-yijing-jiedu/index/evidence_path_guide.md`, `content_index.md`, and `distillation_quality_audit.md` for lesson evidence paths, searchable inventory, and known gaps.
 15. `references/source_courses/lin-yizheng-yijing-jiedu/deep_distillation/linyizheng_deep_distillation.md` for the module map, concept index, evidence snippets, and hexagram connections.
 16. `references/source_courses/lin-yizheng-yijing-jiedu/analysis/lesson_notes/` and `transcripts/` for 14 lecture notes and ASR transcript JSON.
-17. `references/source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/`, `keyframes_model_selected/`, and `visual_analysis_filtered/` for packaged image manifests, selected images, and broader text-only visual analysis. Candidate frames and frame sheets are not included in this runtime package.
+17. `references/source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/`, `assets/keyframes/lin-yizheng-yijing-jiedu/`, and `visual_analysis_filtered/` for packaged image manifests, selected images, and broader text-only visual analysis. Candidate frames and frame sheets are not included in this runtime package.
 18. `references/source_courses/lin-yizheng-yijing-jiedu/documents/official_slide_material_index.md` for official OCW material file IDs, manual download staging paths, and slide/page indexing status.
 19. `references/course_digest.md`, `lesson_index.json`, `course_package.json`, `study_paths.md`, and `evidence_map.json` for package overview, lesson sequencing, structured lookup, learning routes, and evidence inventory.
 

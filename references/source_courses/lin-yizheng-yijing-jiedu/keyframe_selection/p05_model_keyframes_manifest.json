@@ -3,7 +3,7 @@
   "candidate_interval_seconds": 60,
   "candidate_count": 96,
   "selected_count": 12,
-  "selected_dir": "keyframes_model_selected/p05",
+  "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p05",
   "selected": [
     {
       "frame": "frame_0001.jpg",
@@ -14,7 +14,7 @@
         "坤",
         "震坎艮"
       ],
-      "selected_path": "keyframes_model_selected/p05/frame_0001.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0001.jpg"
     },
     {
       "frame": "frame_0015.jpg",
@@ -25,7 +25,7 @@
         "方位图",
         "图解"
       ],
-      "selected_path": "keyframes_model_selected/p05/frame_0015.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0015.jpg"
     },
     {
       "frame": "frame_0025.jpg",
@@ -36,7 +36,7 @@
         "同",
         "新概念"
       ],
-      "selected_path": "keyframes_model_selected/p05/frame_0025.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0025.jpg"
     },
     {
       "frame": "frame_0032.jpg",
@@ -47,7 +47,7 @@
         "独",
         "概念框架"
       ],
-      "selected_path": "keyframes_model_selected/p05/frame_0032.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0032.jpg"
     },
     {
       "frame": "frame_0037.jpg",
@@ -58,7 +58,7 @@
         "经传",
         "解释"
       ],
-      "selected_path": "keyframes_model_selected/p05/frame_0037.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0037.jpg"
     },
     {
       "frame": "frame_0042.jpg",
@@ -69,7 +69,7 @@
         "重点分析",
         "完整文本"
       ],
-      "selected_path": "keyframes_model_selected/p05/frame_0042.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0042.jpg"
     },
     {
       "frame": "frame_0047.jpg",
@@ -80,7 +80,7 @@
         "连线",
         "关系标记"
       ],
-      "selected_path": "keyframes_model_selected/p05/frame_0047.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0047.jpg"
     },
     {
       "frame": "frame_0056.jpg",
@@ -90,7 +90,7 @@
         "文字板书",
         "文本讲解"
       ],
-      "selected_path": "keyframes_model_selected/p05/frame_0056.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0056.jpg"
     },
     {
       "frame": "frame_0066.jpg",
@@ -100,7 +100,7 @@
         "文字板书",
         "右侧内容"
       ],
-      "selected_path": "keyframes_model_selected/p05/frame_0066.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0066.jpg"
     },
     {
       "frame": "frame_0073.jpg",
@@ -111,7 +111,7 @@
         "数学公式",
         "阴阳"
       ],
-      "selected_path": "keyframes_model_selected/p05/frame_0073.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0073.jpg"
     },
     {
       "frame": "frame_0079.jpg",
@@ -122,7 +122,7 @@
         "发展变化",
         "图示"
       ],
-      "selected_path": "keyframes_model_selected/p05/frame_0079.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0079.jpg"
     },
     {
       "frame": "frame_0090.jpg",
@@ -132,7 +132,7 @@
         "圆形图示",
         "概念讲解"
       ],
-      "selected_path": "keyframes_model_selected/p05/frame_0090.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p05/frame_0090.jpg"
     }
   ],
   "sheets": [

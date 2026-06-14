@@ -3,7 +3,7 @@
   "candidate_interval_seconds": 60,
   "candidate_count": 93,
   "selected_count": 13,
-  "selected_dir": "keyframes_model_selected/p09",
+  "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p09",
   "selected": [
     {
       "frame": "frame_0012.jpg",
@@ -14,7 +14,7 @@
         "正",
         "造化"
       ],
-      "selected_path": "keyframes_model_selected/p09/frame_0012.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0012.jpg"
     },
     {
       "frame": "frame_0022.jpg",
@@ -27,7 +27,7 @@
         "性",
         "情"
       ],
-      "selected_path": "keyframes_model_selected/p09/frame_0022.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0022.jpg"
     },
     {
       "frame": "frame_0031.jpg",
@@ -38,7 +38,7 @@
         "一阴一阳",
         "道"
       ],
-      "selected_path": "keyframes_model_selected/p09/frame_0031.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0031.jpg"
     },
     {
       "frame": "frame_0035.jpg",
@@ -49,7 +49,7 @@
         "形而下",
         "器"
       ],
-      "selected_path": "keyframes_model_selected/p09/frame_0035.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0035.jpg"
     },
     {
       "frame": "frame_0043.jpg",
@@ -61,7 +61,7 @@
         "体",
         "用"
       ],
-      "selected_path": "keyframes_model_selected/p09/frame_0043.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0043.jpg"
     },
     {
       "frame": "frame_0048.jpg",
@@ -72,7 +72,7 @@
         "出世间",
         "概念结构"
       ],
-      "selected_path": "keyframes_model_selected/p09/frame_0048.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0048.jpg"
     },
     {
       "frame": "frame_0055.jpg",
@@ -83,7 +83,7 @@
         "第一原理",
         "哲学背景"
       ],
-      "selected_path": "keyframes_model_selected/p09/frame_0055.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0055.jpg"
     },
     {
       "frame": "frame_0066.jpg",
@@ -95,7 +95,7 @@
         "外卦",
         "三才"
       ],
-      "selected_path": "keyframes_model_selected/p09/frame_0066.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0066.jpg"
     },
     {
       "frame": "frame_0072.jpg",
@@ -106,7 +106,7 @@
         "中正",
         "乘承比应"
       ],
-      "selected_path": "keyframes_model_selected/p09/frame_0072.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0072.jpg"
     },
     {
       "frame": "frame_0078.jpg",
@@ -117,7 +117,7 @@
         "无咎",
         "占断辞"
       ],
-      "selected_path": "keyframes_model_selected/p09/frame_0078.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0078.jpg"
     },
     {
       "frame": "frame_0084.jpg",
@@ -127,7 +127,7 @@
         "结构图",
         "易理关系"
       ],
-      "selected_path": "keyframes_model_selected/p09/frame_0084.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0084.jpg"
     },
     {
       "frame": "frame_0089.jpg",
@@ -137,7 +137,7 @@
         "分析框架",
         "综合应用"
       ],
-      "selected_path": "keyframes_model_selected/p09/frame_0089.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0089.jpg"
     },
     {
       "frame": "frame_0093.jpg",
@@ -147,7 +147,7 @@
         "板书全貌",
         "综合总结"
       ],
-      "selected_path": "keyframes_model_selected/p09/frame_0093.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p09/frame_0093.jpg"
     }
   ],
   "sheets": [

@@ -3,7 +3,7 @@
   "candidate_interval_seconds": 60,
   "candidate_count": 97,
   "selected_count": 13,
-  "selected_dir": "keyframes_model_selected/p10",
+  "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p10",
   "selected": [
     {
       "frame": "frame_0003.jpg",
@@ -15,7 +15,7 @@
         "爻",
         "元亨利贞"
       ],
-      "selected_path": "keyframes_model_selected/p10/frame_0003.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0003.jpg"
     },
     {
       "frame": "frame_0008.jpg",
@@ -26,7 +26,7 @@
         "传",
         "结构"
       ],
-      "selected_path": "keyframes_model_selected/p10/frame_0008.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0008.jpg"
     },
     {
       "frame": "frame_0014.jpg",
@@ -38,7 +38,7 @@
         "象",
         "辞"
       ],
-      "selected_path": "keyframes_model_selected/p10/frame_0014.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0014.jpg"
     },
     {
       "frame": "frame_0020.jpg",
@@ -48,7 +48,7 @@
         "示意图",
         "圆图"
       ],
-      "selected_path": "keyframes_model_selected/p10/frame_0020.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0020.jpg"
     },
     {
       "frame": "frame_0027.jpg",
@@ -58,7 +58,7 @@
         "象数",
         "方圆图解"
       ],
-      "selected_path": "keyframes_model_selected/p10/frame_0027.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0027.jpg"
     },
     {
       "frame": "frame_0033.jpg",
@@ -70,7 +70,7 @@
         "制器",
         "卜筮"
       ],
-      "selected_path": "keyframes_model_selected/p10/frame_0033.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0033.jpg"
     },
     {
       "frame": "frame_0038.jpg",
@@ -80,7 +80,7 @@
         "神",
         "大衍之数"
       ],
-      "selected_path": "keyframes_model_selected/p10/frame_0038.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0038.jpg"
     },
     {
       "frame": "frame_0043.jpg",
@@ -90,7 +90,7 @@
         "板书全景",
         "知"
       ],
-      "selected_path": "keyframes_model_selected/p10/frame_0043.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0043.jpg"
     },
     {
       "frame": "frame_0050.jpg",
@@ -101,7 +101,7 @@
         "三才",
         "思想"
       ],
-      "selected_path": "keyframes_model_selected/p10/frame_0050.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0050.jpg"
     },
     {
       "frame": "frame_0064.jpg",
@@ -112,7 +112,7 @@
         "三才",
         "六爻"
       ],
-      "selected_path": "keyframes_model_selected/p10/frame_0064.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0064.jpg"
     },
     {
       "frame": "frame_0072.jpg",
@@ -122,7 +122,7 @@
         "图示",
         "板书"
       ],
-      "selected_path": "keyframes_model_selected/p10/frame_0072.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0072.jpg"
     },
     {
       "frame": "frame_0096.jpg",
@@ -133,7 +133,7 @@
         "爻位",
         "三才"
       ],
-      "selected_path": "keyframes_model_selected/p10/frame_0096.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0096.jpg"
     },
     {
       "frame": "frame_0097.jpg",
@@ -145,7 +145,7 @@
         "坤卦",
         "卦解"
       ],
-      "selected_path": "keyframes_model_selected/p10/frame_0097.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p10/frame_0097.jpg"
     }
   ],
   "sheets": [

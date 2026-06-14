@@ -3,7 +3,7 @@
   "candidate_interval_seconds": 60,
   "candidate_count": 97,
   "selected_count": 11,
-  "selected_dir": "keyframes_model_selected/p14",
+  "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p14",
   "selected": [
     {
       "frame": "frame_0018.jpg",
@@ -14,7 +14,7 @@
         "春",
         "仁"
       ],
-      "selected_path": "keyframes_model_selected/p14/frame_0018.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0018.jpg"
     },
     {
       "frame": "frame_0025.jpg",
@@ -25,7 +25,7 @@
         "三才",
         "太极"
       ],
-      "selected_path": "keyframes_model_selected/p14/frame_0025.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0025.jpg"
     },
     {
       "frame": "frame_0028.jpg",
@@ -35,7 +35,7 @@
         "生生之谓易",
         "系辞传"
       ],
-      "selected_path": "keyframes_model_selected/p14/frame_0028.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0028.jpg"
     },
     {
       "frame": "frame_0032.jpg",
@@ -47,7 +47,7 @@
         "神",
         "概念结构"
       ],
-      "selected_path": "keyframes_model_selected/p14/frame_0032.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0032.jpg"
     },
     {
       "frame": "frame_0043.jpg",
@@ -59,7 +59,7 @@
         "天地人",
         "系统架构"
       ],
-      "selected_path": "keyframes_model_selected/p14/frame_0043.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0043.jpg"
     },
     {
       "frame": "frame_0048.jpg",
@@ -70,7 +70,7 @@
         "太极",
         "卦气"
       ],
-      "selected_path": "keyframes_model_selected/p14/frame_0048.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0048.jpg"
     },
     {
       "frame": "frame_0051.jpg",
@@ -81,7 +81,7 @@
         "正体",
         "全景板书"
       ],
-      "selected_path": "keyframes_model_selected/p14/frame_0051.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0051.jpg"
     },
     {
       "frame": "frame_0067.jpg",
@@ -93,7 +93,7 @@
         "四象",
         "八卦"
       ],
-      "selected_path": "keyframes_model_selected/p14/frame_0067.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0067.jpg"
     },
     {
       "frame": "frame_0077.jpg",
@@ -104,7 +104,7 @@
         "图示",
         "正体"
       ],
-      "selected_path": "keyframes_model_selected/p14/frame_0077.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0077.jpg"
     },
     {
       "frame": "frame_0092.jpg",
@@ -115,7 +115,7 @@
         "正体",
         "局部特写"
       ],
-      "selected_path": "keyframes_model_selected/p14/frame_0092.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0092.jpg"
     },
     {
       "frame": "frame_0097.jpg",
@@ -128,7 +128,7 @@
         "利",
         "贞"
       ],
-      "selected_path": "keyframes_model_selected/p14/frame_0097.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p14/frame_0097.jpg"
     }
   ],
   "sheets": [

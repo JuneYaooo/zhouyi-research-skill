@@ -3,7 +3,7 @@
   "candidate_interval_seconds": 60,
   "candidate_count": 102,
   "selected_count": 13,
-  "selected_dir": "keyframes_model_selected/p13",
+  "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p13",
   "selected": [
     {
       "frame": "frame_0028.jpg",
@@ -14,7 +14,7 @@
         "净",
         "中"
       ],
-      "selected_path": "keyframes_model_selected/p13/frame_0028.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0028.jpg"
     },
     {
       "frame": "frame_0032.jpg",
@@ -25,7 +25,7 @@
         "三才",
         "天地"
       ],
-      "selected_path": "keyframes_model_selected/p13/frame_0032.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0032.jpg"
     },
     {
       "frame": "frame_0038.jpg",
@@ -36,7 +36,7 @@
         "六爻",
         "概念连线"
       ],
-      "selected_path": "keyframes_model_selected/p13/frame_0038.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0038.jpg"
     },
     {
       "frame": "frame_0044.jpg",
@@ -46,7 +46,7 @@
         "卦象分析",
         "红笔标注"
       ],
-      "selected_path": "keyframes_model_selected/p13/frame_0044.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0044.jpg"
     },
     {
       "frame": "frame_0048.jpg",
@@ -56,7 +56,7 @@
         "爻",
         "板书完整"
       ],
-      "selected_path": "keyframes_model_selected/p13/frame_0048.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0048.jpg"
     },
     {
       "frame": "frame_0051.jpg",
@@ -66,7 +66,7 @@
         "三才",
         "爻位"
       ],
-      "selected_path": "keyframes_model_selected/p13/frame_0051.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0051.jpg"
     },
     {
       "frame": "frame_0066.jpg",
@@ -77,7 +77,7 @@
         "两仪",
         "八卦"
       ],
-      "selected_path": "keyframes_model_selected/p13/frame_0066.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0066.jpg"
     },
     {
       "frame": "frame_0071.jpg",
@@ -87,7 +87,7 @@
         "太极图",
         "阴阳分化"
       ],
-      "selected_path": "keyframes_model_selected/p13/frame_0071.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0071.jpg"
     },
     {
       "frame": "frame_0078.jpg",
@@ -97,7 +97,7 @@
         "理气象数",
         "占筮"
       ],
-      "selected_path": "keyframes_model_selected/p13/frame_0078.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0078.jpg"
     },
     {
       "frame": "frame_0090.jpg",
@@ -107,7 +107,7 @@
         "循环图解",
         "易理架构"
       ],
-      "selected_path": "keyframes_model_selected/p13/frame_0090.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0090.jpg"
     },
     {
       "frame": "frame_0095.jpg",
@@ -117,7 +117,7 @@
         "综合图解",
         "易经体系"
       ],
-      "selected_path": "keyframes_model_selected/p13/frame_0095.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0095.jpg"
     },
     {
       "frame": "frame_0097.jpg",
@@ -129,7 +129,7 @@
         "天地",
         "健"
       ],
-      "selected_path": "keyframes_model_selected/p13/frame_0097.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0097.jpg"
     },
     {
       "frame": "frame_0098.jpg",
@@ -141,7 +141,7 @@
         "道",
         "天地"
       ],
-      "selected_path": "keyframes_model_selected/p13/frame_0098.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p13/frame_0098.jpg"
     }
   ],
   "sheets": [

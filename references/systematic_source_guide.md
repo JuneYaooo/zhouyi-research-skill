@@ -46,7 +46,7 @@
 
 - 讲次：如 `p11 乾坤卦解 (一)`
 - 时间戳：如 `47:00`
-- 图片路径：如 `source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p11/frame_0048.jpg`
+- 图片路径：如 `assets/keyframes/lin-yizheng-yijing-jiedu/p11/frame_0048.jpg`
 - manifest：如 `source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p11_model_keyframes_manifest.json`
 
 视觉断言只说明画面中可见的板书/PPT/图示；手写字、遮挡处、模型识别结果要标为“需核对”。若用户需要直接看图，优先列出 Markdown 链接。不要引用候选帧路径；本精简包只保留模型精选关键帧。
@@ -69,7 +69,7 @@
 简短回答也至少保留一行来源：
 
 ```text
-来源：原典层 `.../hexagrams_raw/001_乾.md`；注疏层 `.../commentaries/by_hexagram/001_乾.md`；图片层 p11 47:00 `.../keyframes_model_selected/p11/frame_0048.jpg`。
+来源：原典层 `.../hexagrams_raw/001_乾.md`；注疏层 `.../commentaries/by_hexagram/001_乾.md`；图片层 p11 47:00 `.../assets/keyframes/lin-yizheng-yijing-jiedu/p11/frame_0048.jpg`。
 ```
 
 如果没有材料支撑，直接说“当前包内未覆盖”，再说明下一步应补哪类材料。

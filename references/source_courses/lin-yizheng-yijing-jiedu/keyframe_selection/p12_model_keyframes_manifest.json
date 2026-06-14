@@ -3,7 +3,7 @@
   "candidate_interval_seconds": 60,
   "candidate_count": 95,
   "selected_count": 12,
-  "selected_dir": "keyframes_model_selected/p12",
+  "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p12",
   "selected": [
     {
       "frame": "frame_0008.jpg",
@@ -14,7 +14,7 @@
         "变易",
         "理象数"
       ],
-      "selected_path": "keyframes_model_selected/p12/frame_0008.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0008.jpg"
     },
     {
       "frame": "frame_0013.jpg",
@@ -25,7 +25,7 @@
         "造化",
         "阴阳"
       ],
-      "selected_path": "keyframes_model_selected/p12/frame_0013.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0013.jpg"
     },
     {
       "frame": "frame_0021.jpg",
@@ -36,7 +36,7 @@
         "命",
         "性"
       ],
-      "selected_path": "keyframes_model_selected/p12/frame_0021.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0021.jpg"
     },
     {
       "frame": "frame_0025.jpg",
@@ -47,7 +47,7 @@
         "理气",
         "天命"
       ],
-      "selected_path": "keyframes_model_selected/p12/frame_0025.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0025.jpg"
     },
     {
       "frame": "frame_0032.jpg",
@@ -58,7 +58,7 @@
         "元亨利贞",
         "循环图"
       ],
-      "selected_path": "keyframes_model_selected/p12/frame_0032.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0032.jpg"
     },
     {
       "frame": "frame_0048.jpg",
@@ -69,7 +69,7 @@
         "位",
         "解卦维度"
       ],
-      "selected_path": "keyframes_model_selected/p12/frame_0048.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0048.jpg"
     },
     {
       "frame": "frame_0059.jpg",
@@ -80,7 +80,7 @@
         "位",
         "守得住"
       ],
-      "selected_path": "keyframes_model_selected/p12/frame_0059.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0059.jpg"
     },
     {
       "frame": "frame_0068.jpg",
@@ -90,7 +90,7 @@
         "关系图",
         "概念联系"
       ],
-      "selected_path": "keyframes_model_selected/p12/frame_0068.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0068.jpg"
     },
     {
       "frame": "frame_0076.jpg",
@@ -101,7 +101,7 @@
         "两仪",
         "四象"
       ],
-      "selected_path": "keyframes_model_selected/p12/frame_0076.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0076.jpg"
     },
     {
       "frame": "frame_0085.jpg",
@@ -110,7 +110,7 @@
       "keywords": [
         "乾健"
       ],
-      "selected_path": "keyframes_model_selected/p12/frame_0085.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0085.jpg"
     },
     {
       "frame": "frame_0091.jpg",
@@ -120,7 +120,7 @@
         "失道",
         "凶"
       ],
-      "selected_path": "keyframes_model_selected/p12/frame_0091.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0091.jpg"
     },
     {
       "frame": "frame_0094.jpg",
@@ -130,7 +130,7 @@
         "卦画",
         "六爻"
       ],
-      "selected_path": "keyframes_model_selected/p12/frame_0094.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p12/frame_0094.jpg"
     }
   ],
   "sheets": [

@@ -41,8 +41,10 @@ references/
         ├── analysis/lesson_notes/
         ├── transcripts/
         ├── keyframe_selection/
-        ├── keyframes_model_selected/
         └── visual_analysis_filtered/
+assets/
+└── keyframes/
+    └── lin-yizheng-yijing-jiedu/                  # 166 张模型精选关键帧
 ```
 
 ## 资料分层
@@ -137,14 +139,14 @@ references/
 入口优先级：
 1. `source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/model_keyframe_summary.md`
 2. `source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/*_model_keyframes_manifest.json`
-3. `source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/<lesson>/frame_XXXX.jpg`
+3. `assets/keyframes/lin-yizheng-yijing-jiedu/<lesson>/frame_XXXX.jpg`
 4. `source_courses/lin-yizheng-yijing-jiedu/visual_analysis_filtered/`（文字分析；过滤帧图片不随运行包附带）
 5. `source_courses/lin-yizheng-yijing-jiedu/documents/official_slide_material_index.md`，用于确认官方讲义/PPT file_id、手动下载落位和 slide/page 级索引状态。
 
 引用规则：
 - 视觉断言必须尽量给出讲次、时间戳、图片路径和 manifest。
 - 模型精选关键帧优先于等间隔候选帧。
-- 本运行包不附带候选帧、过滤帧图片或筛选 sheet；需要看图时只引用 `keyframes_model_selected/`。
+- 本运行包不附带候选帧、过滤帧图片或筛选 sheet；需要看图时只引用 `assets/keyframes/lin-yizheng-yijing-jiedu/`。
 - 手写字、黑板细节、ASR 原话都视为草稿证据；重要结论应交叉核对。
 
 ### E. 研究任务层

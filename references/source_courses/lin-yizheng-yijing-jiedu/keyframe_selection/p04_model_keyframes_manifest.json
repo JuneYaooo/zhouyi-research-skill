@@ -3,7 +3,7 @@
   "candidate_interval_seconds": 60,
   "candidate_count": 84,
   "selected_count": 10,
-  "selected_dir": "keyframes_model_selected/p04",
+  "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p04",
   "selected": [
     {
       "frame": "frame_0006.jpg",
@@ -14,7 +14,7 @@
         "十翼",
         "上下篇"
       ],
-      "selected_path": "keyframes_model_selected/p04/frame_0006.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0006.jpg"
     },
     {
       "frame": "frame_0014.jpg",
@@ -26,7 +26,7 @@
         "象",
         "繫辭"
       ],
-      "selected_path": "keyframes_model_selected/p04/frame_0014.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0014.jpg"
     },
     {
       "frame": "frame_0024.jpg",
@@ -37,7 +37,7 @@
         "三才",
         "天人地"
       ],
-      "selected_path": "keyframes_model_selected/p04/frame_0024.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0024.jpg"
     },
     {
       "frame": "frame_0036.jpg",
@@ -49,7 +49,7 @@
         "理",
         "事"
       ],
-      "selected_path": "keyframes_model_selected/p04/frame_0036.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0036.jpg"
     },
     {
       "frame": "frame_0048.jpg",
@@ -60,7 +60,7 @@
         "陰陽",
         "變化"
       ],
-      "selected_path": "keyframes_model_selected/p04/frame_0048.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0048.jpg"
     },
     {
       "frame": "frame_0064.jpg",
@@ -70,7 +70,7 @@
         "卦画",
         "六爻"
       ],
-      "selected_path": "keyframes_model_selected/p04/frame_0064.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0064.jpg"
     },
     {
       "frame": "frame_0070.jpg",
@@ -81,7 +81,7 @@
         "初",
         "上"
       ],
-      "selected_path": "keyframes_model_selected/p04/frame_0070.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0070.jpg"
     },
     {
       "frame": "frame_0077.jpg",
@@ -92,7 +92,7 @@
         "动爻",
         "变化"
       ],
-      "selected_path": "keyframes_model_selected/p04/frame_0077.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0077.jpg"
     },
     {
       "frame": "frame_0081.jpg",
@@ -103,7 +103,7 @@
         "综卦",
         "卦象关系"
       ],
-      "selected_path": "keyframes_model_selected/p04/frame_0081.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0081.jpg"
     },
     {
       "frame": "frame_0083.jpg",
@@ -114,7 +114,7 @@
         "上下卦",
         "内外卦"
       ],
-      "selected_path": "keyframes_model_selected/p04/frame_0083.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p04/frame_0083.jpg"
     }
   ],
   "sheets": [

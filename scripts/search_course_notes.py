@@ -9,12 +9,12 @@ from pathlib import Path
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Search course reference files.")
-    parser.add_argument("query", help="Keyword to search for.")
+    parser.add_argument("terms", nargs="+", help="Keywords to search for.")
     parser.add_argument("--references-dir", default="../references", help="Reference directory relative to this script.")
     args = parser.parse_args()
 
     base = (Path(__file__).resolve().parent / args.references_dir).resolve()
-    query = args.query.lower()
+    terms = [term.lower() for term in args.terms]
     matches = []
 
     for path in sorted(base.rglob("*")):
@@ -25,7 +25,8 @@ def main() -> None:
         except UnicodeDecodeError:
             continue
         for line_no, line in enumerate(text.splitlines(), start=1):
-            if query in line.lower():
+            line_lower = line.lower()
+            if all(term in line_lower for term in terms):
                 matches.append((path.relative_to(base), line_no, line.strip()))
 
     for rel_path, line_no, line in matches[:80]:

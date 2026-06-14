@@ -3,7 +3,7 @@
   "candidate_interval_seconds": 60,
   "candidate_count": 80,
   "selected_count": 11,
-  "selected_dir": "keyframes_model_selected/p02",
+  "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p02",
   "selected": [
     {
       "frame": "frame_0014.jpg",
@@ -14,7 +14,7 @@
         "三才",
         "八卦演化"
       ],
-      "selected_path": "keyframes_model_selected/p02/frame_0014.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0014.jpg"
     },
     {
       "frame": "frame_0020.jpg",
@@ -25,7 +25,7 @@
         "取象歌",
         "卦画"
       ],
-      "selected_path": "keyframes_model_selected/p02/frame_0020.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0020.jpg"
     },
     {
       "frame": "frame_0021.jpg",
@@ -35,7 +35,7 @@
         "分宫",
         "卦象次序"
       ],
-      "selected_path": "keyframes_model_selected/p02/frame_0021.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0021.jpg"
     },
     {
       "frame": "frame_0023.jpg",
@@ -46,7 +46,7 @@
         "后天八卦",
         "方位图"
       ],
-      "selected_path": "keyframes_model_selected/p02/frame_0023.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0023.jpg"
     },
     {
       "frame": "frame_0028.jpg",
@@ -57,7 +57,7 @@
         "爻位",
         "初上"
       ],
-      "selected_path": "keyframes_model_selected/p02/frame_0028.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0028.jpg"
     },
     {
       "frame": "frame_0036.jpg",
@@ -68,7 +68,7 @@
         "卦名",
         "次序歌"
       ],
-      "selected_path": "keyframes_model_selected/p02/frame_0036.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0036.jpg"
     },
     {
       "frame": "frame_0042.jpg",
@@ -78,7 +78,7 @@
         "八卦",
         "自然物象"
       ],
-      "selected_path": "keyframes_model_selected/p02/frame_0042.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0042.jpg"
     },
     {
       "frame": "frame_0043.jpg",
@@ -87,7 +87,7 @@
       "keywords": [
         "三代思想"
       ],
-      "selected_path": "keyframes_model_selected/p02/frame_0043.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0043.jpg"
     },
     {
       "frame": "frame_0049.jpg",
@@ -99,7 +99,7 @@
         "天道",
         "人事"
       ],
-      "selected_path": "keyframes_model_selected/p02/frame_0049.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0049.jpg"
     },
     {
       "frame": "frame_0075.jpg",
@@ -110,7 +110,7 @@
         "系辞传",
         "生生之谓易"
       ],
-      "selected_path": "keyframes_model_selected/p02/frame_0075.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0075.jpg"
     },
     {
       "frame": "frame_0078.jpg",
@@ -119,7 +119,7 @@
       "keywords": [
         "胡适"
       ],
-      "selected_path": "keyframes_model_selected/p02/frame_0078.jpg"
+      "selected_path": "assets/keyframes/lin-yizheng-yijing-jiedu/p02/frame_0078.jpg"
     }
   ],
   "sheets": [

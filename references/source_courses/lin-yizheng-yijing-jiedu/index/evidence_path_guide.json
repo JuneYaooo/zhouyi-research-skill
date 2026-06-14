@@ -7,7 +7,7 @@
       "notes": "analysis/lesson_notes/p01_audio.md",
       "transcript": "transcripts/p01_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p01_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p01",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p01",
       "filtered_visual_analysis": "visual_analysis_filtered/p01_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p01",
@@ -19,7 +19,7 @@
         "lesson": "p01",
         "candidate_count": 76,
         "selected_count": 10,
-        "selected_dir": "keyframes_model_selected/p01"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p01"
       }
     },
     {
@@ -28,7 +28,7 @@
       "notes": "analysis/lesson_notes/p02_audio.md",
       "transcript": "transcripts/p02_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p02_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p02",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p02",
       "filtered_visual_analysis": "visual_analysis_filtered/p02_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p02",
@@ -40,7 +40,7 @@
         "lesson": "p02",
         "candidate_count": 80,
         "selected_count": 11,
-        "selected_dir": "keyframes_model_selected/p02"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p02"
       }
     },
     {
@@ -49,7 +49,7 @@
       "notes": "analysis/lesson_notes/p03_audio.md",
       "transcript": "transcripts/p03_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p03_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p03",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p03",
       "filtered_visual_analysis": "visual_analysis_filtered/p03_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p03",
@@ -61,7 +61,7 @@
         "lesson": "p03",
         "candidate_count": 145,
         "selected_count": 16,
-        "selected_dir": "keyframes_model_selected/p03"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p03"
       }
     },
     {
@@ -70,7 +70,7 @@
       "notes": "analysis/lesson_notes/p04_audio.md",
       "transcript": "transcripts/p04_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p04_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p04",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p04",
       "filtered_visual_analysis": "visual_analysis_filtered/p04_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p04",
@@ -82,7 +82,7 @@
         "lesson": "p04",
         "candidate_count": 84,
         "selected_count": 10,
-        "selected_dir": "keyframes_model_selected/p04"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p04"
       }
     },
     {
@@ -91,7 +91,7 @@
       "notes": "analysis/lesson_notes/p05_audio.md",
       "transcript": "transcripts/p05_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p05_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p05",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p05",
       "filtered_visual_analysis": "visual_analysis_filtered/p05_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p05",
@@ -103,7 +103,7 @@
         "lesson": "p05",
         "candidate_count": 96,
         "selected_count": 12,
-        "selected_dir": "keyframes_model_selected/p05"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p05"
       }
     },
     {
@@ -112,7 +112,7 @@
       "notes": "analysis/lesson_notes/p06_audio.md",
       "transcript": "transcripts/p06_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p06_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p06",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p06",
       "filtered_visual_analysis": "visual_analysis_filtered/p06_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p06",
@@ -124,7 +124,7 @@
         "lesson": "p06",
         "candidate_count": 86,
         "selected_count": 13,
-        "selected_dir": "keyframes_model_selected/p06"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p06"
       }
     },
     {
@@ -133,7 +133,7 @@
       "notes": "analysis/lesson_notes/p07_audio.md",
       "transcript": "transcripts/p07_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p07_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p07",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p07",
       "filtered_visual_analysis": "visual_analysis_filtered/p07_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p07",
@@ -145,7 +145,7 @@
         "lesson": "p07",
         "candidate_count": 81,
         "selected_count": 9,
-        "selected_dir": "keyframes_model_selected/p07"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p07"
       }
     },
     {
@@ -154,7 +154,7 @@
       "notes": "analysis/lesson_notes/p08_audio.md",
       "transcript": "transcripts/p08_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p08_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p08",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p08",
       "filtered_visual_analysis": "visual_analysis_filtered/p08_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p08",
@@ -166,7 +166,7 @@
         "lesson": "p08",
         "candidate_count": 98,
         "selected_count": 14,
-        "selected_dir": "keyframes_model_selected/p08"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p08"
       }
     },
     {
@@ -175,7 +175,7 @@
       "notes": "analysis/lesson_notes/p09_audio.md",
       "transcript": "transcripts/p09_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p09_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p09",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p09",
       "filtered_visual_analysis": "visual_analysis_filtered/p09_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p09",
@@ -187,7 +187,7 @@
         "lesson": "p09",
         "candidate_count": 93,
         "selected_count": 13,
-        "selected_dir": "keyframes_model_selected/p09"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p09"
       }
     },
     {
@@ -196,7 +196,7 @@
       "notes": "analysis/lesson_notes/p10_audio.md",
       "transcript": "transcripts/p10_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p10_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p10",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p10",
       "filtered_visual_analysis": "visual_analysis_filtered/p10_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p10",
@@ -208,7 +208,7 @@
         "lesson": "p10",
         "candidate_count": 97,
         "selected_count": 13,
-        "selected_dir": "keyframes_model_selected/p10"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p10"
       }
     },
     {
@@ -217,7 +217,7 @@
       "notes": "analysis/lesson_notes/p11_audio.md",
       "transcript": "transcripts/p11_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p11_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p11",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p11",
       "filtered_visual_analysis": "visual_analysis_filtered/p11_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p11",
@@ -229,7 +229,7 @@
         "lesson": "p11",
         "candidate_count": 96,
         "selected_count": 9,
-        "selected_dir": "keyframes_model_selected/p11"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p11"
       }
     },
     {
@@ -238,7 +238,7 @@
       "notes": "analysis/lesson_notes/p12_audio.md",
       "transcript": "transcripts/p12_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p12_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p12",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p12",
       "filtered_visual_analysis": "visual_analysis_filtered/p12_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p12",
@@ -250,7 +250,7 @@
         "lesson": "p12",
         "candidate_count": 95,
         "selected_count": 12,
-        "selected_dir": "keyframes_model_selected/p12"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p12"
       }
     },
     {
@@ -259,7 +259,7 @@
       "notes": "analysis/lesson_notes/p13_audio.md",
       "transcript": "transcripts/p13_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p13_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p13",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p13",
       "filtered_visual_analysis": "visual_analysis_filtered/p13_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p13",
@@ -271,7 +271,7 @@
         "lesson": "p13",
         "candidate_count": 102,
         "selected_count": 13,
-        "selected_dir": "keyframes_model_selected/p13"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p13"
       }
     },
     {
@@ -280,7 +280,7 @@
       "notes": "analysis/lesson_notes/p14_audio.md",
       "transcript": "transcripts/p14_audio_transcript.json",
       "keyframe_manifest": "keyframe_selection/p14_model_keyframes_manifest.json",
-      "keyframe_dir": "keyframes_model_selected/p14",
+      "keyframe_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p14",
       "filtered_visual_analysis": "visual_analysis_filtered/p14_filtered_visual_analysis.md",
       "filtered_frames": {
         "lesson": "p14",
@@ -292,7 +292,7 @@
         "lesson": "p14",
         "candidate_count": 97,
         "selected_count": 11,
-        "selected_dir": "keyframes_model_selected/p14"
+        "selected_dir": "assets/keyframes/lin-yizheng-yijing-jiedu/p14"
       }
     }
   ]
