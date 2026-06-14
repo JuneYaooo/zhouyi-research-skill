@@ -1,0 +1,322 @@
+[
+  {
+    "raw_file": "documents/hexagrams_raw/001_乾.md",
+    "distilled_file": "documents/hexagrams_distilled/001_乾.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/002_坤.md",
+    "distilled_file": "documents/hexagrams_distilled/002_坤.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/003_屯.md",
+    "distilled_file": "documents/hexagrams_distilled/003_屯.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/004_蒙.md",
+    "distilled_file": "documents/hexagrams_distilled/004_蒙.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/005_需.md",
+    "distilled_file": "documents/hexagrams_distilled/005_需.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/006_訟.md",
+    "distilled_file": "documents/hexagrams_distilled/006_訟.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/007_師.md",
+    "distilled_file": "documents/hexagrams_distilled/007_師.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/008_比.md",
+    "distilled_file": "documents/hexagrams_distilled/008_比.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/009_小畜.md",
+    "distilled_file": "documents/hexagrams_distilled/009_小畜.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/010_履.md",
+    "distilled_file": "documents/hexagrams_distilled/010_履.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/011_泰.md",
+    "distilled_file": "documents/hexagrams_distilled/011_泰.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/012_否.md",
+    "distilled_file": "documents/hexagrams_distilled/012_否.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/013_同人.md",
+    "distilled_file": "documents/hexagrams_distilled/013_同人.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/014_大有.md",
+    "distilled_file": "documents/hexagrams_distilled/014_大有.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/015_謙.md",
+    "distilled_file": "documents/hexagrams_distilled/015_謙.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/016_豫.md",
+    "distilled_file": "documents/hexagrams_distilled/016_豫.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/017_隨.md",
+    "distilled_file": "documents/hexagrams_distilled/017_隨.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/018_蠱.md",
+    "distilled_file": "documents/hexagrams_distilled/018_蠱.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/019_臨.md",
+    "distilled_file": "documents/hexagrams_distilled/019_臨.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/020_觀.md",
+    "distilled_file": "documents/hexagrams_distilled/020_觀.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/021_噬嗑.md",
+    "distilled_file": "documents/hexagrams_distilled/021_噬嗑.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/022_賁.md",
+    "distilled_file": "documents/hexagrams_distilled/022_賁.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/023_剝.md",
+    "distilled_file": "documents/hexagrams_distilled/023_剝.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/024_復.md",
+    "distilled_file": "documents/hexagrams_distilled/024_復.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/025_無妄.md",
+    "distilled_file": "documents/hexagrams_distilled/025_無妄.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/026_大畜.md",
+    "distilled_file": "documents/hexagrams_distilled/026_大畜.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/027_頤.md",
+    "distilled_file": "documents/hexagrams_distilled/027_頤.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/028_大過.md",
+    "distilled_file": "documents/hexagrams_distilled/028_大過.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/029_坎.md",
+    "distilled_file": "documents/hexagrams_distilled/029_坎.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/030_離.md",
+    "distilled_file": "documents/hexagrams_distilled/030_離.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/031_咸.md",
+    "distilled_file": "documents/hexagrams_distilled/031_咸.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/032_恆.md",
+    "distilled_file": "documents/hexagrams_distilled/032_恆.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/033_遯.md",
+    "distilled_file": "documents/hexagrams_distilled/033_遯.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/034_大壯.md",
+    "distilled_file": "documents/hexagrams_distilled/034_大壯.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/035_晉.md",
+    "distilled_file": "documents/hexagrams_distilled/035_晉.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/036_明夷.md",
+    "distilled_file": "documents/hexagrams_distilled/036_明夷.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/037_家人.md",
+    "distilled_file": "documents/hexagrams_distilled/037_家人.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/038_睽.md",
+    "distilled_file": "documents/hexagrams_distilled/038_睽.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/039_蹇.md",
+    "distilled_file": "documents/hexagrams_distilled/039_蹇.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/040_解.md",
+    "distilled_file": "documents/hexagrams_distilled/040_解.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/041_損.md",
+    "distilled_file": "documents/hexagrams_distilled/041_損.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/042_益.md",
+    "distilled_file": "documents/hexagrams_distilled/042_益.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/043_夬.md",
+    "distilled_file": "documents/hexagrams_distilled/043_夬.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/044_姤.md",
+    "distilled_file": "documents/hexagrams_distilled/044_姤.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/045_萃.md",
+    "distilled_file": "documents/hexagrams_distilled/045_萃.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/046_升.md",
+    "distilled_file": "documents/hexagrams_distilled/046_升.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/047_困.md",
+    "distilled_file": "documents/hexagrams_distilled/047_困.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/048_井.md",
+    "distilled_file": "documents/hexagrams_distilled/048_井.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/049_革.md",
+    "distilled_file": "documents/hexagrams_distilled/049_革.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/050_鼎.md",
+    "distilled_file": "documents/hexagrams_distilled/050_鼎.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/051_震.md",
+    "distilled_file": "documents/hexagrams_distilled/051_震.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/052_艮.md",
+    "distilled_file": "documents/hexagrams_distilled/052_艮.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/053_漸.md",
+    "distilled_file": "documents/hexagrams_distilled/053_漸.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/054_歸妹.md",
+    "distilled_file": "documents/hexagrams_distilled/054_歸妹.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/055_豐.md",
+    "distilled_file": "documents/hexagrams_distilled/055_豐.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/056_旅.md",
+    "distilled_file": "documents/hexagrams_distilled/056_旅.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/057_巽.md",
+    "distilled_file": "documents/hexagrams_distilled/057_巽.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/058_兌.md",
+    "distilled_file": "documents/hexagrams_distilled/058_兌.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/059_渙.md",
+    "distilled_file": "documents/hexagrams_distilled/059_渙.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/060_節.md",
+    "distilled_file": "documents/hexagrams_distilled/060_節.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/061_中孚.md",
+    "distilled_file": "documents/hexagrams_distilled/061_中孚.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/062_小過.md",
+    "distilled_file": "documents/hexagrams_distilled/062_小過.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/063_既濟.md",
+    "distilled_file": "documents/hexagrams_distilled/063_既濟.md",
+    "status": "distilled"
+  },
+  {
+    "raw_file": "documents/hexagrams_raw/064_未濟.md",
+    "distilled_file": "documents/hexagrams_distilled/064_未濟.md",
+    "status": "distilled"
+  }
+]

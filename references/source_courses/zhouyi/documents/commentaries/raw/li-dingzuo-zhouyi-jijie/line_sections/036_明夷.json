@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 36,
+  "name": "明夷",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/036_明夷.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/036_明夷.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/036_明夷.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_007.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_007.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷07",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 169,
+      "char_count": 167,
+      "line_count": 19,
+      "preview": "䷣(離下/坤上)眀夷虞翻曰夷傷也臨二之三而反晉也眀入地中故傷矣利艱貞虞翻曰謂五也五失位變出成坎為艱故利艱貞矣○鄭𤣥曰夷傷也日出地上其眀乃光至其入地眀則傷矣故謂之眀夷日之眀傷猶聖人君子有明德而遭"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰眀入地中眀夷",
+      "start_char": 169,
+      "end_char": 480,
+      "char_count": 309,
+      "line_count": 31,
+      "preview": "彖曰眀入地中眀夷蜀才曰此本臨卦也案夷滅也九二升三六三降二眀入地中也眀入地中則眀滅也内文眀而外柔順以蒙大難荀爽曰眀在地下為坤所蔽大難之象大難文王君臣相事故言大難也文王以之虞翻曰以用也三喻文王大難"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰眀入地中眀夷君子以莅衆用晦而眀",
+      "start_char": 480,
+      "end_char": 536,
+      "char_count": 54,
+      "line_count": 5,
+      "preview": "象曰眀入地中眀夷君子以莅衆用晦而眀虞翻曰而如也君子謂三體師象以坎莅坤坤為衆為晦離為眀故用晦如眀也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九眀夷于飛垂其翼君子于行三日不食",
+      "start_char": 536,
+      "end_char": 764,
+      "char_count": 226,
+      "line_count": 23,
+      "preview": "初九眀夷于飛垂其翼君子于行三日不食荀爽曰火性炎上離為飛鳥故曰于飛為坎所抑故曰垂其翼陽為君子三者陽德成也日以喻君不食者不得君禄食也陽未居五隂暗在上初有眀德恥食其禄故曰君子于行三日不食也有攸往主人"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二眀夷于左股用拯馬壯吉",
+      "start_char": 764,
+      "end_char": 1010,
+      "char_count": 244,
+      "line_count": 23,
+      "preview": "六二眀夷于左股用拯馬壯吉九家易曰左股謂初為二所夷也離為飛鳥葢取小過之義鳥飛舒翼而行夷者傷也今初傷垂翼在下故曰眀夷于左股矣九三體坎坎為馬也二應與五三與五同功二以中和應天應天合衆欲升上三以壯於五故"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三眀夷于南狩得其大首不可疾貞",
+      "start_char": 1010,
+      "end_char": 1224,
+      "char_count": 212,
+      "line_count": 21,
+      "preview": "九三眀夷于南狩得其大首不可疾貞九家易曰歲終田獵名曰狩也南者九五大陽之位故稱南也暗昧道終三可升上而獵於五得據大陽首位故曰眀夷于南狩得其大首自暗復眀當以漸次不可卒正故曰不可疾貞也象曰南狩之志乃大得"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四入于左腹獲眀夷之心于出門庭",
+      "start_char": 1224,
+      "end_char": 1417,
+      "char_count": 191,
+      "line_count": 19,
+      "preview": "六四入于左腹獲眀夷之心于出門庭荀爽曰陽稱左謂九三也腹者謂五居坤坤為腹也四得位比三處於順首欲三上居五以陽為腹心也故曰入于左腹獲眀夷之心言三眀當出門庭升五君位○干寳曰一為室二為戸三為庭四為門故曰于"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五箕子之眀夷利貞",
+      "start_char": 1417,
+      "end_char": 1610,
+      "char_count": 191,
+      "line_count": 19,
+      "preview": "六五箕子之眀夷利貞馬融曰箕子紂之諸父眀於天道洪範之九疇德可以王故以當五知紂之惡無可奈何同姓恩深不忍棄去被髪佯狂以眀為暗故曰箕子之眀夷卒以全身為武王師名傳無窮故曰利貞矣象曰箕子之貞眀不可息也侯果"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六不眀晦初登于天後入于地",
+      "start_char": 1610,
+      "end_char": 1898,
+      "char_count": 288,
+      "line_count": 43,
+      "preview": "上六不眀晦初登于天後入于地虞翻曰應在三離滅坤下故不眀晦晉時在上麗乾故登于天照四國今反在下故後入于地失其則象曰初登于天照四國也後入于地失則也侯果曰最遠于陽故曰不眀晦也初登于天謂眀出地上下照于坤坤"
+    }
+  ]
+}

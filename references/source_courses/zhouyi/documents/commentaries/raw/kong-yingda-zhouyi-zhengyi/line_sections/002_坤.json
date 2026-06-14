@@ -1,0 +1,126 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 2,
+  "name": "坤",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/002_坤.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/002_坤.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/002_坤.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_014.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_014.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/02坤",
+  "section_count": 11,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 1108,
+      "char_count": 1106,
+      "line_count": 57,
+      "preview": "䷁(坤下/坤上)坤元亨利牝馬之貞注坤貞之所利利於牝馬也馬在下而行者也而又牝焉順之至也至順而後乃亨故唯利於牝馬之貞君子有攸徃先迷後得主利西南得朋東北喪朋安貞吉注西南致養之地與坤同道者也故曰得朋東"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰至哉坤元萬物資生乃順承天坤厚載物德合无",
+      "start_char": 1108,
+      "end_char": 2117,
+      "char_count": 1007,
+      "line_count": 55,
+      "preview": "彖曰至哉坤元萬物資生乃順承天坤厚載物德合无疆含𢎞光大品物咸亨牝馬地𩔖行地无疆注地之所以得无疆者以卑順行之故也乾以龍御天坤以馬行地柔順利貞君子攸行先迷失道後順得常西南得朋乃與𩔖行東北喪朋乃終有慶"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰地勢坤注地形不順其勢順君子以厚德載物疏",
+      "start_char": 2117,
+      "end_char": 2241,
+      "char_count": 122,
+      "line_count": 7,
+      "preview": "象曰地勢坤注地形不順其勢順君子以厚德載物疏(正義曰君子用此地之厚德容載萬物言君子者亦包/公卿諸侯之等但厚德載物隨分多少非如至聖載物)(之極也注正義曰地體方直是/不順也其勢承天是其順也)"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六履霜堅冰至注始於履霜至于堅冰所謂至柔而",
+      "start_char": 2241,
+      "end_char": 2930,
+      "char_count": 687,
+      "line_count": 35,
+      "preview": "初六履霜堅冰至注始於履霜至于堅冰所謂至柔而動也剛隂之爲道本於卑弱而後積著者也故取履霜以明其始陽之為物非基於始以至於著者也故以出處明之則以初爲濳象曰履霜堅冰隂始凝也馴致其道至堅冰也音義(履如字鄭"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二直方大不習无不利注居中得正極於地質任其",
+      "start_char": 2930,
+      "end_char": 3405,
+      "char_count": 473,
+      "line_count": 25,
+      "preview": "六二直方大不習无不利注居中得正極於地質任其自然而物自生不假脩營而功自成故不習焉而无不利象曰六二之動直以方也注動而直方任其質也不習无不利地道光也音義(任而鴆反/衆經皆同)疏(正義曰文言云/直其正"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三含章可貞或從王事无成有終注三處下卦之極",
+      "start_char": 3405,
+      "end_char": 3918,
+      "char_count": 511,
+      "line_count": 29,
+      "preview": "六三含章可貞或從王事无成有終注三處下卦之極而不疑於陽應斯義者也不爲事始須唱乃應待命乃發含羙而可正者也故曰含章可貞也有事則從不敢爲首故曰或從王事也不爲事主順命而終故曰无成有終也象曰含章可貞以時發"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四括囊无咎无譽注處隂之卦以隂居隂履非中位",
+      "start_char": 3918,
+      "end_char": 4279,
+      "char_count": 359,
+      "line_count": 19,
+      "preview": "六四括囊无咎无譽注處隂之卦以隂居隂履非中位无直方之質不造陽事无含章之美括結否閉賢人乃隠施愼則可非泰之道象曰括囊无咎愼不害也音義(括古活反結也方言云閉也廣雅云塞也囊乃剛反譽/音餘又音預造七到反又"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五黄裳元吉注黄中之色也裳下之飾也坤爲臣道",
+      "start_char": 4279,
+      "end_char": 4643,
+      "char_count": 362,
+      "line_count": 21,
+      "preview": "六五黄裳元吉注黄中之色也裳下之飾也坤爲臣道美盡於下夫體无剛健而能極物之情通理者也以柔順之德處於盛位任夫文理者也垂黄裳以𫉬元吉非用武者也極隂之盛不至疑陽以文在中美之至也象曰黄裳元吉文在中也注用黄"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六龍戰于野其血𤣥黄注隂之爲道卑順不盈乃全",
+      "start_char": 4643,
+      "end_char": 4867,
+      "char_count": 222,
+      "line_count": 13,
+      "preview": "上六龍戰于野其血𤣥黄注隂之爲道卑順不盈乃全其美盛而不巳固陽之地陽所不堪故戰于野象曰龍戰于野其道窮也疏(正義曰龍戰于野其血𤣥黄者以/陽謂之龍上六是隂之至極隂盛)(似陽故稱龍焉盛而不巳固陽之地陽所"
+    },
+    {
+      "section_id": "yong_liu",
+      "label": "用六",
+      "heading": "用六利永貞注用六之利利永貞也象曰用六永貞以",
+      "start_char": 4867,
+      "end_char": 5062,
+      "char_count": 193,
+      "line_count": 11,
+      "preview": "用六利永貞注用六之利利永貞也象曰用六永貞以大終也注能以永貞大終者也疏(正義曰用六利永貞/者此坤之六爻總辭)(也言坤之所用用此衆爻之六六是柔順不可純柔故/利在永貞永長也貞正也言長能貞正也象曰以大"
+    },
+    {
+      "section_id": "wenyan",
+      "label": "文言传",
+      "heading": "文言曰坤至柔而動也剛至靜而德方注動之方直不",
+      "start_char": 5062,
+      "end_char": 7154,
+      "char_count": 2092,
+      "line_count": 111,
+      "preview": "文言曰坤至柔而動也剛至靜而德方注動之方直不爲邪也柔而又圓消之道也其德至靜德必方也後得主而有常含萬物而化光坤道其順乎承天而時行音義(邪似/嗟反)疏(正義曰此一節是第一節明坤之德也自積/善之家以下"
+    }
+  ]
+}

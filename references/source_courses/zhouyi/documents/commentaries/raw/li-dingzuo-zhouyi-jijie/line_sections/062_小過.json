@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 62,
+  "name": "小過",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/062_小過.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/062_小過.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/062_小過.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_012.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_012.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷12",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 301,
+      "char_count": 299,
+      "line_count": 31,
+      "preview": "䷽(艮下/震上)小過亨利貞虞翻曰晉上之三當從四隂二陽臨觀之例臨陽未至三而觀四已消也又有飛鳥之象故知從晉來杵臼之利葢取諸此柔得中而應乾剛故亨五失正故利貞過以利貞與時行也可小事虞翻曰小謂五晉坤為事"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰小過小者過而亨也過以利貞與時行也",
+      "start_char": 301,
+      "end_char": 581,
+      "char_count": 278,
+      "line_count": 29,
+      "preview": "彖曰小過小者過而亨也過以利貞與時行也荀爽曰隂稱小謂四應初過二而去三應上過五而去五處中見過不見應故曰小者過而亨也柔得中是以小事吉也虞翻曰謂五也隂稱小故小事吉也剛失位而不中是以不可大事也虞翻曰謂四"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山上有雷小過",
+      "start_char": 581,
+      "end_char": 782,
+      "char_count": 199,
+      "line_count": 23,
+      "preview": "象曰山上有雷小過侯果曰山大而雷小山上有雷小過於大故曰小過君子以行過乎恭虞翻曰君子謂三也上貴三賤晉上之三震為行故行過乎恭謂三致恭以順存其位與謙三同義喪過乎哀虞翻曰晉坤為喪離為目艮為鼻坎為涕洟震為"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六飛鳥以凶",
+      "start_char": 782,
+      "end_char": 876,
+      "char_count": 92,
+      "line_count": 11,
+      "preview": "初六飛鳥以凶虞翻曰應四離為飛鳥上之三則四折入大過死故飛鳥以凶象曰飛鳥以凶不可如何也虞翻曰四死大過故不可如何也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二過其祖遇其妣",
+      "start_char": 876,
+      "end_char": 1066,
+      "char_count": 188,
+      "line_count": 21,
+      "preview": "六二過其祖遇其妣虞翻曰祖謂祖母初也母死稱妣謂三坤為喪為母折入大過死故稱祖也妣二過初故過其祖五變三體姤遇故遇妣也不及其君遇其臣无咎虞翻曰五動為君晉坎為臣二之五隔三艮為止故不及其君止如承三得正體姤"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三弗過防之從或戕之凶",
+      "start_char": 1066,
+      "end_char": 1184,
+      "char_count": 116,
+      "line_count": 13,
+      "preview": "九三弗過防之從或戕之凶虞翻曰防防四也失位從或而欲折之初戕殺也離為戈兵三從離上入坤折四死大過中故從或戕之凶也象曰從或戕之凶如何也虞翻曰三來戕四故凶如何也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四无咎弗過遇之",
+      "start_char": 1184,
+      "end_char": 1361,
+      "char_count": 175,
+      "line_count": 19,
+      "preview": "九四无咎弗過遇之九家易曰以陽居隂行過乎恭今雖失位進則遇五故无咎也四體震動位旣不正當動上居五不復過五故曰弗過遇之矣往厲必戒勿用永貞荀爽曰四往危五戒備於三故曰往厲必戒也勿長居四當動上五故用永貞象曰"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五密雲不雨自我西郊",
+      "start_char": 1361,
+      "end_char": 1555,
+      "char_count": 192,
+      "line_count": 21,
+      "preview": "六五密雲不雨自我西郊虞翻曰密小也晉坎在天為雲墜地成雨上來之三折坎入兑小為密坤為自我兌為西五動乾為郊故密雲不雨自我西郊也公弋取彼在穴虞翻曰公謂三也弋矰繳射也坎為弓彈離為鳥矢弋無矢也巽繩連鳥弋人鳥"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六弗遇過之飛鳥離之凶是謂災眚",
+      "start_char": 1555,
+      "end_char": 1730,
+      "char_count": 175,
+      "line_count": 19,
+      "preview": "上六弗遇過之飛鳥離之凶是謂災眚虞翻曰謂四巳變之坤上得之三故弗遇過之離為飛鳥公弋得之鳥下入艮手而死故飛鳥離之凶晉坎為災眚故是謂災眚矣象曰弗遇過之已亢也虞翻曰飛下稱亢晉上之三故已亢也序卦曰有過物者"
+    }
+  ]
+}

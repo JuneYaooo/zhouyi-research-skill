@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 34,
+  "name": "大壯",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/034_大壯.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/034_大壯.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/034_大壯.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_007.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_007.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷07",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 82,
+      "char_count": 80,
+      "line_count": 7,
+      "preview": "䷡(乾下/震上)大壯利貞虞翻曰陽息泰也壯傷也大謂四失位為隂所乘兌為毁折傷與五易位乃得正故利貞也"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰大壯大者壯也",
+      "start_char": 82,
+      "end_char": 246,
+      "char_count": 162,
+      "line_count": 19,
+      "preview": "彖曰大壯大者壯也侯果曰此卦本坤隂柔消弱剛大長壯故曰大壯也剛以動故壯荀爽曰乾剛震動陽從下升陽氣大動故壯也大壯利貞大者正也虞翻曰謂四進之五乃得正故大者正也正大而天地之情可見矣虞翻曰正大謂四之五成需"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雷在天上大壯",
+      "start_char": 246,
+      "end_char": 364,
+      "char_count": 116,
+      "line_count": 13,
+      "preview": "象曰雷在天上大壯崔憬曰乾下震上故曰雷在天上一曰雷陽氣也陽至於上卦能助於天威大壯之象也君子以非禮弗履陸績曰天尊雷卑君子見卑乘尊終必消除故象以為戒非禮不履"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九壯于趾征凶有孚",
+      "start_char": 364,
+      "end_char": 452,
+      "char_count": 86,
+      "line_count": 11,
+      "preview": "初九壯于趾征凶有孚虞翻曰趾謂四征行也震足為趾為征初得位四不征之五故凶坎為孚謂四上之五成坎已得應四故有孚象曰壯于趾其孚窮也虞翻曰應在乾終故其孚窮也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二貞吉象曰九二貞吉以中也",
+      "start_char": 452,
+      "end_char": 513,
+      "char_count": 59,
+      "line_count": 5,
+      "preview": "九二貞吉象曰九二貞吉以中也虞翻曰變得位故貞吉動體離故以中也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三小人用壯君子用罔貞厲",
+      "start_char": 513,
+      "end_char": 770,
+      "char_count": 255,
+      "line_count": 27,
+      "preview": "九三小人用壯君子用罔貞厲虞翻曰應在震也三陽君子小人謂上上逆故用壯謂二已變離離為罔三乘二故君子用罔體乾夕惕故貞厲也羝羊觸藩羸其角荀爽曰三與五同功為兌故曰羊終始陽位故曰羝藩謂四也三欲觸四而危之四反"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四貞吉悔亡藩決不羸壯于大輿之腹象曰藩決不",
+      "start_char": 770,
+      "end_char": 904,
+      "char_count": 132,
+      "line_count": 13,
+      "preview": "九四貞吉悔亡藩決不羸壯于大輿之腹象曰藩決不羸尚往也虞翻曰失位悔也之正得中故貞吉而悔亡矣體夬象故藩決震四上處五則藩毁壞故藩決不羸坤為大車為腹四之五折坤故壯于大車之腹而象曰尚往者謂上之五"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五喪羊于易无悔",
+      "start_char": 904,
+      "end_char": 1019,
+      "char_count": 113,
+      "line_count": 11,
+      "preview": "六五喪羊于易无悔虞翻曰四動成泰坤為喪也乾為易四上之五兌還屬乾故喪羊於易動各得正而處中和故无悔矣象曰喪羊于易位不當也案謂四五隂陽失正隂陽失正故曰位不當也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六羝羊觸藩不能退不能遂无攸利艱則吉",
+      "start_char": 1019,
+      "end_char": 1253,
+      "char_count": 234,
+      "line_count": 25,
+      "preview": "上六羝羊觸藩不能退不能遂无攸利艱則吉虞翻曰應在三故羝羊觸藩遂進也謂四已之五體坎上能變之巽巽為進退故不能退不能遂退則失位上則乘剛故无攸利坎為艱得位應三利上故艱則吉象曰不能退不能遂不詳也虞翻曰乾善"
+    }
+  ]
+}

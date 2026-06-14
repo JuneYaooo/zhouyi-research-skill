@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 26,
+  "name": "大畜",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/026_大畜.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/026_大畜.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/026_大畜.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_020.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_020.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/26大畜",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 245,
+      "char_count": 243,
+      "line_count": 13,
+      "preview": "䷙(乾下/艮上)大畜利貞不家食吉利渉大川音義(畜本又作蓄勑六/反義與小畜同艮)(宮二/世卦)疏(正義曰謂之大畜者乾健上進艮止在上止而/畜之能畜止剛健故曰大畜彖曰能止健大正)(也是能止健故為大畜"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰大畜剛健篤實輝光日新其德注凡物既厭而退",
+      "start_char": 245,
+      "end_char": 1179,
+      "char_count": 932,
+      "line_count": 49,
+      "preview": "彖曰大畜剛健篤實輝光日新其德注凡物既厭而退者弱也既榮而隕者薄也夫能輝光日新其德者唯剛健篤實也剛上而尚賢注謂上九也處上而大通剛來而不距尚賢之謂也能止健大正也注健莫過乾而能止之非夫大正未之能也不家"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天在山中大畜君子以多識前言往行以畜其德",
+      "start_char": 1179,
+      "end_char": 1385,
+      "char_count": 204,
+      "line_count": 11,
+      "preview": "象曰天在山中大畜君子以多識前言往行以畜其德注物之可畜於懐令德不散盡於此也音義(識如字又/音試劉作)(志行下/孟反)疏(正義曰天在山中者欲取徳積於身中故云/天在山中也君子以多識前言往行以畜其)("
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九有厲利已注四乃畜已未可犯也故進則有厲已",
+      "start_char": 1385,
+      "end_char": 1542,
+      "char_count": 155,
+      "line_count": 9,
+      "preview": "初九有厲利已注四乃畜已未可犯也故進則有厲已則利也象曰有厲利巳不犯災也注處健之始未果其健者故能利已音義(已夷止反下及注已則/能巳同或音紀姚同)疏(正義曰/初九雖)(有應扵四四乃抑畜扵巳已今若往則"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二輿說輹注五處畜盛未可犯也遇斯而進故輿說",
+      "start_char": 1542,
+      "end_char": 1826,
+      "char_count": 282,
+      "line_count": 15,
+      "preview": "九二輿說輹注五處畜盛未可犯也遇斯而進故輿說輹也居得其中能以其中不為馮河死而无悔遇難能止故无尤也象曰輿說輹中无尤也音義(輿音餘下同/本或作轝音)(同説吐活反注及下同馬云觧也輹音服又音福蜀才/本同"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三良馬逐利艱貞曰閑輿衛利有攸徃注凡物極則",
+      "start_char": 1826,
+      "end_char": 2268,
+      "char_count": 440,
+      "line_count": 27,
+      "preview": "九三良馬逐利艱貞曰閑輿衛利有攸徃注凡物極則反故畜極則通初二之進值於畜盛故不可以升至於九三升於上九而上九處天衢之亨塗徑大通進无違距可以馳騁故曰良馬逐也履當其位進得其時在乎通路不憂險阨故利艱貞也閑"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四童牛之牿元吉注處艮之始履得其位能止健初",
+      "start_char": 2268,
+      "end_char": 2532,
+      "char_count": 262,
+      "line_count": 15,
+      "preview": "六四童牛之牿元吉注處艮之始履得其位能止健初距不以角柔以止剛剛不敢犯抑銳之始以息强争豈唯獨利乃將有喜也象曰六四元吉有喜也音義(童牛/無角)(牛也廣蒼作犝劉云童妾也牿古毒反劉云牿之言角/也陸云牿當"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五豶豕之牙吉注豕牙横猾剛暴難制之物謂二也",
+      "start_char": 2532,
+      "end_char": 2852,
+      "char_count": 318,
+      "line_count": 17,
+      "preview": "六五豶豕之牙吉注豕牙横猾剛暴難制之物謂二也五處得尊位為畜之主二剛而進能豶其牙柔能制健禁暴抑盛豈唯能固其位乃將有慶也象曰六五之吉有慶也音義(豶符云反劉云豕去𫝑曰豶牙徐五加/反鄭讀為互剛暴一本作剛"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九何天之衢亨注處畜之極畜極則通大畜以至扵",
+      "start_char": 2852,
+      "end_char": 3029,
+      "char_count": 177,
+      "line_count": 11,
+      "preview": "上九何天之衢亨注處畜之極畜極則通大畜以至扵大亨之時何辭也猶云何畜乃天之衢亨也象曰何天之衢道大行也音義(何音河梁武帝音賀衢其俱反/馬云四逹謂之衢亨許庚反)疏(正義曰何天之衢亨者何謂語辭猶云何畜也"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 8,
+  "name": "比",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/008_比.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/008_比.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/008_比.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_003.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_003.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷03",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 305,
+      "char_count": 303,
+      "line_count": 27,
+      "preview": "䷇(坤下/坎上)比吉虞翻曰師二上之五得位衆隂頗從比而輔之故吉與大有旁通○子夏傳曰地得水而柔水得土而流比之象也夫凶者生乎乖爭今旣親比故云比吉也原筮元永貞无咎不寧方來後夫凶干寳曰比者坤之歸䰟也亦世"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰比吉也比輔也下順從也",
+      "start_char": 305,
+      "end_char": 561,
+      "char_count": 254,
+      "line_count": 31,
+      "preview": "彖曰比吉也比輔也下順從也崔憬曰下比於上是下順也原筮元永貞无咎以剛中也蜀才曰此本師卦案六五降二九二升五剛徃得中為比之主故能原究筮道以求長正而无咎矣不寧方來上下應也虞翻曰水性流動故不寧坤隂為方上下"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰地上有水比",
+      "start_char": 561,
+      "end_char": 687,
+      "char_count": 124,
+      "line_count": 13,
+      "preview": "象曰地上有水比何晏曰水性潤下今在地上更相浸潤比之義也先王以建萬國親諸侯虞翻曰先王謂五初陽已復震為建為諸侯坤為萬國為腹坎為心腹心親比故以建萬國親諸侯詩曰公侯腹心是其義也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六有孚比之无咎",
+      "start_char": 687,
+      "end_char": 898,
+      "char_count": 209,
+      "line_count": 23,
+      "preview": "初六有孚比之无咎虞翻曰孚謂五初失位變來得正故无咎也荀爽曰初在應外以喻殊俗聖王之信光被四表絶域殊俗皆來親比故无咎也有孚盈缶終來有它吉虞翻曰坤器為缶坎水流坤初動成屯屯者盈也故盈缶終變得正故終來有它"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二比之自内貞吉",
+      "start_char": 898,
+      "end_char": 1006,
+      "char_count": 106,
+      "line_count": 11,
+      "preview": "六二比之自内貞吉干寳曰二在坤中坤國之象也得位應五而體寛大君樂民人自得之象也故曰比之自内貞吉矣象曰比之自内不自失也崔憬曰自内而比不失已親也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三比之匪人",
+      "start_char": 1006,
+      "end_char": 1163,
+      "char_count": 155,
+      "line_count": 17,
+      "preview": "六三比之匪人虞翻曰匪非也失位无應三又多凶體剝傷象弑父弑君故曰匪人象曰比之匪人不亦傷乎干寳曰六三乙卯坤之鬼吏在比之家有土之君也周為木德卯為木辰同姓之國也爻失其位辰體隂賊管蔡之象也比建萬國唯去此人"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四外比之貞吉",
+      "start_char": 1163,
+      "end_char": 1295,
+      "char_count": 130,
+      "line_count": 13,
+      "preview": "六四外比之貞吉虞翻曰在外體故稱外得位比賢故貞吉也象曰外比於賢以從上也干寳曰四為三公在比之象而得其位上比聖主下御列國方伯之象也能外親九服賢德之君務宣上志綏萬邦也故曰外比於賢以從上也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五顯比",
+      "start_char": 1295,
+      "end_char": 1578,
+      "char_count": 281,
+      "line_count": 37,
+      "preview": "九五顯比虞翻曰五貴多功得位正中初三以變體重眀故顯比謂顯諸仁也王用三驅失前禽虞翻曰坎五稱王三驅謂驅下三隂不及於初故失前禽謂初已變成震震為鹿為驚走鹿之斯奔則失前禽也邑人不誡吉虞翻曰坤為邑師震為人師"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六比之无首凶",
+      "start_char": 1578,
+      "end_char": 1736,
+      "char_count": 158,
+      "line_count": 17,
+      "preview": "上六比之无首凶荀爽曰陽欲无首隂以大終隂而无首不以大終故凶也○虞翻曰首始也隂道无成而代有終无首凶象曰比之无首无所終也虞翻曰迷失道故无所終也序卦曰比必有所畜故受之以小畜崔憬曰下順從而上下應之則有所"
+    }
+  ]
+}

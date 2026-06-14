@@ -1,0 +1,236 @@
+{
+  "lesson": "p04",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 84,
+  "selected_count": 10,
+  "selected_dir": "keyframes_model_selected/p04",
+  "selected": [
+    {
+      "frame": "frame_0006.jpg",
+      "timestamp": "05:00",
+      "reason": "板书初步呈现《易经》经传结构与“十翼”概念",
+      "keywords": [
+        "经传结构",
+        "十翼",
+        "上下篇"
+      ],
+      "selected_path": "keyframes_model_selected/p04/frame_0006.jpg"
+    },
+    {
+      "frame": "frame_0014.jpg",
+      "timestamp": "13:00",
+      "reason": "完整列出“十翼”的具体构成（彖、象、繫辭等）",
+      "keywords": [
+        "十翼篇目",
+        "彖",
+        "象",
+        "繫辭"
+      ],
+      "selected_path": "keyframes_model_selected/p04/frame_0014.jpg"
+    },
+    {
+      "frame": "frame_0024.jpg",
+      "timestamp": "23:00",
+      "reason": "板书画出六爻，并标示对应的“三才”（天、人、地）位置",
+      "keywords": [
+        "六爻",
+        "三才",
+        "天人地"
+      ],
+      "selected_path": "keyframes_model_selected/p04/frame_0024.jpg"
+    },
+    {
+      "frame": "frame_0036.jpg",
+      "timestamp": "35:00",
+      "reason": "在“三才”图式基础上增加“理”、“事”等进一步的卦理分析",
+      "keywords": [
+        "三才",
+        "卦理",
+        "理",
+        "事"
+      ],
+      "selected_path": "keyframes_model_selected/p04/frame_0036.jpg"
+    },
+    {
+      "frame": "frame_0048.jpg",
+      "timestamp": "47:00",
+      "reason": "开始新的板书主题，涉及“鬼神”、“陰陽”、“變化”等概念",
+      "keywords": [
+        "鬼神",
+        "陰陽",
+        "變化"
+      ],
+      "selected_path": "keyframes_model_selected/p04/frame_0048.jpg"
+    },
+    {
+      "frame": "frame_0064.jpg",
+      "timestamp": "63:00",
+      "reason": "板书首次出现完整的六爻卦画，作为讲解基础图形",
+      "keywords": [
+        "卦画",
+        "六爻"
+      ],
+      "selected_path": "keyframes_model_selected/p04/frame_0064.jpg"
+    },
+    {
+      "frame": "frame_0070.jpg",
+      "timestamp": "69:00",
+      "reason": "板书新增卦爻位置标注，出现“初”、“上”等爻位专有名词",
+      "keywords": [
+        "爻位",
+        "初",
+        "上"
+      ],
+      "selected_path": "keyframes_model_selected/p04/frame_0070.jpg"
+    },
+    {
+      "frame": "frame_0077.jpg",
+      "timestamp": "76:00",
+      "reason": "板书新增变卦相关概念，出现“变”字及指示线条，讲解爻变",
+      "keywords": [
+        "变卦",
+        "动爻",
+        "变化"
+      ],
+      "selected_path": "keyframes_model_selected/p04/frame_0077.jpg"
+    },
+    {
+      "frame": "frame_0081.jpg",
+      "timestamp": "80:00",
+      "reason": "板书新增“正”、“反”等字样，引入卦象之间正反关系的概念",
+      "keywords": [
+        "正反卦",
+        "综卦",
+        "卦象关系"
+      ],
+      "selected_path": "keyframes_model_selected/p04/frame_0081.jpg"
+    },
+    {
+      "frame": "frame_0083.jpg",
+      "timestamp": "82:00",
+      "reason": "板书新增对卦画结构的线条标注，用于区分和讲解上下卦（内外卦）",
+      "keywords": [
+        "卦象结构",
+        "上下卦",
+        "内外卦"
+      ],
+      "selected_path": "keyframes_model_selected/p04/frame_0083.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0006.jpg",
+          "timestamp": "05:00",
+          "reason": "板书初步呈现《易经》经传结构与“十翼”概念",
+          "keywords": [
+            "经传结构",
+            "十翼",
+            "上下篇"
+          ]
+        },
+        {
+          "frame": "frame_0014.jpg",
+          "timestamp": "13:00",
+          "reason": "完整列出“十翼”的具体构成（彖、象、繫辭等）",
+          "keywords": [
+            "十翼篇目",
+            "彖",
+            "象",
+            "繫辭"
+          ]
+        },
+        {
+          "frame": "frame_0024.jpg",
+          "timestamp": "23:00",
+          "reason": "板书画出六爻，并标示对应的“三才”（天、人、地）位置",
+          "keywords": [
+            "六爻",
+            "三才",
+            "天人地"
+          ]
+        },
+        {
+          "frame": "frame_0036.jpg",
+          "timestamp": "35:00",
+          "reason": "在“三才”图式基础上增加“理”、“事”等进一步的卦理分析",
+          "keywords": [
+            "三才",
+            "卦理",
+            "理",
+            "事"
+          ]
+        },
+        {
+          "frame": "frame_0048.jpg",
+          "timestamp": "47:00",
+          "reason": "开始新的板书主题，涉及“鬼神”、“陰陽”、“變化”等概念",
+          "keywords": [
+            "鬼神",
+            "陰陽",
+            "變化"
+          ]
+        }
+      ],
+      "dropped_summary": "其余帧多为讲者在同一板书前讲解的动作变化、书写过程中的未完成画面，或讲者遮挡了关键板书，信息重复度高",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0064.jpg",
+          "timestamp": "63:00",
+          "reason": "板书首次出现完整的六爻卦画，作为讲解基础图形",
+          "keywords": [
+            "卦画",
+            "六爻"
+          ]
+        },
+        {
+          "frame": "frame_0070.jpg",
+          "timestamp": "69:00",
+          "reason": "板书新增卦爻位置标注，出现“初”、“上”等爻位专有名词",
+          "keywords": [
+            "爻位",
+            "初",
+            "上"
+          ]
+        },
+        {
+          "frame": "frame_0077.jpg",
+          "timestamp": "76:00",
+          "reason": "板书新增变卦相关概念，出现“变”字及指示线条，讲解爻变",
+          "keywords": [
+            "变卦",
+            "动爻",
+            "变化"
+          ]
+        },
+        {
+          "frame": "frame_0081.jpg",
+          "timestamp": "80:00",
+          "reason": "板书新增“正”、“反”等字样，引入卦象之间正反关系的概念",
+          "keywords": [
+            "正反卦",
+            "综卦",
+            "卦象关系"
+          ]
+        },
+        {
+          "frame": "frame_0083.jpg",
+          "timestamp": "82:00",
+          "reason": "板书新增对卦画结构的线条标注，用于区分和讲解上下卦（内外卦）",
+          "keywords": [
+            "卦象结构",
+            "上下卦",
+            "内外卦"
+          ]
+        }
+      ],
+      "dropped_summary": "大部分未选帧为讲者在讲台前走动、手势变化，但黑板核心知识点无实质性新增，或者是板书书写过程中的过渡画面。",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "84 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

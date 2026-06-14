@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 27,
+  "name": "頤",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/027_頤.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/027_頤.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/027_頤.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_006.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_006.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷06",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 346,
+      "char_count": 344,
+      "line_count": 35,
+      "preview": "䷚(震下/艮上)頤貞吉虞翻曰晉四之初與大過旁通養正則吉謂三爻之正五上易位故頤貞吉反覆不衰與乾坤坎離大過小過中孚同義故不從臨觀四隂二陽之例或以臨二之上兌為口故有口實也觀頤虞翻曰離為目故觀頤觀其所"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰頤貞吉養正則吉也",
+      "start_char": 346,
+      "end_char": 748,
+      "char_count": 400,
+      "line_count": 43,
+      "preview": "彖曰頤貞吉養正則吉也姚信曰以陽養隂動於下止於上各得其正則吉也○宋衷曰頤者所由飲食自養也君子割不正不食況非其食乎是故所養必得賢眀自求口實必得體宜是謂養正也觀頤觀其所養也侯果曰王者所養養賢則吉也自"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山下有雷頤",
+      "start_char": 748,
+      "end_char": 890,
+      "char_count": 140,
+      "line_count": 15,
+      "preview": "象曰山下有雷頤劉表曰山止於上雷動於下頤之象也君子以愼言語節飲食荀爽曰雷為號令今在山中閉藏故愼言語雷動於上以陽食隂艮以止之故節飲食也言出乎身加乎民故愼言語所以養人也飲食不節殘賊羣生故節飲食以養物"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九舍爾靈龜觀我朶頤凶",
+      "start_char": 890,
+      "end_char": 1046,
+      "char_count": 154,
+      "line_count": 15,
+      "preview": "初九舍爾靈龜觀我朶頤凶虞翻曰晉離為龜四之初故舍爾靈龜艮為我震為動謂四失離入坤遠應多懼故凶矣象曰觀我朶頤亦不足貴也侯果曰初本五也五互體艮艮為山龜自五降初則為頤矣是舍爾靈龜之德來觀朶頤之饌貪禄致凶"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二顚頤拂經于丘頤征凶",
+      "start_char": 1046,
+      "end_char": 1163,
+      "char_count": 115,
+      "line_count": 13,
+      "preview": "六二顚頤拂經于丘頤征凶王肅曰養下曰顚拂違也經常也丘小山謂六五也二宜應五反下養初豈非顚頤違常於五也故曰拂經于丘矣拂丘雖阻常理養下故謂養賢上旣无應征必凶矣故曰征凶象曰六二征凶行失類也侯果曰正則失養"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三拂頤貞凶十年勿用无攸利",
+      "start_char": 1163,
+      "end_char": 1273,
+      "char_count": 108,
+      "line_count": 11,
+      "preview": "六三拂頤貞凶十年勿用无攸利虞翻曰三失位體剥不正相應弑父弑君故貞凶坤為十年動无所應故十年勿用无攸利也象曰十年勿用道大悖也虞翻曰弑父弑君故大悖也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四顚頤吉虎視眈眈其欲逐逐无咎",
+      "start_char": 1273,
+      "end_char": 1509,
+      "char_count": 234,
+      "line_count": 23,
+      "preview": "六四顚頤吉虎視眈眈其欲逐逐无咎王弼曰履得其位而應於初以上養下得頤之義故曰顚頤吉下交近瀆則咎矣故虎視眈眈威而不猛其欲逐逐而尚敦實修此二者乃得全其吉而无咎矣觀其自養則養正察其所養則養賢頤爻之貴斯為"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五拂經居貞吉不可涉大川",
+      "start_char": 1509,
+      "end_char": 1640,
+      "char_count": 129,
+      "line_count": 13,
+      "preview": "六五拂經居貞吉不可涉大川虞翻曰失位故拂經无應順上故居貞吉艮為居也涉上成坎承陽无應故不可涉大川矣象曰居貞之吉順以從上也王弼曰以隂居陽拂頤之義也无應於下而比於上故宜居貞順而從上則吉"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九由頤厲吉",
+      "start_char": 1640,
+      "end_char": 1800,
+      "char_count": 160,
+      "line_count": 17,
+      "preview": "上九由頤厲吉虞翻曰由自從也體剝居上衆隂順承故由頤失位故厲以坤艮自輔故吉也利涉大川象曰由頤厲吉大有慶也虞翻曰失位厲危之五得正成坎坎為大川故利涉大川變陽得位故大有慶也序卦曰不養則不可動故受之以大過"
+    }
+  ]
+}

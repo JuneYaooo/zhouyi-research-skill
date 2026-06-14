@@ -1,0 +1,4189 @@
+{
+  "generated_at": "2026-06-13T00:13:16",
+  "source_courses": [
+    {
+      "id": "course-001",
+      "name": "周易",
+      "quality": {
+        "counts": {
+          "lessons": 6,
+          "concepts": 10,
+          "topics": 4,
+          "methods": 5,
+          "quotes": 0,
+          "evidence": 388,
+          "study_paths": 6,
+          "boundaries": 5
+        },
+        "missing_recommended_fields": [
+          "quotes"
+        ],
+        "status": "usable"
+      }
+    },
+    {
+      "id": "course-002",
+      "name": "林義正《易經》解讀",
+      "quality": {
+        "counts": {
+          "lessons": 14,
+          "concepts": 0,
+          "topics": 0,
+          "methods": 0,
+          "quotes": 0,
+          "evidence": 200,
+          "study_paths": 0,
+          "boundaries": 0
+        },
+        "missing_recommended_fields": [
+          "concepts",
+          "topics",
+          "methods",
+          "quotes",
+          "study_paths"
+        ],
+        "status": "usable"
+      }
+    }
+  ],
+  "counts": {
+    "total": 588,
+    "by_course": {
+      "course-001": 388,
+      "course-002": 200
+    },
+    "by_type": {
+      "distillation": 5,
+      "document_manifest": 6,
+      "document_ocr": 296,
+      "document_raw_html": 70,
+      "document_raw_text": 16,
+      "model_keyframe_manifest": 14,
+      "model_keyframe_summary": 1,
+      "model_selected_keyframe": 166,
+      "transcript": 14
+    }
+  },
+  "evidence": [
+    {
+      "type": "distillation",
+      "path": "source_courses/zhouyi/course_distillation_zhouyi_seed.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_appendix/065_系辭上.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_appendix/066_系辭下.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_appendix/067_說卦.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_appendix/068_序卦.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_appendix/069_雜卦.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/001_乾.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/002_坤.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/003_屯.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/004_蒙.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/005_需.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/006_訟.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/007_師.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/008_比.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/009_小畜.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/010_履.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/011_泰.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/012_否.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/013_同人.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/014_大有.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/015_謙.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/016_豫.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/017_隨.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/018_蠱.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/019_臨.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/020_觀.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/021_噬嗑.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/022_賁.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/023_剝.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/024_復.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/025_無妄.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/026_大畜.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/027_頤.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/028_大過.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/029_坎.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/030_離.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/031_咸.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/032_恆.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/033_遯.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/034_大壯.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/035_晉.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/036_明夷.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/037_家人.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/038_睽.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/039_蹇.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/040_解.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/041_損.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/042_益.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/043_夬.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/044_姤.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/045_萃.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/046_升.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/047_困.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/048_井.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/049_革.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/050_鼎.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/051_震.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/052_艮.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/053_漸.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/054_歸妹.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/055_豐.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/056_旅.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/057_巽.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/058_兌.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/059_渙.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/060_節.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/061_中孚.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/062_小過.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/063_既濟.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/by_hexagram/064_未濟.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/commentary_research_guide.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/commentary_source_inventory.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/distilled/kong-yingda-zhouyi-zhengyi.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/distilled/li-dingzuo-zhouyi-jijie.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/distilled/wang-bi-zhouyi-zhu.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/distilled/zhu-xi-zhouyi-benyi.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapter_index.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/001_乾_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/002_坤_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/003_屯_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/004_蒙_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/005_需_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/006_訟_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/007_師_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/008_比_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/009_小畜_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/010_履_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/011_泰_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/012_否_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/013_同人_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/014_大有_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/015_謙_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/016_豫_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/017_隨_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/018_蠱_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/019_臨_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/020_觀_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/021_噬嗑_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/022_賁_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/023_剝_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/024_復_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/025_無妄_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/026_大畜_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/027_頤_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/028_大過_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/029_坎_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/030_離_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/031_咸_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/032_恆_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/033_遯_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/034_大壯_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/035_晉_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/036_明夷_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/037_家人_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/038_睽_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/039_蹇_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/040_解_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/041_損_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/042_益_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/043_夬_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/044_姤_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/045_萃_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/046_升_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/047_困_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/048_井_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/049_革_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/050_鼎_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/051_震_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/052_艮_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/053_漸_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/054_歸妹_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/055_豐_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/056_旅_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/057_巽_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/058_兌_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/059_渙_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/060_節_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/061_中孚_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/062_小過_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/063_既濟_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/064_未濟_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/065_系辭上_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/066_系辭下_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/067_說卦_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/068_序卦_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/069_雜卦_quanxue.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/fetch_status.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/fetch_status.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volume_index.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_000.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_001.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_002.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_003.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_004.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_005.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_006.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_007.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_008.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_009.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_010.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_011.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_012.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_013.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volumes/KR1a0031_014.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/commentaries/wang_bi_concept_index.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_001_004_seed.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/001_乾.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/002_坤.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/003_屯.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/004_蒙.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/005_需.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/006_訟.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/007_師.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/008_比.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/009_小畜.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/010_履.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/011_泰.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/012_否.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/013_同人.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/014_大有.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/015_謙.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/016_豫.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/017_隨.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/018_蠱.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/019_臨.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/020_觀.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/021_噬嗑.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/022_賁.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/023_剝.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/024_復.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/025_無妄.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/026_大畜.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/027_頤.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/028_大過.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/029_坎.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/030_離.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/031_咸.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/032_恆.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/033_遯.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/034_大壯.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/035_晉.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/036_明夷.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/037_家人.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/038_睽.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/039_蹇.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/040_解.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/041_損.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/042_益.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/043_夬.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/044_姤.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/045_萃.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/046_升.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/047_困.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/048_井.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/049_革.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/050_鼎.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/051_震.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/052_艮.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/053_漸.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/054_歸妹.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/055_豐.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/056_旅.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/057_巽.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/058_兌.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/059_渙.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/060_節.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/061_中孚.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/062_小過.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/063_既濟.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_distilled/064_未濟.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/001_乾.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/002_坤.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/003_屯.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/004_蒙.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/005_需.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/006_訟.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/007_師.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/008_比.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/009_小畜.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/010_履.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/011_泰.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/012_否.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/013_同人.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/014_大有.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/015_謙.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/016_豫.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/017_隨.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/018_蠱.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/019_臨.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/020_觀.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/021_噬嗑.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/022_賁.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/023_剝.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/024_復.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/025_無妄.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/026_大畜.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/027_頤.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/028_大過.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/029_坎.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/030_離.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/031_咸.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/032_恆.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/033_遯.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/034_大壯.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/035_晉.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/036_明夷.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/037_家人.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/038_睽.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/039_蹇.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/040_解.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/041_損.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/042_益.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/043_夬.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/044_姤.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/045_萃.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/046_升.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/047_困.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/048_井.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/049_革.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/050_鼎.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/051_震.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/052_艮.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/053_漸.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/054_歸妹.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/055_豐.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/056_旅.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/057_巽.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/058_兌.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/059_渙.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/060_節.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/061_中孚.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/062_小過.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/063_既濟.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/hexagrams_raw/064_未濟.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/source_inventory.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/zhouyi/documents/video_course_inventory.md",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_manifest",
+      "path": "source_courses/zhouyi/documents/commentaries/commentary_distillation_index.json",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_manifest",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapter_index.json",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_manifest",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/volume_index.json",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_manifest",
+      "path": "source_courses/zhouyi/documents/commentaries/wang_bi_concept_index.json",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_manifest",
+      "path": "source_courses/zhouyi/documents/hexagram_distillation_index.json",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_manifest",
+      "path": "source_courses/zhouyi/documents/hexagram_index.json",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/001_乾_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/002_坤_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/003_屯_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/004_蒙_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/005_需_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/006_訟_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/007_師_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/008_比_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/009_小畜_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/010_履_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/011_泰_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/012_否_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/013_同人_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/014_大有_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/015_謙_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/016_豫_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/017_隨_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/018_蠱_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/019_臨_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/020_觀_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/021_噬嗑_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/022_賁_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/023_剝_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/024_復_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/025_無妄_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/026_大畜_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/027_頤_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/028_大過_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/029_坎_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/030_離_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/031_咸_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/032_恆_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/033_遯_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/034_大壯_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/035_晉_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/036_明夷_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/037_家人_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/038_睽_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/039_蹇_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/040_解_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/041_損_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/042_益_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/043_夬_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/044_姤_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/045_萃_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/046_升_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/047_困_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/048_井_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/049_革_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/050_鼎_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/051_震_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/052_艮_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/053_漸_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/054_歸妹_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/055_豐_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/056_旅_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/057_巽_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/058_兌_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/059_渙_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/060_節_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/061_中孚_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/062_小過_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/063_既濟_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/064_未濟_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/065_系辭上_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/066_系辭下_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/067_說卦_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/068_序卦_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/chapters/069_雜卦_quanxue.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_html",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/wang-bi-zhouyi-zhu/ctext_index.html",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_000.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_001.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_002.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_003.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_004.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_005.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_006.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_007.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_008.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_009.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_010.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_011.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_012.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_013.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/commentaries/raw/zhu-xi-zhouyi-benyi/kanripo/KR1a0031_014.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "document_raw_text",
+      "path": "source_courses/zhouyi/documents/raw/gutenberg_yijing_pg25501.txt",
+      "granularity": "file",
+      "source_course": "周易",
+      "source_course_id": "course-001"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p01_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p02_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p03_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p04_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p05_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p06_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p07_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p08_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p09_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p10_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p11_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p12_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p13_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "transcript",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/transcripts/p14_audio_transcript.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p01_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p02_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p03_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p04_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p05_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p06_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p07_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p08_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p09_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p10_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p11_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p12_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p13_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p14_model_keyframes_manifest.json",
+      "granularity": "media",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_keyframe_summary",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/model_keyframe_summary.md",
+      "granularity": "course",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0026.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0035.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0043.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0048.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0053.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0058.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0063.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0065.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0069.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0073.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p02/frame_0014.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p02/frame_0020.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p02/frame_0021.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p02/frame_0023.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p02/frame_0028.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p02/frame_0036.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p02/frame_0042.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p02/frame_0043.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p02/frame_0049.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p02/frame_0075.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p02/frame_0078.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0011.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0023.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0039.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0041.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0047.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0057.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0063.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0069.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0078.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0084.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0095.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0116.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0128.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0139.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0144.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0145.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p04/frame_0006.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p04/frame_0014.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p04/frame_0024.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p04/frame_0036.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p04/frame_0048.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p04/frame_0064.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p04/frame_0070.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p04/frame_0077.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p04/frame_0081.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p04/frame_0083.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0001.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0015.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0025.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0032.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0037.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0042.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0047.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0056.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0066.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0073.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0079.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0090.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0021.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0027.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0028.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0034.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0042.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0048.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0050.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0053.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0060.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0064.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0072.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0079.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0084.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p07/frame_0018.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p07/frame_0027.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p07/frame_0035.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p07/frame_0038.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p07/frame_0043.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p07/frame_0047.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p07/frame_0056.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p07/frame_0072.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p07/frame_0076.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0004.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0010.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0028.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0038.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0048.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0049.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0058.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0069.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0074.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0084.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0088.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0095.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0097.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p08/frame_0098.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p09/frame_0012.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p09/frame_0022.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p09/frame_0031.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p09/frame_0035.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p09/frame_0043.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p09/frame_0048.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p09/frame_0055.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p09/frame_0066.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p09/frame_0072.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p09/frame_0078.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p09/frame_0084.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p09/frame_0089.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p09/frame_0093.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0003.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0008.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0014.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0020.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0027.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0033.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0038.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0043.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0050.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0064.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0072.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0096.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0097.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p11/frame_0012.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p11/frame_0016.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p11/frame_0024.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p11/frame_0031.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p11/frame_0041.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p11/frame_0046.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p11/frame_0048.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p11/frame_0051.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p11/frame_0094.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p12/frame_0008.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p12/frame_0013.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p12/frame_0021.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p12/frame_0025.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p12/frame_0032.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p12/frame_0048.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p12/frame_0059.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p12/frame_0068.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p12/frame_0076.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p12/frame_0085.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p12/frame_0091.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p12/frame_0094.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p13/frame_0028.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p13/frame_0032.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p13/frame_0038.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p13/frame_0044.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p13/frame_0048.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p13/frame_0051.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p13/frame_0066.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p13/frame_0071.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p13/frame_0078.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p13/frame_0090.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p13/frame_0095.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p13/frame_0097.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p13/frame_0098.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p14/frame_0018.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p14/frame_0025.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p14/frame_0028.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p14/frame_0032.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p14/frame_0043.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p14/frame_0048.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p14/frame_0051.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p14/frame_0067.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p14/frame_0077.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p14/frame_0092.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p14/frame_0097.jpg",
+      "granularity": "frame",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "distillation",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/course_distillation_2026-06-09.json",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "distillation",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/course_distillation_2026-06-09.md",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "distillation",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/course_distillation_linyizheng_extractive.md",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "distillation",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/course_distillation_seed.md",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    },
+    {
+      "type": "document_ocr",
+      "path": "source_courses/lin-yizheng-yijing-jiedu/documents/material_download_attempts.md",
+      "granularity": "file",
+      "source_course": "林義正《易經》解讀",
+      "source_course_id": "course-002"
+    }
+  ],
+  "notes": [
+    "Paths are package-relative paths under references/.",
+    "Packaged Skill references also copy each source workspace under references/source_courses/<source-dir-name>/."
+  ]
+}

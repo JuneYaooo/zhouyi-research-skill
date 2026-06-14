@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 48,
+  "name": "井",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/048_井.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/048_井.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/048_井.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_010.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_010.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷10",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 524,
+      "char_count": 522,
+      "line_count": 55,
+      "preview": "䷯(巽下/坎上)井鄭𤣥曰坎水也巽木桔槹也互體離兌離外堅中虚瓶也兌為暗澤泉口也言桔槔引瓶下入泉口汲水而出井之象也井以汲人水无空竭猶人君以政教養天下惠澤无窮也改邑不改井虞翻曰泰初之五也坤為邑乾初之"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰巽乎水而上水井",
+      "start_char": 524,
+      "end_char": 941,
+      "char_count": 415,
+      "line_count": 49,
+      "preview": "彖曰巽乎水而上水井荀爽曰巽乎水謂隂下謂巽也而上水謂陽上為坎也木入水出井之象也井養而不窮也虞翻曰兌口飲水坎為通往來井井故養不窮也改邑不改井乃以剛中也荀爽曰剛得中故為改邑柔不得中故為不改井也无喪无"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰木上有水井",
+      "start_char": 941,
+      "end_char": 1045,
+      "char_count": 102,
+      "line_count": 11,
+      "preview": "象曰木上有水井王弼曰木上有水上水之象也水以養而不窮也君子以勞民勸相虞翻曰君子謂泰乾也坤為民初上成坎為勸故勞民勸相相助也謂以陽助坤矣"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六井泥不食舊井无禽",
+      "start_char": 1045,
+      "end_char": 1306,
+      "char_count": 259,
+      "line_count": 25,
+      "preview": "初六井泥不食舊井无禽干寳曰在井之下體本土爻故曰泥也井而為泥則不可食故曰不食此託紂之穢政不可以養民也舊井謂殷之未喪師也亦皆清潔无水禽之穢又况泥土乎故舊井无禽矣象曰井泥不食下也舊井无禽時舍也虞翻曰"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二井谷射鮒甕敝漏",
+      "start_char": 1306,
+      "end_char": 1478,
+      "char_count": 170,
+      "line_count": 17,
+      "preview": "九二井谷射鮒甕敝漏虞翻曰巽為谷為鮒鮒小鮮也離為甕甕瓶毁缺羸其瓶凶故甕敝漏也象曰井谷射鮒无與也崔憬曰唯得於鮒无與於人也井之為道上汲者也今與五非應與初比則是若谷水不注唯及於魚故曰井谷射鮒也甕敝漏者"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三井渫不食為我心惻",
+      "start_char": 1478,
+      "end_char": 1728,
+      "char_count": 248,
+      "line_count": 23,
+      "preview": "九三井渫不食為我心惻荀爽曰渫去穢濁清潔之意也三者得正故曰井渫不得據隂喻不得用故曰不食道旣不行故我心惻可用汲王眀並受其福荀爽曰謂五可用汲三則王道眀而天下並受其福象曰井渫不食行惻也求王眀受福也干寳"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四井甃无咎",
+      "start_char": 1728,
+      "end_char": 1820,
+      "char_count": 90,
+      "line_count": 11,
+      "preview": "六四井甃无咎荀爽曰坎性下降嫌於從三能自脩正以甃輔五故无咎也象曰井甃无咎修井也虞翻曰修治也以瓦甓壘井稱甃坤為土初之五成離離火燒土為瓦治象故曰井甃无咎修井也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五井冽寒泉食",
+      "start_char": 1820,
+      "end_char": 1958,
+      "char_count": 136,
+      "line_count": 15,
+      "preview": "九五井冽寒泉食虞翻曰泉自下出稱井周七月夏之五月隂氣在下二已變坎十一月為寒泉初二已變體噬嗑食故冽寒泉食矣象曰寒泉之食中正也崔憬曰冽清潔也居中得正而比於上則是井渫水清旣寒且潔汲上可食於人者也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六井收勿幕有孚元吉",
+      "start_char": 1958,
+      "end_char": 2207,
+      "char_count": 249,
+      "line_count": 25,
+      "preview": "上六井收勿幕有孚元吉虞翻曰幕葢也收謂以轆轤收繘也坎為車應巽繩為繘故井收勿幕有孚謂五坎坎為孚故元吉也象曰元吉在上大成也虞翻曰謂初二已變成旣濟定故大成也○干寳曰處井上位在瓶之水也故曰井收幕覆也井以"
+    }
+  ]
+}

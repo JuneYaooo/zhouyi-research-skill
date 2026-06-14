@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 4,
+  "name": "蒙",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/004_蒙.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/004_蒙.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/004_蒙.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_014.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_014.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/04蒙",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 812,
+      "char_count": 810,
+      "line_count": 43,
+      "preview": "䷃(坎下/艮上)蒙亨匪我求童蒙童蒙求我初筮告再三瀆瀆則不告注筮者決疑之物也童蒙之來求我欲決所惑也決之不一不知所從則復惑也故初筮則告再三則瀆瀆蒙也能爲初筮其唯二乎以剛處中能斷夫疑者也利貞注蒙之所"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰蒙山下有險險而止蒙注退則困險進則閡山不",
+      "start_char": 812,
+      "end_char": 1310,
+      "char_count": 496,
+      "line_count": 31,
+      "preview": "彖曰蒙山下有險險而止蒙注退則困險進則閡山不知所適蒙之義也蒙亨以亨行時中也注時之所願惟願亨也以亨行之得時中也匪我求童蒙童蒙求我志應也注我謂非童蒙者也非童蒙者即陽也凡不識者求問識者識者不求所告闇者"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山下出泉蒙注山下出泉未知所適蒙之象也君",
+      "start_char": 1310,
+      "end_char": 1515,
+      "char_count": 203,
+      "line_count": 11,
+      "preview": "象曰山下出泉蒙注山下出泉未知所適蒙之象也君子以果行育德注果行者初筮之義也育德者養正之功也音義(行下孟反注及/六三注象同)疏(正義曰山下出泉未有所/適之處是險而止故蒙昧)(之象也君子以果行育德者"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六發蒙利用刑人用說桎梏以徃吝注處蒙之初二",
+      "start_char": 1515,
+      "end_char": 1918,
+      "char_count": 401,
+      "line_count": 21,
+      "preview": "初六發蒙利用刑人用說桎梏以徃吝注處蒙之初二照其上故蒙發也蒙發疑明刑說當也以徃吝刑不可長也象曰利用刑人以正法也注刑人之道道所惡也以正法制故刑人也音義(說吐活反注同徐又音稅桎/音質梏古毒反在足曰桎"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二包蒙吉納婦吉子克家注以剛居中童蒙所歸包",
+      "start_char": 1918,
+      "end_char": 2272,
+      "char_count": 352,
+      "line_count": 21,
+      "preview": "九二包蒙吉納婦吉子克家注以剛居中童蒙所歸包而不距則逺近咸至故曰包蒙吉也婦者配已而成德者也體陽而能包蒙以剛而能居中以此納配物莫不應故納婦吉也處于卦内以剛接柔親而得中能幹其任施之於子克家之義象曰子"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三勿用取女見金夫不有躬无攸利注童蒙之時陰",
+      "start_char": 2272,
+      "end_char": 2345,
+      "char_count": 71,
+      "line_count": 5,
+      "preview": "六三勿用取女見金夫不有躬无攸利注童蒙之時陰求於陽晦求於明各求發其昧者也六三在下卦之上"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九在上卦之上男女之義也上不求三而三求上女",
+      "start_char": 2345,
+      "end_char": 2646,
+      "char_count": 299,
+      "line_count": 17,
+      "preview": "上九在上卦之上男女之義也上不求三而三求上女先求男者也女之爲體正行以待命者也見剛夫而求之故曰不有躬也施之於女行在不順故勿用取女而无攸利象曰勿用取女行不順也音義(取七住反本又/作娶下及注同)疏(正"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四困蒙吝注獨逺於陽處兩陰之中闇莫之發故曰",
+      "start_char": 2646,
+      "end_char": 2858,
+      "char_count": 210,
+      "line_count": 11,
+      "preview": "六四困蒙吝注獨逺於陽處兩陰之中闇莫之發故曰困蒙也困於蒙昧不能比賢以發其志亦以鄙矣故曰吝也象曰困蒙之吝獨遠實也注陽稱實也音義(逺于/萬反)(下文同比/毘志反)疏(正義曰此釋六四爻辭也六四在兩陰之"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五童蒙吉注以夫陰質居於尊位不自任察而委於",
+      "start_char": 2858,
+      "end_char": 3487,
+      "char_count": 629,
+      "line_count": 37,
+      "preview": "六五童蒙吉注以夫陰質居於尊位不自任察而委於二付物以能不勞聰明功斯克矣故曰童蒙吉象曰童蒙之吉順以巽也注委物以能不先不爲順以巽也音義(巽音遜鄭/云當作遜)疏(正義曰言六五以陰居於尊位其應在/二二剛"
+    }
+  ]
+}

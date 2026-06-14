@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 29,
+  "name": "坎",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/029_坎.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/029_坎.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/029_坎.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_020.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_020.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/29坎",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 537,
+      "char_count": 535,
+      "line_count": 29,
+      "preview": "䷜(坎下/坎上)習坎注坎險陷之名也習謂便習之有孚維心亨注剛正在内有孚者也陽不外𤼵而在乎内心亨者也行有尚注内亨外闇内剛外順以此行險行有尚也音義(習/便)(習也重也劉云水流行不休故曰習坎徐苦感反本"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰習坎重險也注坎以險為用故特名曰重險言習",
+      "start_char": 537,
+      "end_char": 1472,
+      "char_count": 933,
+      "line_count": 51,
+      "preview": "彖曰習坎重險也注坎以險為用故特名曰重險言習坎者習乎重險也水流而不盈行險而不失其信注險陗之極故水流而不能盈也處至險而不失剛中行險而不失其信者習坎之謂也維心亨乃以剛中也行有尚往有功也注便習於坎而之"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰水洊至習坎注重險懸絶故水洊至也不以坎為",
+      "start_char": 1472,
+      "end_char": 1779,
+      "char_count": 305,
+      "line_count": 19,
+      "preview": "象曰水洊至習坎注重險懸絶故水洊至也不以坎為隔絶相仍而至習乎坎也君子以常德行習教事注至險未夷教不可廢故以常德行而習教事也習於坎然後乃能不以險難為困而德行不失常也故則夫習坎以常德行而習教事也音義("
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六習坎入于坎窞凶注習坎者習為險難之事也最",
+      "start_char": 1779,
+      "end_char": 2015,
+      "char_count": 234,
+      "line_count": 15,
+      "preview": "初六習坎入于坎窞凶注習坎者習為險難之事也最處坎底入坎窞者也處重險而復入坎底其道凶也行險而不能自濟習坎而入坎窞失道而窮在坎底上无應援可以自濟是以凶也象曰習坎入坎失道凶也音義(窞徒坎反説文云坎中更"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二坎有險求小得注履失其位故曰坎上無應援故",
+      "start_char": 2015,
+      "end_char": 2214,
+      "char_count": 197,
+      "line_count": 13,
+      "preview": "九二坎有險求小得注履失其位故曰坎上無應援故曰有險坎而有險未能出險之中也處中而與初三相得故可以求小得也初三未足以為援故曰小得也象曰求小得未出中也疏(正義曰坎有險者履失其位故/曰坎也上无應援故曰有"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三來之坎坎險且枕入于坎窞勿用注既履非其位",
+      "start_char": 2214,
+      "end_char": 2537,
+      "char_count": 321,
+      "line_count": 19,
+      "preview": "六三來之坎坎險且枕入于坎窞勿用注既履非其位而又處両坎之間出則之坎居則亦坎故曰來之坎坎也枕者枝而不安之謂也出則无之處則无安故曰險且枕也來之皆坎无所用之徒勞而已象曰來之坎坎終无功也音義(險如字古文"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四樽酒簋貳用缶納約自牖終无咎注處重險而履",
+      "start_char": 2537,
+      "end_char": 2965,
+      "char_count": 426,
+      "line_count": 25,
+      "preview": "六四樽酒簋貳用缶納約自牖終无咎注處重險而履正以柔居柔履得其位以承於五五亦得位剛柔各得其所不相犯位皆无餘應以相承比明信顯著不存外飾處坎以斯雖復一樽之酒二簋之食瓦缶之器納此至約自進扵牖乃可羞之於王"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五坎不盈祗既平无咎注為坎之主而无應輔可以",
+      "start_char": 2965,
+      "end_char": 3242,
+      "char_count": 275,
+      "line_count": 17,
+      "preview": "九五坎不盈祗既平无咎注為坎之主而无應輔可以自佐未能盈坎者也坎之不盈則險不盡矣祗辭也為坎之主盡平乃无咎故曰祗既平无咎也説既平乃无咎明九五未免於咎也象曰坎不盈中未大也音義(祗/音)(支又祁支反鄭云"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六係用徽纆寘于叢棘三嵗不得凶注險陗之極不",
+      "start_char": 3242,
+      "end_char": 3586,
+      "char_count": 344,
+      "line_count": 19,
+      "preview": "上六係用徽纆寘于叢棘三嵗不得凶注險陗之極不可升也嚴法峻整難可犯也宜其囚執寘于思過之地三嵗險道之夷也險終乃反故三嵗不得自修三嵗乃可以求復故曰三嵗不得凶也象曰上六失道凶三嵗也音義(徽許韋反纆音墨劉"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 37,
+  "name": "家人",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/037_家人.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/037_家人.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/037_家人.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_008.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_008.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷08",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 97,
+      "char_count": 95,
+      "line_count": 9,
+      "preview": "䷤(離下/巽上)家人利女貞虞翻曰遯初之四也女謂離巽二四得正故利女貞也○馬融曰家人以女為奥主長女中女各得其正故特曰利女貞矣"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰家人女正位乎内男正位乎外",
+      "start_char": 97,
+      "end_char": 523,
+      "char_count": 424,
+      "line_count": 47,
+      "preview": "彖曰家人女正位乎内男正位乎外王弼曰謂二五也家人之義以内為本者也故先説女矣男女正天地之大義也虞翻曰遯乾為天三動坤為地男得天正於五女得地正於二故天地之大義也家人有嚴君焉父母之謂也荀爽曰離巽之中有乾"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰風自火出家人",
+      "start_char": 523,
+      "end_char": 693,
+      "char_count": 168,
+      "line_count": 17,
+      "preview": "象曰風自火出家人馬融曰木生火火以木為家故曰家人火生於木得風而盛猶夫婦之道相須而成君子以言有物而行有恒荀爽曰風火相與必附於物物大火大物小火小君子之言必因其位位大言大位小言小不在其位不謀其政故言有"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九閑有家悔亡象曰閑有家志未變也",
+      "start_char": 693,
+      "end_char": 797,
+      "char_count": 102,
+      "line_count": 9,
+      "preview": "初九閑有家悔亡象曰閑有家志未變也荀爽曰初在潛位未干國政閑習家事而已未得治官故悔居家理治可移於官守之以正故悔亡而未變從國之事故曰志未變也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二无攸遂在中饋貞吉",
+      "start_char": 797,
+      "end_char": 934,
+      "char_count": 135,
+      "line_count": 13,
+      "preview": "六二无攸遂在中饋貞吉荀爽曰六二處和得正得正有應有應有實隂道之至美者也坤道順從故无所得遂供餚中饋酒食是議故曰中饋居中守正永貞其志則吉故曰貞吉也象曰六二之吉順以巽也九家易曰謂二居貞巽順於五則吉矣"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三家人嗃嗃悔厲吉婦子嘻嘻終吝",
+      "start_char": 934,
+      "end_char": 1125,
+      "char_count": 189,
+      "line_count": 17,
+      "preview": "九三家人嗃嗃悔厲吉婦子嘻嘻終吝王弼曰以陽居陽剛嚴者也處下體之極為一家之長行與其慢也寧過乎恭家與其瀆也寧過乎嚴是以家雖嗃嗃悔厲猶得吉也婦子嘻嘻失家節也○侯果曰嗃嗃嚴也嘻嘻笑也象曰家人嗃嗃未失也婦"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四富家大吉象曰富家大吉順在位也",
+      "start_char": 1125,
+      "end_char": 1194,
+      "char_count": 67,
+      "line_count": 7,
+      "preview": "六四富家大吉象曰富家大吉順在位也虞翻曰三變體艮艮為篤實坤為大業得位應初順五乘三比據三陽故曰富家大吉順在位也謂順於五矣"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五王假有家勿恤吉",
+      "start_char": 1194,
+      "end_char": 1320,
+      "char_count": 124,
+      "line_count": 13,
+      "preview": "九五王假有家勿恤吉陸績曰假大也五得尊位據四應二以天下為家故曰王大有家天下正之故无所憂則吉象曰王假有家交相愛也虞翻曰乾為愛也二稱家三動成震五得交二初得交四故交相愛震為交也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九有孚威如終吉",
+      "start_char": 1320,
+      "end_char": 1499,
+      "char_count": 179,
+      "line_count": 19,
+      "preview": "上九有孚威如終吉虞翻曰謂三已變與上易位成坎坎為孚故有孚乾為威如自上之坤故威如易則得位故終吉也象曰威如之吉反身之謂也虞翻曰謂三動坤為身上之三成旣濟定故反身之謂此家道正正家而天下定矣序卦曰家道窮必"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 21,
+  "name": "噬嗑",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/021_噬嗑.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/021_噬嗑.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/021_噬嗑.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_018.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_018.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/21噬嗑",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 245,
+      "char_count": 243,
+      "line_count": 15,
+      "preview": "䷔(震下/離上)噬嗑亨利用獄注噬齧也嗑合也凡物之不親由有閒也物之不齊由有過也有閒與過齧而合之所以通也刑克以通獄之利也音義(噬市制反嗑胡臘反巽宫五/世卦齧研節反閒如字下同)(又音閒厠之閒與/過一"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰頤中有物曰噬嗑注頤中有物齧而合之噬嗑之",
+      "start_char": 245,
+      "end_char": 1122,
+      "char_count": 875,
+      "line_count": 45,
+      "preview": "彖曰頤中有物曰噬嗑注頤中有物齧而合之噬嗑之義也噬嗑而亨注有物則閒不齧不合无由亨也剛柔分動而明雷電合而章注剛柔分動不溷乃明雷電竝合不亂乃章皆利用獄之義柔得中而上行雖不當位利用獄也注謂五也能為齧合"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雷電噬嗑先王以明罰勑法音義(勑恥力反此俗/字也字林作勅)",
+      "start_char": 1122,
+      "end_char": 1260,
+      "char_count": 136,
+      "line_count": 7,
+      "preview": "象曰雷電噬嗑先王以明罰勑法音義(勑恥力反此俗/字也字林作勅)(鄭云勑猶理/也一云整也)疏(正義曰雷電噬嗑者但噬嗑之象其象/在口雷電非噬嗑之體但噬嗑象外物)(既有雷電之體則雷電欲取明罰/勑法可畏"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九屨校滅趾无咎注居无位之地以處刑初受刑而",
+      "start_char": 1260,
+      "end_char": 1678,
+      "char_count": 416,
+      "line_count": 25,
+      "preview": "初九屨校滅趾无咎注居无位之地以處刑初受刑而非治刑者也凡過之所始必始於微而後至於著罰之所始必始於薄而後至於誅過輕戮薄故屨校滅趾桎其行也足懲而己故不重也過而不改乃謂之過小懲大誡乃得其福故无咎也校者"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二噬膚滅鼻无咎注噬齧也齧者刑克之謂也處中",
+      "start_char": 1678,
+      "end_char": 1939,
+      "char_count": 259,
+      "line_count": 15,
+      "preview": "六二噬膚滅鼻无咎注噬齧也齧者刑克之謂也處中得位所刑者當故曰噬膚也乘剛而刑未盡順道噬過其分故滅鼻也刑得所疾故雖滅鼻而无咎也膚者柔脃之物也象曰噬膚滅鼻乘剛也音義(膚方于反馬云/柔脃肥美曰膚)(盡津"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三噬腊肉遇毒小吝无咎注處下體之極而履非其",
+      "start_char": 1939,
+      "end_char": 2219,
+      "char_count": 278,
+      "line_count": 17,
+      "preview": "六三噬腊肉遇毒小吝无咎注處下體之極而履非其位以斯食物其物必堅豈唯堅乎將遇其毒噬以喻刑人腊以喻不服毒以喻怨生然承於四而不乘剛雖失其正刑不侵順故雖遇毒小吝无咎象曰遇毒位不當也音義(腊音昔馬云晞於陽"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四噬乾胏得金矢利艱貞吉注雖體陽爻為隂之主",
+      "start_char": 2219,
+      "end_char": 2494,
+      "char_count": 273,
+      "line_count": 17,
+      "preview": "九四噬乾胏得金矢利艱貞吉注雖體陽爻為隂之主履不𫉬中而居其非位以斯噬物物亦不服故曰噬乾胏也金剛也矢直也噬乾胏而得剛直可以利於艱貞之吉未足以盡通理之道也象曰利艱貞吉未光也音義(乾音干胏緇美反馬云有"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五噬乾肉得黄金貞厲无咎注乾肉堅也黄中也金",
+      "start_char": 2494,
+      "end_char": 2787,
+      "char_count": 291,
+      "line_count": 19,
+      "preview": "六五噬乾肉得黄金貞厲无咎注乾肉堅也黄中也金剛也以隂處陽以柔乘剛以噬於物物亦不服故曰噬乾肉也然處得尊位以柔乘剛而居於中能行其戮者也履不正而能行其戮剛勝者也噬雖不服得中而勝故曰噬乾肉得黄金也已雖不"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九何校滅耳凶注處罰之極惡積不改者也罪非所",
+      "start_char": 2787,
+      "end_char": 3117,
+      "char_count": 330,
+      "line_count": 19,
+      "preview": "上九何校滅耳凶注處罰之極惡積不改者也罪非所懲故刑及其首至於滅耳及首非誡滅耳非懲凶莫甚焉象曰何校滅耳聰不明也注聰不明故不慮惡積至于不可解也音義(何何可反又音何本亦作荷音同下/同王肅云荷擔聰不明也"
+    }
+  ]
+}

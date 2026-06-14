@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 12,
+  "name": "否",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/012_否.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/012_否.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/012_否.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_016.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_016.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/12否",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 135,
+      "char_count": 133,
+      "line_count": 7,
+      "preview": "䷋(坤下/乾上)否之匪人不利君子貞大往小來音義(否備鄙反卦内/同閉也塞也乾)(宫三/世卦)疏(正義曰否之匪人者言否閉之世非是人道交/通之時故云匪人不利君子貞者由小人道長)(君子道消故不利君子為"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰否之匪人不利君子貞大往小來則是天地不交",
+      "start_char": 135,
+      "end_char": 372,
+      "char_count": 235,
+      "line_count": 13,
+      "preview": "彖曰否之匪人不利君子貞大往小來則是天地不交而萬物不通也上下不交而天下无邦也内陰而外陽内柔而外剛内小人而外君子小人道長君子道消也音義(長丁/丈反)疏(正義曰上下不交而天下无邦者與泰卦/反也泰卦云"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天地不交否君子以儉德辟難不可榮以祿音義",
+      "start_char": 372,
+      "end_char": 510,
+      "char_count": 136,
+      "line_count": 7,
+      "preview": "象曰天地不交否君子以儉德辟難不可榮以祿音義(辟音避難/乃旦反)疏(正義曰君子以儉徳辟難者言君子於此/否塞之時以節儉為徳辟其危難不可榮)(華其身以居禄位此若據諸侯公卿言之辟其羣小之/難不可重受官"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六拔茅茹以其彚貞吉亨注居否之初處順之始爲",
+      "start_char": 510,
+      "end_char": 795,
+      "char_count": 283,
+      "line_count": 17,
+      "preview": "初六拔茅茹以其彚貞吉亨注居否之初處順之始爲𩔖之首者也順非健也何可以征居否之時動則入邪三隂同道皆不可進故茅茹以類貞而不諂則吉亨象曰拔茅貞吉志在君也注志在於君故不茍進音義(邪/似)(嗟反諂/敕檢反"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二包承小人吉大人否亨注居否之世而得其位用",
+      "start_char": 795,
+      "end_char": 1018,
+      "char_count": 221,
+      "line_count": 13,
+      "preview": "六二包承小人吉大人否亨注居否之世而得其位用其至順包承於上小人路通内柔外剛大人否之其道乃亨象曰大人否亨不亂羣也音義(亨許/庚反)疏(正義曰包/承者居否)(之世而得其位用其至順包承於上小人吉者否閉"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三包羞注俱用小道以承其上而位不當所以包羞",
+      "start_char": 1018,
+      "end_char": 1121,
+      "char_count": 101,
+      "line_count": 7,
+      "preview": "六三包羞注俱用小道以承其上而位不當所以包羞也象曰包羞位不當也疏(正義曰包羞者言羣隂俱用/小人之道包承於上以失位)(不當所包承之/事唯羞辱也)"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四有命无咎疇離祉注夫處否而不可以有命者以",
+      "start_char": 1121,
+      "end_char": 1419,
+      "char_count": 296,
+      "line_count": 17,
+      "preview": "九四有命无咎疇離祉注夫處否而不可以有命者以所應者小人也有命於小人則消君子之道者也今初志在君處乎窮下故可以有命无咎而疇麗福也疇謂初也象曰有命无咎志行也音義(疇直留反鄭/作古&KR1319;字)疏"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五休否大人吉其亡其亡繋于苞桑注居尊得位能",
+      "start_char": 1419,
+      "end_char": 1843,
+      "char_count": 422,
+      "line_count": 23,
+      "preview": "九五休否大人吉其亡其亡繋于苞桑注居尊得位能休否道者也施否於小人否之休也唯大人而後能然故曰大人吉也處君子道消之時已居尊位何可以安故心存將危乃得固也象曰大人之吉位正當也音義(休虚虬反美也又/許求反"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九傾否先否後喜注先傾後通故後喜也始以傾為",
+      "start_char": 1843,
+      "end_char": 2027,
+      "char_count": 184,
+      "line_count": 11,
+      "preview": "上九傾否先否後喜注先傾後通故後喜也始以傾為否後得通乃喜象曰否終則傾何可長也疏(正義曰處/否之極否)(道已終此上九能傾毁其否故曰傾否也先否後喜者/否道未傾之時是先否之道否道已傾之後其事得通)(故"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 57,
+  "name": "巽",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/057_巽.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/057_巽.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/057_巽.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_011.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_011.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷11",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 101,
+      "char_count": 99,
+      "line_count": 9,
+      "preview": "䷸(巽下/巽上)巽小亨利有攸往利見大人虞翻曰遯二之四柔得位而順五剛故小亨也大人謂五離目為見二失位利在往應五故利有攸往利見大人矣"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰重巽以申命",
+      "start_char": 101,
+      "end_char": 272,
+      "char_count": 169,
+      "line_count": 21,
+      "preview": "彖曰重巽以申命陸績曰巽為命令重命令者欲丁寧也剛巽乎中正而志行陸績曰二得中五得正體兩巽故曰剛巽乎中正也皆據隂故志行也○虞翻曰剛中正謂五也二失位動成坎坎為志終變成震震為行也柔皆順乎剛是以小亨陸績曰"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰隨風巽君子以申命行事",
+      "start_char": 272,
+      "end_char": 361,
+      "char_count": 87,
+      "line_count": 9,
+      "preview": "象曰隨風巽君子以申命行事虞翻曰君子謂遯乾也巽為命重象故申命變至三坤為事震為行故行事也○荀爽曰巽為號令兩巽相隨故申命也法敎百端令行為上貴其必從故曰行事也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六進退利武人之貞",
+      "start_char": 361,
+      "end_char": 504,
+      "char_count": 141,
+      "line_count": 17,
+      "preview": "初六進退利武人之貞虞翻曰巽為進退乾為武人初失位利之正為乾故利武人之貞矣象曰進退志疑也荀爽曰風性動進退欲承五為二所據故志以疑也利武人之貞志治也虞翻曰動而成乾乾為大眀故志治乾元用九天下治是其義也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二巽在牀下",
+      "start_char": 504,
+      "end_char": 751,
+      "char_count": 245,
+      "line_count": 25,
+      "preview": "九二巽在牀下宋衷曰巽為木二陽在上初隂在下牀之象也二无應於上退而據初心在於下故曰巽在牀下也○荀爽曰牀下以喻近也二者軍帥三者號令故言牀下以眀將之所專不過軍中事也用史巫紛若吉无咎荀爽曰史以書勲巫以告"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三頻巽吝",
+      "start_char": 751,
+      "end_char": 827,
+      "char_count": 74,
+      "line_count": 9,
+      "preview": "九三頻巽吝虞翻曰頻頞也謂二已變三體坎艮坎為憂艮為鼻故頻巽無應在險故吝也象曰頻巽之吝志窮也荀爽曰乘陽无據為隂所乘號令不行故志窮也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四悔亡田獲三品",
+      "start_char": 827,
+      "end_char": 1144,
+      "char_count": 315,
+      "line_count": 29,
+      "preview": "六四悔亡田獲三品虞翻曰田謂二也地中稱田失位无應悔也欲二之初已得應之故悔亡二動得正處中應五五多功故象曰有功也二動艮為手故稱獲謂艮為狼坎為豕艮二之初離為雉故獲三品矣○翟𤣥曰田獲三品下三爻也謂初巽為"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五貞吉悔亡无不利无初有終",
+      "start_char": 1144,
+      "end_char": 1450,
+      "char_count": 304,
+      "line_count": 29,
+      "preview": "九五貞吉悔亡无不利无初有終虞翻曰得位處中故貞吉悔亡无不利也震巽相薄雷風无形當變之震矣巽究為躁卦故无初有終也先庚三日後庚三日吉虞翻曰震庚也謂變初至二成離至三成震震主庚離為日震三爻在前故先庚三日謂"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九巽在牀下",
+      "start_char": 1450,
+      "end_char": 1789,
+      "char_count": 339,
+      "line_count": 37,
+      "preview": "上九巽在牀下虞翻曰牀下為初也窮上反下成震故巽在牀下象曰上窮也眀當變窮上而復初也○九家易曰上為宗廟禮封賞出軍皆先告廟然後受行三軍之命將之所專故曰巽在牀下也喪其資斧貞凶虞翻曰變至三時離毁入坤坤為喪"
+    }
+  ]
+}

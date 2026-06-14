@@ -1,0 +1,245 @@
+{
+  "lesson": "p02",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 80,
+  "selected_count": 11,
+  "selected_dir": "keyframes_model_selected/p02",
+  "selected": [
+    {
+      "frame": "frame_0014.jpg",
+      "timestamp": "13:00",
+      "reason": "板书展示阴阳爻、三才及八卦生成的演化过程",
+      "keywords": [
+        "阴阳",
+        "三才",
+        "八卦演化"
+      ],
+      "selected_path": "keyframes_model_selected/p02/frame_0014.jpg"
+    },
+    {
+      "frame": "frame_0020.jpg",
+      "timestamp": "19:00",
+      "reason": "PPT展示八卦卦名及对应的卦画特征取象歌",
+      "keywords": [
+        "八卦",
+        "取象歌",
+        "卦画"
+      ],
+      "selected_path": "keyframes_model_selected/p02/frame_0020.jpg"
+    },
+    {
+      "frame": "frame_0021.jpg",
+      "timestamp": "20:00",
+      "reason": "PPT展示京房易传的分宫卦象次序",
+      "keywords": [
+        "分宫",
+        "卦象次序"
+      ],
+      "selected_path": "keyframes_model_selected/p02/frame_0021.jpg"
+    },
+    {
+      "frame": "frame_0023.jpg",
+      "timestamp": "22:00",
+      "reason": "PPT展示先天八卦与后天八卦的方位对比",
+      "keywords": [
+        "先天八卦",
+        "后天八卦",
+        "方位图"
+      ],
+      "selected_path": "keyframes_model_selected/p02/frame_0023.jpg"
+    },
+    {
+      "frame": "frame_0028.jpg",
+      "timestamp": "27:00",
+      "reason": "板书详细讲解一卦六爻的结构及自下而上的爻位名称",
+      "keywords": [
+        "六爻",
+        "爻位",
+        "初上"
+      ],
+      "selected_path": "keyframes_model_selected/p02/frame_0028.jpg"
+    },
+    {
+      "frame": "frame_0036.jpg",
+      "timestamp": "35:00",
+      "reason": "PPT展示易经上下经六十四卦的次序歌诀",
+      "keywords": [
+        "上下经",
+        "卦名",
+        "次序歌"
+      ],
+      "selected_path": "keyframes_model_selected/p02/frame_0036.jpg"
+    },
+    {
+      "frame": "frame_0042.jpg",
+      "timestamp": "41:00",
+      "reason": "板书列出八卦及其对应的天地风雷水火山泽自然物象",
+      "keywords": [
+        "八卦",
+        "自然物象"
+      ],
+      "selected_path": "keyframes_model_selected/p02/frame_0042.jpg"
+    },
+    {
+      "frame": "frame_0043.jpg",
+      "timestamp": "42:00",
+      "reason": "PPT展示三代思想演变简述",
+      "keywords": [
+        "三代思想"
+      ],
+      "selected_path": "keyframes_model_selected/p02/frame_0043.jpg"
+    },
+    {
+      "frame": "frame_0049.jpg",
+      "timestamp": "48:00",
+      "reason": "展示完整的黑板板书，包含神、理、气、先后本末、天道人事等易学哲学核心概念的框架。",
+      "keywords": [
+        "神",
+        "理",
+        "天道",
+        "人事"
+      ],
+      "selected_path": "keyframes_model_selected/p02/frame_0049.jpg"
+    },
+    {
+      "frame": "frame_0075.jpg",
+      "timestamp": "74:00",
+      "reason": "切换至PPT讲义，引用《系辞传》明确解释《易经》的性质，是重要的文本证据。",
+      "keywords": [
+        "易经",
+        "系辞传",
+        "生生之谓易"
+      ],
+      "selected_path": "keyframes_model_selected/p02/frame_0075.jpg"
+    },
+    {
+      "frame": "frame_0078.jpg",
+      "timestamp": "77:00",
+      "reason": "讲者在黑板上补充新的关键人物“胡适”，提示新的学术观点或背景引入。",
+      "keywords": [
+        "胡适"
+      ],
+      "selected_path": "keyframes_model_selected/p02/frame_0078.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0014.jpg",
+          "timestamp": "13:00",
+          "reason": "板书展示阴阳爻、三才及八卦生成的演化过程",
+          "keywords": [
+            "阴阳",
+            "三才",
+            "八卦演化"
+          ]
+        },
+        {
+          "frame": "frame_0020.jpg",
+          "timestamp": "19:00",
+          "reason": "PPT展示八卦卦名及对应的卦画特征取象歌",
+          "keywords": [
+            "八卦",
+            "取象歌",
+            "卦画"
+          ]
+        },
+        {
+          "frame": "frame_0021.jpg",
+          "timestamp": "20:00",
+          "reason": "PPT展示京房易传的分宫卦象次序",
+          "keywords": [
+            "分宫",
+            "卦象次序"
+          ]
+        },
+        {
+          "frame": "frame_0023.jpg",
+          "timestamp": "22:00",
+          "reason": "PPT展示先天八卦与后天八卦的方位对比",
+          "keywords": [
+            "先天八卦",
+            "后天八卦",
+            "方位图"
+          ]
+        },
+        {
+          "frame": "frame_0028.jpg",
+          "timestamp": "27:00",
+          "reason": "板书详细讲解一卦六爻的结构及自下而上的爻位名称",
+          "keywords": [
+            "六爻",
+            "爻位",
+            "初上"
+          ]
+        },
+        {
+          "frame": "frame_0036.jpg",
+          "timestamp": "35:00",
+          "reason": "PPT展示易经上下经六十四卦的次序歌诀",
+          "keywords": [
+            "上下经",
+            "卦名",
+            "次序歌"
+          ]
+        },
+        {
+          "frame": "frame_0042.jpg",
+          "timestamp": "41:00",
+          "reason": "板书列出八卦及其对应的天地风雷水火山泽自然物象",
+          "keywords": [
+            "八卦",
+            "自然物象"
+          ]
+        },
+        {
+          "frame": "frame_0043.jpg",
+          "timestamp": "42:00",
+          "reason": "PPT展示三代思想演变简述",
+          "keywords": [
+            "三代思想"
+          ]
+        }
+      ],
+      "dropped_summary": "剔除了板书无显著变化、内容高度重复、纯讲者动作以及未完全展开内容的过渡帧",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0049.jpg",
+          "timestamp": "48:00",
+          "reason": "展示完整的黑板板书，包含神、理、气、先后本末、天道人事等易学哲学核心概念的框架。",
+          "keywords": [
+            "神",
+            "理",
+            "天道",
+            "人事"
+          ]
+        },
+        {
+          "frame": "frame_0075.jpg",
+          "timestamp": "74:00",
+          "reason": "切换至PPT讲义，引用《系辞传》明确解释《易经》的性质，是重要的文本证据。",
+          "keywords": [
+            "易经",
+            "系辞传",
+            "生生之谓易"
+          ]
+        },
+        {
+          "frame": "frame_0078.jpg",
+          "timestamp": "77:00",
+          "reason": "讲者在黑板上补充新的关键人物“胡适”，提示新的学术观点或背景引入。",
+          "keywords": [
+            "胡适"
+          ]
+        }
+      ],
+      "dropped_summary": "未选帧主要为讲者在相同板书前的位置变化、手势动作、板书擦除过程，以及听众席画面，缺乏新的核心知识点。",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "80 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

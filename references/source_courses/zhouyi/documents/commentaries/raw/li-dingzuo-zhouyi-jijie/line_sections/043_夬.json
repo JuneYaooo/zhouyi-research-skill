@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 43,
+  "name": "夬",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/043_夬.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/043_夬.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/043_夬.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_009.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_009.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷09",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 357,
+      "char_count": 355,
+      "line_count": 37,
+      "preview": "䷪(乾下/兌上)夬揚于王庭虞翻曰陽決隂息卦也剛決柔與剝旁通乾為陽為王剝艮為庭故揚于王庭矣○鄭𤣥曰夬決也陽氣浸長至於五五尊位也而隂先之是猶聖人積德説天下以漸消去小人至於受命為天子故謂之決揚越也五"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰夬決也剛決柔也",
+      "start_char": 357,
+      "end_char": 724,
+      "char_count": 365,
+      "line_count": 41,
+      "preview": "彖曰夬決也剛決柔也虞翻曰乾決坤也健而説決而和虞翻曰健乾説兌也以乾陽獲隂之和故決而和也揚于王庭柔乘五剛也王弼曰剛德浸長一柔為逆衆所同誅而无忌者也故可揚于王庭孚號有厲其危乃光也荀爽曰信其號令於下衆"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤上於天夬",
+      "start_char": 724,
+      "end_char": 819,
+      "char_count": 93,
+      "line_count": 11,
+      "preview": "象曰澤上於天夬陸績曰水氣上天決降成雨故曰夬君子以施禄及下居德則忌虞翻曰君子謂乾乾為施禄下謂剥坤坤為衆臣以乾應坤故施禄及下乾為德艮為居故居德則忌陽極隂生謂陽忌隂"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九壯于前趾往不勝為咎",
+      "start_char": 819,
+      "end_char": 925,
+      "char_count": 104,
+      "line_count": 11,
+      "preview": "初九壯于前趾往不勝為咎虞翻曰夬變大壯大壯震為趾位在前故壯于前剛以應剛不能克之往如失位故往不勝為咎象曰不勝而往咎也虞翻曰往失位應陽故咎矣"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二惕號莫夜有戎勿恤",
+      "start_char": 925,
+      "end_char": 1054,
+      "char_count": 127,
+      "line_count": 13,
+      "preview": "九二惕號莫夜有戎勿恤虞翻曰惕懼也二失位故惕變成巽故號剥坤為莫夜二動成離離為戎變而得正故有戎四變成坎坎為憂坎又得正故勿恤謂成旣濟定也象曰有戎勿恤得中道也虞翻曰動得正應五故得中道"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三壯于頄有凶",
+      "start_char": 1054,
+      "end_char": 1399,
+      "char_count": 343,
+      "line_count": 37,
+      "preview": "九三壯于頄有凶翟𤣥曰頄面也謂上處乾首之前稱頄頄頰間骨三往壯上故有凶也君子夬夬獨行遇雨荀爽曰九三體乾乾為君子三五同功二爻俱欲決上故曰君子夬夬也獨行謂一爻獨上與隂相應為隂所施故遇雨也若濡有愠无咎荀"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四臀无膚其行次且",
+      "start_char": 1399,
+      "end_char": 1647,
+      "char_count": 246,
+      "line_count": 25,
+      "preview": "九四臀无膚其行次且虞翻曰二四已變坎為臀剥艮為膚毁滅不見故臀无膚大壯震為行坎為破為曵故其行次且也牽羊悔亡聞言不信虞翻曰兌為羊二變巽為繩剝艮手持繩故牽羊謂四之正得位承五故悔亡震為言坎為耳震坎象不正"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五莧陸夬夬",
+      "start_char": 1647,
+      "end_char": 2011,
+      "char_count": 362,
+      "line_count": 35,
+      "preview": "九五莧陸夬夬荀爽曰莧謂五陸謂三兩爻決上故曰夬夬也莧者葉柔而根堅且赤以言隂在上六也陸亦取葉柔根堅也去隂遠故言陸言差堅於莧莧根小陸根大五體兌柔居上莧也三體乾剛在下根深故謂之陸也中行无咎虞翻曰莧説也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六无號終有凶",
+      "start_char": 2011,
+      "end_char": 2157,
+      "char_count": 146,
+      "line_count": 15,
+      "preview": "上六无號終有凶虞翻曰應在於三三動時體巽巽為號令四已變坎之應歴險巽象不見故无號位極乘陽故終有凶矣象曰无號之凶終不可長也虞翻曰隂道消滅故不可長也序卦曰決必有遇故受之以姤姤者遇也崔憬曰君子夬夬獨行遇"
+    }
+  ]
+}

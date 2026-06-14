@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 20,
+  "name": "觀",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/020_觀.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/020_觀.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/020_觀.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_005.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_005.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷05",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 378,
+      "char_count": 376,
+      "line_count": 33,
+      "preview": "䷓(坤下/巽上)觀盥而不薦有孚顒若鄭𤣥曰坤為地為衆巽為木為風九五天子之爻互體有艮艮為鬼門又為宮闕地上有木而為鬼門宮闕者天子宗廟之象也○王弼曰王道之可觀者莫盛乎宗廟宗廟之可觀者莫盛乎盥也至薦簡略"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰大觀在上",
+      "start_char": 378,
+      "end_char": 837,
+      "char_count": 457,
+      "line_count": 47,
+      "preview": "彖曰大觀在上蜀才曰此本乾卦案柔小浸長剛大在上其德可觀故曰大觀在上也順而巽中正以觀天下虞翻曰謂陽息臨二直方大臨者大也在觀上故稱大觀順坤也中正謂五五以天神道觀示天下咸服其化賓於王庭觀盥而不薦有孚顒"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰風行地上觀先王以省方觀民設教",
+      "start_char": 837,
+      "end_char": 968,
+      "char_count": 129,
+      "line_count": 11,
+      "preview": "象曰風行地上觀先王以省方觀民設教九家易曰先王謂五應天順民受命之王也風行地上草木必偃枯槁朽腐獨不從風謂應外之爻天地氣絶隂陽所去象不化之民五刑所加故以省察四方觀視民俗而設其教也言先王德化光被四表有"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六童觀小人无咎君子吝",
+      "start_char": 968,
+      "end_char": 1115,
+      "char_count": 145,
+      "line_count": 15,
+      "preview": "初六童觀小人无咎君子吝虞翻曰艮為童隂小人陽君子初位賤以小人承君子故无咎陽伏隂下故君子吝矣象曰初六童觀小人道也王弼曰失位處下最遠朝美无所鑒見故曰童觀處大觀之時而童觀趣順而已小人為之无可咎責君子為"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二闚觀利女貞",
+      "start_char": 1115,
+      "end_char": 1299,
+      "char_count": 182,
+      "line_count": 19,
+      "preview": "六二闚觀利女貞虞翻曰臨兌為女竊觀稱闚兌女反成巽巽四五得正故利女貞艮為宫室坤為闔戸小人而應五故闚觀女貞利不淫視也象曰闚觀女貞亦可醜也侯果曰得位居中上應於五闚觀朝美不能大觀處大觀之時而為闚觀女正則"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三觀我生進退",
+      "start_char": 1299,
+      "end_char": 1435,
+      "char_count": 134,
+      "line_count": 15,
+      "preview": "六三觀我生進退虞翻曰坤為我臨震為生生謂坤生民也巽為進退故觀我生進退臨震進之五得正居中故象曰未失道象曰觀我生進退未失道也荀爽曰我謂五也生者教化生也三欲進觀於五四旣在前而三故退未失道也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四觀國之光利用賓于王",
+      "start_char": 1435,
+      "end_char": 1604,
+      "char_count": 167,
+      "line_count": 17,
+      "preview": "六四觀國之光利用賓于王虞翻曰坤為國臨陽至二天下文眀反上成觀進顯天位故觀國之光王謂五陽陽尊賔坤坤為用為臣四在王庭賓事於五故利用賓于王矣詩曰莫敢不來賓莫敢不來王是其義也象曰觀國之光尚賓也崔憬曰得位"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五觀我生君子无咎",
+      "start_char": 1604,
+      "end_char": 1797,
+      "char_count": 191,
+      "line_count": 19,
+      "preview": "九五觀我生君子无咎虞翻曰我身也謂我生生謂生民震生象反坤為死喪嫌非生民故不言民陽為君子在臨二失位之五得道處中故君子无咎矣象曰觀我生觀民也王弼曰觀我生自觀其道也為衆觀之主當宣文化光于四表上之化下猶"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九觀其生君子无咎",
+      "start_char": 1797,
+      "end_char": 2036,
+      "char_count": 239,
+      "line_count": 25,
+      "preview": "上九觀其生君子无咎虞翻曰應在三三體臨震故觀其生君子謂三之三得正故无咎矣象曰觀其生志未平也王弼曰觀其生為人所觀也最處上極天下所觀者也處天下所觀之地其志未為平易不可不愼故君子德見乃得无咎生猶動出也"
+    }
+  ]
+}

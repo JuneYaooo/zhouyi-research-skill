@@ -1,0 +1,314 @@
+{
+  "lesson": "p08",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 98,
+  "selected_count": 14,
+  "selected_dir": "keyframes_model_selected/p08",
+  "selected": [
+    {
+      "frame": "frame_0004.jpg",
+      "timestamp": "03:00",
+      "reason": "板书初步呈现“现象”与“本体”的哲学框架图示",
+      "keywords": [
+        "现象",
+        "本体",
+        "Reality"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0004.jpg"
+    },
+    {
+      "frame": "frame_0010.jpg",
+      "timestamp": "09:00",
+      "reason": "板书图示补充完整，增加了“beings”、“Being”与“上帝”等概念节点",
+      "keywords": [
+        "beings",
+        "Being",
+        "上帝"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0010.jpg"
+    },
+    {
+      "frame": "frame_0028.jpg",
+      "timestamp": "27:00",
+      "reason": "板书左下方新增了带有“A”与“非A”的逻辑关系方阵图",
+      "keywords": [
+        "逻辑方阵",
+        "A",
+        "非A"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0028.jpg"
+    },
+    {
+      "frame": "frame_0038.jpg",
+      "timestamp": "37:00",
+      "reason": "板书左侧画出了易经的核心元素——完整的六爻卦画",
+      "keywords": [
+        "卦画",
+        "六爻"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0038.jpg"
+    },
+    {
+      "frame": "frame_0048.jpg",
+      "timestamp": "47:00",
+      "reason": "黑板内容发生大幅度更换，开始引入“集合”与“交集”的概念进行讲解",
+      "keywords": [
+        "集合",
+        "交集"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0048.jpg"
+    },
+    {
+      "frame": "frame_0049.jpg",
+      "timestamp": "48:00",
+      "reason": "展示前一阶段逻辑集合相关的板书残留，作为新内容的背景起始",
+      "keywords": [
+        "集合",
+        "逻辑"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0049.jpg"
+    },
+    {
+      "frame": "frame_0058.jpg",
+      "timestamp": "57:00",
+      "reason": "黑板右侧开始出现并完成了大量关于'君子'、'小人'修养相关的新板书",
+      "keywords": [
+        "君子",
+        "小人",
+        "修养"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0058.jpg"
+    },
+    {
+      "frame": "frame_0069.jpg",
+      "timestamp": "68:00",
+      "reason": "板书增加了'名'与'实'之间的逻辑关系连线与注解",
+      "keywords": [
+        "名",
+        "实",
+        "逻辑关系"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0069.jpg"
+    },
+    {
+      "frame": "frame_0074.jpg",
+      "timestamp": "73:00",
+      "reason": "黑板中间偏下补充了'诚'、'信'、'行'等核心修身概念，板书群进一步完整",
+      "keywords": [
+        "诚",
+        "信",
+        "行"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0074.jpg"
+    },
+    {
+      "frame": "frame_0084.jpg",
+      "timestamp": "83:00",
+      "reason": "讲者在黑板右侧绘制了包含'天'、'人'概念的新图示",
+      "keywords": [
+        "天",
+        "人",
+        "图示"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0084.jpg"
+    },
+    {
+      "frame": "frame_0088.jpg",
+      "timestamp": "87:00",
+      "reason": "右侧图示细化，标注了'情'、'私欲'等与心性修养相关的具体内容",
+      "keywords": [
+        "情",
+        "私欲",
+        "心性"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0088.jpg"
+    },
+    {
+      "frame": "frame_0095.jpg",
+      "timestamp": "94:00",
+      "reason": "黑板整体板书最为丰富完整，右下角进一步补充了'正'等概念",
+      "keywords": [
+        "正",
+        "全局板书"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0095.jpg"
+    },
+    {
+      "frame": "frame_0097.jpg",
+      "timestamp": "96:00",
+      "reason": "黑板上有关于‘德’、‘诚’等概念的板书，虽然部分被讲者遮挡，但可见核心术语。",
+      "keywords": [
+        "德",
+        "诚"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0097.jpg"
+    },
+    {
+      "frame": "frame_0098.jpg",
+      "timestamp": "97:00",
+      "reason": "黑板上有关于‘真’、‘假’、‘正’等概念的板书，展示了道德或逻辑概念的讨论。",
+      "keywords": [
+        "真",
+        "假",
+        "正"
+      ],
+      "selected_path": "keyframes_model_selected/p08/frame_0098.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0004.jpg",
+          "timestamp": "03:00",
+          "reason": "板书初步呈现“现象”与“本体”的哲学框架图示",
+          "keywords": [
+            "现象",
+            "本体",
+            "Reality"
+          ]
+        },
+        {
+          "frame": "frame_0010.jpg",
+          "timestamp": "09:00",
+          "reason": "板书图示补充完整，增加了“beings”、“Being”与“上帝”等概念节点",
+          "keywords": [
+            "beings",
+            "Being",
+            "上帝"
+          ]
+        },
+        {
+          "frame": "frame_0028.jpg",
+          "timestamp": "27:00",
+          "reason": "板书左下方新增了带有“A”与“非A”的逻辑关系方阵图",
+          "keywords": [
+            "逻辑方阵",
+            "A",
+            "非A"
+          ]
+        },
+        {
+          "frame": "frame_0038.jpg",
+          "timestamp": "37:00",
+          "reason": "板书左侧画出了易经的核心元素——完整的六爻卦画",
+          "keywords": [
+            "卦画",
+            "六爻"
+          ]
+        },
+        {
+          "frame": "frame_0048.jpg",
+          "timestamp": "47:00",
+          "reason": "黑板内容发生大幅度更换，开始引入“集合”与“交集”的概念进行讲解",
+          "keywords": [
+            "集合",
+            "交集"
+          ]
+        }
+      ],
+      "dropped_summary": "未选帧主要由于板书内容与已选帧高度重复，或讲者肢体遮挡了板书关键信息，仅有讲者姿态变化而无实质教学内容更新。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0049.jpg",
+          "timestamp": "48:00",
+          "reason": "展示前一阶段逻辑集合相关的板书残留，作为新内容的背景起始",
+          "keywords": [
+            "集合",
+            "逻辑"
+          ]
+        },
+        {
+          "frame": "frame_0058.jpg",
+          "timestamp": "57:00",
+          "reason": "黑板右侧开始出现并完成了大量关于'君子'、'小人'修养相关的新板书",
+          "keywords": [
+            "君子",
+            "小人",
+            "修养"
+          ]
+        },
+        {
+          "frame": "frame_0069.jpg",
+          "timestamp": "68:00",
+          "reason": "板书增加了'名'与'实'之间的逻辑关系连线与注解",
+          "keywords": [
+            "名",
+            "实",
+            "逻辑关系"
+          ]
+        },
+        {
+          "frame": "frame_0074.jpg",
+          "timestamp": "73:00",
+          "reason": "黑板中间偏下补充了'诚'、'信'、'行'等核心修身概念，板书群进一步完整",
+          "keywords": [
+            "诚",
+            "信",
+            "行"
+          ]
+        },
+        {
+          "frame": "frame_0084.jpg",
+          "timestamp": "83:00",
+          "reason": "讲者在黑板右侧绘制了包含'天'、'人'概念的新图示",
+          "keywords": [
+            "天",
+            "人",
+            "图示"
+          ]
+        },
+        {
+          "frame": "frame_0088.jpg",
+          "timestamp": "87:00",
+          "reason": "右侧图示细化，标注了'情'、'私欲'等与心性修养相关的具体内容",
+          "keywords": [
+            "情",
+            "私欲",
+            "心性"
+          ]
+        },
+        {
+          "frame": "frame_0095.jpg",
+          "timestamp": "94:00",
+          "reason": "黑板整体板书最为丰富完整，右下角进一步补充了'正'等概念",
+          "keywords": [
+            "正",
+            "全局板书"
+          ]
+        }
+      ],
+      "dropped_summary": "未选帧主要是讲者在同一板书前的讲解过程、仅有身姿变化或正在书写导致内容被遮挡的过渡画面。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0097.jpg",
+          "timestamp": "96:00",
+          "reason": "黑板上有关于‘德’、‘诚’等概念的板书，虽然部分被讲者遮挡，但可见核心术语。",
+          "keywords": [
+            "德",
+            "诚"
+          ]
+        },
+        {
+          "frame": "frame_0098.jpg",
+          "timestamp": "97:00",
+          "reason": "黑板上有关于‘真’、‘假’、‘正’等概念的板书，展示了道德或逻辑概念的讨论。",
+          "keywords": [
+            "真",
+            "假",
+            "正"
+          ]
+        }
+      ],
+      "dropped_summary": "没有被剔除的帧，因为总共只有两帧且都包含不同的板书内容",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "98 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 19,
+  "name": "臨",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/019_臨.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/019_臨.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/019_臨.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_018.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_018.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/19臨",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 219,
+      "char_count": 217,
+      "line_count": 13,
+      "preview": "䷒(兌下/坤上)臨元亨利貞至于八月有凶音義(臨如字序卦云大/也坤宫二世卦)疏(正義曰案序卦云臨大也以陽之浸長其徳壮大可以/監臨於下故曰臨也剛既浸長説而且順又以剛居中)(有應於外大得亨通而利正也"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰臨剛浸而長説而順剛中而應大亨以正天之道",
+      "start_char": 219,
+      "end_char": 760,
+      "char_count": 539,
+      "line_count": 27,
+      "preview": "彖曰臨剛浸而長説而順剛中而應大亨以正天之道也注陽轉進長隂道日消君子日長小人日憂大亨以正之義至于八月有凶消不久也注八月陽衰而隂長小人道長君子道消也故曰有凶音義(浸子鴆反長之/丈反除六三注)(末及"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤上有地臨君子以敎思无窮容保民无疆注相",
+      "start_char": 760,
+      "end_char": 979,
+      "char_count": 217,
+      "line_count": 13,
+      "preview": "象曰澤上有地臨君子以敎思无窮容保民无疆注相臨之道莫若説順也不恃威制得物之誠故物无違也是以君子敎思无窮容保民无疆也音義(思息吏反疆/居良反注同)疏(正義曰澤上有地者欲見地臨於澤在上臨下之義/故云"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九咸臨貞吉注咸感也感應也有應於四感以臨者",
+      "start_char": 979,
+      "end_char": 1146,
+      "char_count": 165,
+      "line_count": 11,
+      "preview": "初九咸臨貞吉注咸感也感應也有應於四感以臨者也四履正位而已應焉志行正者也以剛感順志行其正以斯臨物正而𫉬吉也象曰咸臨貞吉志行正也疏(正義曰咸感也有應於四感之而臨志行得正故貞吉/也象曰咸臨貞吉志行正"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二咸臨吉无不利注有應在五感以臨者也剛勝則",
+      "start_char": 1146,
+      "end_char": 1428,
+      "char_count": 280,
+      "line_count": 17,
+      "preview": "九二咸臨吉无不利注有應在五感以臨者也剛勝則柔危而五體柔非能同斯志者也若順於五則剛徳不長何由得吉无不利乎全與相違則失於感應其得咸臨吉无不利必未順命也象曰咸臨吉无不利未順命也音義(勝升證/反下同)"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三甘臨无攸利既憂之无咎注甘者佞邪説媚不正",
+      "start_char": 1428,
+      "end_char": 1661,
+      "char_count": 231,
+      "line_count": 15,
+      "preview": "六三甘臨无攸利既憂之无咎注甘者佞邪説媚不正之名也履非其位居剛長之世而以邪説臨物宜其无攸利也若能盡憂其危改修其道剛不害正故咎不長象曰甘臨位不當也既憂之咎不長也音義(邪似嗟反/下同媚密)(備/反)"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四至臨无咎注處順應陽不忌剛長而乃應之履得",
+      "start_char": 1661,
+      "end_char": 1825,
+      "char_count": 162,
+      "line_count": 9,
+      "preview": "六四至臨无咎注處順應陽不忌剛長而乃應之履得其位盡其至者也剛勝則柔危柔不失正則得无咎也象曰至臨无咎位當也音義(位當本或作/當位實非也)疏(正義曰至/臨无咎者)(履順應陽不畏剛長而已應之履得其位能"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五知臨大君之宜吉注處於尊位履得其中能納剛",
+      "start_char": 1825,
+      "end_char": 2097,
+      "char_count": 270,
+      "line_count": 17,
+      "preview": "六五知臨大君之宜吉注處於尊位履得其中能納剛以禮用建其正不忌剛長而能任之委物以能而不犯焉則聰明者竭其視聽知力者盡其謀能不為而成不行而至矣大君之宜如此而已故曰知臨大君之宜吉也象曰大君之宜行中之謂也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六敦臨吉无咎注處坤之極以敦而臨者也志在助",
+      "start_char": 2097,
+      "end_char": 2279,
+      "char_count": 182,
+      "line_count": 11,
+      "preview": "上六敦臨吉无咎注處坤之極以敦而臨者也志在助賢以敦為徳雖在剛長剛不害厚故无咎也象曰敦臨之吉志在内也疏(正義曰敦臨吉无咎者敦厚也上六/處坤之上敦厚而為臨志在助賢以)(敦為徳故云敦臨吉雖在剛長而志行"
+    }
+  ]
+}

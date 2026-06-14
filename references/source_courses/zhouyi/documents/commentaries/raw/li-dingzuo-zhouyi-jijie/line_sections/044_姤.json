@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 44,
+  "name": "姤",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/044_姤.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/044_姤.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/044_姤.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_009.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_009.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷09",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 105,
+      "char_count": 103,
+      "line_count": 13,
+      "preview": "䷫(巽下/乾上)姤女壯虞翻曰消卦也與復旁通巽長女女壯傷也隂傷陽柔消剛故女壯也勿用取女虞翻曰隂息剥陽以柔變剛故勿用取女不可與長也"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰姤遇也柔遇剛也勿用取女",
+      "start_char": 105,
+      "end_char": 426,
+      "char_count": 319,
+      "line_count": 35,
+      "preview": "彖曰姤遇也柔遇剛也勿用取女鄭𤣥曰姤遇也一隂承五陽一女當五男茍相遇耳非禮之正故謂之姤女壯如是壯健以淫故不可取婦人以婉娩為其德也不可與長也王肅曰女不可取以其不正不可與長久也天地相遇品物咸章也荀爽曰"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天下有風姤",
+      "start_char": 426,
+      "end_char": 613,
+      "char_count": 185,
+      "line_count": 19,
+      "preview": "象曰天下有風姤翟𤣥曰天下有風風无不周布故君以施令告化四方之民矣后以施命誥四方虞翻曰后繼體之君姤隂在下故稱后與泰稱后同義也乾為施巽為命為誥復震二月東方姤五月南方巽八月西方復十一月北方皆總在初故以"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九繫于金柅貞吉",
+      "start_char": 613,
+      "end_char": 984,
+      "char_count": 369,
+      "line_count": 37,
+      "preview": "初九繫于金柅貞吉虞翻曰柅謂二也巽為繩故繫柅乾為金巽木入金柅之象也初四失正易位乃吉故貞吉矣有攸往見凶九家易曰絲繫於柅猶女繫於男故以喻初宜繫二也若能專心順二則吉故曰貞吉今旣為二所據不可往應四往則有"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二包有魚无咎不利賔",
+      "start_char": 984,
+      "end_char": 1171,
+      "char_count": 185,
+      "line_count": 17,
+      "preview": "九二包有魚无咎不利賔虞翻曰巽為白茅在中稱包詩云白茅包之魚謂初隂巽為魚二雖失位隂陽相承故包有魚无咎賔謂四乾尊稱賓二據四應故不利賓或以包為庖厨也象曰包有魚義不及賓也王弼曰初隂而窮下故稱魚也不正之隂"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三臀无膚其行次且厲无大咎",
+      "start_char": 1171,
+      "end_char": 1324,
+      "char_count": 151,
+      "line_count": 15,
+      "preview": "九三臀无膚其行次且厲无大咎虞翻曰夬時動之坎為臀艮為膚二折艮體故臀无膚復震為行其象不正故其行次且三得正位雖則危厲故无大咎矣○案巽為股三居上臀也爻非柔无膚行次且也象曰其行次且行未牽也虞翻曰在夬失位"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四包无魚起凶",
+      "start_char": 1324,
+      "end_char": 1454,
+      "char_count": 128,
+      "line_count": 15,
+      "preview": "九四包无魚起凶王弼曰二有其魚四故失之也无民而動失應而作是以凶矣象曰无魚之凶遠民也崔憬曰雖與初應而失其位二有其魚而賔不及若起於競涉遠必難終不遂心故曰无魚之凶遠民也謂初六矣"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五以把包瓜含章",
+      "start_char": 1454,
+      "end_char": 1668,
+      "char_count": 212,
+      "line_count": 23,
+      "preview": "九五以把包瓜含章虞翻曰把把柳木名也巽為把為包乾圓稱瓜故以把包瓜矣含章謂五也五欲使初四易位以隂含陽已得乘之故曰含章初之四體兌口故稱含也○干寳曰初二體巽為草木二又為田田中之果柔而蔓者瓜之象也有隕自"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九姤其角吝无咎",
+      "start_char": 1668,
+      "end_char": 1824,
+      "char_count": 156,
+      "line_count": 15,
+      "preview": "上九姤其角吝无咎虞翻曰乾為首位在首上故稱角動而得正故无咎象曰姤其角上窮吝也王弼曰進之於極无所復遇遇角而已故曰姤其角也進而无遇獨恨而已不與物牽故曰上窮吝也序卦曰物相遇而後聚故受之以萃萃者聚也崔憬"
+    }
+  ]
+}

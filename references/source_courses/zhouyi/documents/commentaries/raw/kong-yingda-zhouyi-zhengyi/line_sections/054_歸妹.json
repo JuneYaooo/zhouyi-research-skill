@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 54,
+  "name": "歸妹",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/054_歸妹.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/054_歸妹.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/054_歸妹.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_028.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_028.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/54歸妹",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 381,
+      "char_count": 379,
+      "line_count": 21,
+      "preview": "䷵(兌下/震上)歸妹征凶无攸利注妹者少女之稱也兌為少隂震為長陽少隂而承長陽説以動嫁妹之象也音義(婦人謂/嫁曰歸)(妹者少女之稱兌宫歸魂卦少詩照反下皆同稱/尺證反下同長之丈反下皆同説音悦後竝同)"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰歸妹天地之大義也天地不交而萬物不興歸妹",
+      "start_char": 381,
+      "end_char": 1221,
+      "char_count": 838,
+      "line_count": 45,
+      "preview": "彖曰歸妹天地之大義也天地不交而萬物不興歸妹人之終始也注隂陽既合長少又交天地之大義人倫之終始説以動所歸妹也注少女而與長男交少女所不樂也而今説以動所歸必妹也雖與長男交嫁而係娣是以説也征凶位不當也注"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤上有雷歸妹君子以永終知敝注歸妹相終始",
+      "start_char": 1221,
+      "end_char": 1314,
+      "char_count": 91,
+      "line_count": 5,
+      "preview": "象曰澤上有雷歸妹君子以永終知敝注歸妹相終始之道也故以永終知敝疏(正義曰澤上有雷説以動也/故曰歸妹君子以永終知敝)(者歸妹相終始之道也故君子象此/以永長其終知應有不終之敝故也)"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九歸妹以娣跛能履征吉注少女而與長男為耦非",
+      "start_char": 1314,
+      "end_char": 1753,
+      "char_count": 437,
+      "line_count": 25,
+      "preview": "初九歸妹以娣跛能履征吉注少女而與長男為耦非敵之謂是娣從之義也娣少女之稱也少女之行善莫若娣夫承嗣以君之子雖糿而不妄行少女以娣雖跛能履斯乃恒久之義吉而相承之道也以斯而進吉其宜也象曰歸妹以娣以恒也跛"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二眇能視利幽人之貞注雖失其位而居内處中眇",
+      "start_char": 1753,
+      "end_char": 2021,
+      "char_count": 266,
+      "line_count": 15,
+      "preview": "九二眇能視利幽人之貞注雖失其位而居内處中眇猶能視足以保常也在内履中而能守其常故利幽人之貞也象曰利幽人之貞未變常也音義(眇彌/小反)疏(正義/曰九)(二不云歸妹者既在歸妹之卦歸妹可知故畧不言也/"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三歸妹以須反歸以娣注室主猶存而求進焉進未",
+      "start_char": 2021,
+      "end_char": 2229,
+      "char_count": 206,
+      "line_count": 11,
+      "preview": "六三歸妹以須反歸以娣注室主猶存而求進焉進未值時故有須也不可以進故反歸待時以娣乃行也象曰歸妹以須未當也音義(須如字待也鄭云有才智/之稱荀陸作嬬陸云妾也)疏(正義曰歸妹以須者六三在歸妹之時處下體之"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四歸妹愆期遲歸有時注夫以不正无應而適人也",
+      "start_char": 2229,
+      "end_char": 2466,
+      "char_count": 235,
+      "line_count": 13,
+      "preview": "九四歸妹愆期遲歸有時注夫以不正无應而適人也必須彼道窮盡无所與交然後乃可以徃故愆期遲歸以待時也象曰愆期之志有待而行也音義(愆起䖍反/馬云過也)(遲雉夷反晚也緩也陸云待也一/音直冀反有待而行一本待"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五帝乙歸妹其君之袂不如其娣之袂良月幾望吉",
+      "start_char": 2466,
+      "end_char": 3052,
+      "char_count": 584,
+      "line_count": 35,
+      "preview": "六五帝乙歸妹其君之袂不如其娣之袂良月幾望吉注歸妹之中獨處貴位故謂之帝乙歸妹也袂衣袖所以為禮容者也其君之袂謂帝乙所寵也即五也為帝乙所崇餙故謂之其君之袂也配在九二兌少震長以長從少不若以少從長之為羙"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六女承筐无實士刲羊无血无攸利注羊謂三也處",
+      "start_char": 3052,
+      "end_char": 3342,
+      "char_count": 290,
+      "line_count": 17,
+      "preview": "上六女承筐无實士刲羊无血无攸利注羊謂三也處卦之窮仰无所承下又无應為女而承命則筐虛而莫之與為士而下命則刲羊而无血刲羊而无血不應所命也進退莫與故曰无攸利也象曰上六无實承虚筐也音義(刲苦圭反馬云刺/"
+    }
+  ]
+}

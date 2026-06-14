@@ -1,0 +1,126 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 1,
+  "name": "乾",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/001_乾.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/001_乾.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/001_乾.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_001.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_001.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷01",
+  "section_count": 11,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 165,
+      "char_count": 163,
+      "line_count": 15,
+      "preview": "䷀(乾下/乾上)乾元亨利貞案説卦乾健也言天之體以健為用運行不息應化无窮故聖人則之欲使人法天之用不法天之體故名乾不名天也子夏傳曰元始也亨通也利和也貞正也言乾稟純陽之性故能首出庶物各得元始開通和諧"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九潛龍勿用",
+      "start_char": 165,
+      "end_char": 463,
+      "char_count": 296,
+      "line_count": 27,
+      "preview": "初九潛龍勿用崔憬曰九者老陽之數動之所占故陽稱焉潛隱也龍下隱地潛德不彰是以君子韜光待時未成其行故曰勿用子夏傳曰龍所以象陽也○馬融曰物莫大於龍故借龍以喻天之陽氣也初九建子之月陽氣始動於黃泉旣未萌牙"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二見龍在田利見大人",
+      "start_char": 463,
+      "end_char": 656,
+      "char_count": 191,
+      "line_count": 17,
+      "preview": "九二見龍在田利見大人王弼曰出潛離隱故曰見龍處於地上故曰在田德施周普居中不偏雖非君位君之德也初則不彰三則乾乾四則或躍上則過亢利見大人唯二五焉○鄭𤣥曰二於三才為地道地上卽田故稱田也○干寳曰陽在九二"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三君子終日乾乾夕惕若厲无咎",
+      "start_char": 656,
+      "end_char": 1008,
+      "char_count": 350,
+      "line_count": 31,
+      "preview": "九三君子終日乾乾夕惕若厲无咎鄭𤣥曰三於三才為人道有乾德而在人道君子之象○虞翻曰謂陽息至三已變成離離為日坤為夕○荀爽曰日以喻君謂三居下體之終而為之君承乾行乾故曰乾乾夕惕以喻臣謂三臣於五則疾修柔順"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四或躍在淵无咎",
+      "start_char": 1008,
+      "end_char": 1211,
+      "char_count": 201,
+      "line_count": 19,
+      "preview": "九四或躍在淵无咎崔憬曰言君子進德修業欲及於時猶龍自試躍天疑而處淵上下進退非邪離羣故无咎○干寳曰陽氣在四二月之時自大壯來也四虛中也躍者暫起之言旣不安於地而未能飛於天也四以初為應淵謂初九甲子龍之所"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五飛龍在天利見大人",
+      "start_char": 1211,
+      "end_char": 1404,
+      "char_count": 191,
+      "line_count": 17,
+      "preview": "九五飛龍在天利見大人鄭𤣥曰五於三才為天道天者清眀无形而龍在焉飛之象也○虞翻曰謂四已變則五體離離為飛五在天故飛龍在天利見大人也謂若庖犧觀象於天造作八卦備物致用以利天下故曰飛龍在天天下之所利見也○"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九亢龍有悔",
+      "start_char": 1404,
+      "end_char": 1544,
+      "char_count": 138,
+      "line_count": 13,
+      "preview": "上九亢龍有悔王肅曰窮髙曰亢知進忘退故悔也○干寳曰陽在上九四月之時也亢過也乾體旣備上位旣終天之鼓物寒暑相報聖人治世威德相濟武功旣成義在止戈盈而不反必陷於悔○案以人事眀之若桀放於南巢湯有慚德斯類是"
+    },
+    {
+      "section_id": "yong_jiu",
+      "label": "用九",
+      "heading": "用九見羣龍无首吉",
+      "start_char": 1544,
+      "end_char": 1668,
+      "char_count": 122,
+      "line_count": 11,
+      "preview": "用九見羣龍无首吉劉瓛曰總六爻純九之義故曰用九也○王弼曰九天之德也能用天德乃見羣龍之義焉夫以剛健而居人之首則物之所不與也以柔順而為不正則佞邪之道也故乾吉在无首坤利在永貞矣"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰",
+      "start_char": 1668,
+      "end_char": 2196,
+      "char_count": 526,
+      "line_count": 61,
+      "preview": "彖曰劉瓛曰彖者斷也斷一卦之才也大哉乾元九家易曰陽稱大六爻純陽故曰大乾者純陽衆卦所生天之象也觀乾之始以知天德惟天為大惟乾則之故曰大哉元者氣之始也萬物資始荀爽曰謂分為六十四卦萬一千五百二十策皆受始"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰",
+      "start_char": 2196,
+      "end_char": 2914,
+      "char_count": 716,
+      "line_count": 79,
+      "preview": "象曰案象者像也取其法象卦爻之德天行健何妥曰天體不健能行之德健也猶如地體不順承弱之勢順也所以乾卦獨變名為健者○宋衷曰晝夜不懈以健詳其名餘卦當名不假於詳矣君子以自强不息虞翻曰君子謂三乾健故强天一日"
+    },
+    {
+      "section_id": "wenyan",
+      "label": "文言传",
+      "heading": "文言曰",
+      "start_char": 2914,
+      "end_char": 9552,
+      "char_count": 6638,
+      "line_count": 771,
+      "preview": "文言曰劉瓛曰依文而言其理故曰文言○姚信曰乾坤為門戸文説乾坤六十二卦皆放焉元者善之長也九家易曰乾者君卦也六爻皆當為君始而大通君德會合故元為善之長也亨者嘉之會也九家易曰通者謂陽合而為乾衆善相繼故曰"
+    }
+  ]
+}

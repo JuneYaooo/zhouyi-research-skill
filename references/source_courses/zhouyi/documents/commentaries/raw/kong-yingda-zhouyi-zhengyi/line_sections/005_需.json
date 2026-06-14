@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 5,
+  "name": "需",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/005_需.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/005_需.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/005_需.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_014.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_014.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/05需",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 242,
+      "char_count": 240,
+      "line_count": 13,
+      "preview": "䷄(乾下/坎上)需有孚光亨貞吉利涉大川音義(需音須字從兩重而/者非飲食之道也訓)(養鄭讀爲秀解云陽氣秀而不直上者畏上坎也坤宫/遊魂卦孚徐音敷信也又作旉光亨貞吉師讀光絶句)(馬鄭總/爲一句)疏("
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰需須也險在前也剛健而不䧟其義不困窮矣需",
+      "start_char": 242,
+      "end_char": 877,
+      "char_count": 633,
+      "line_count": 33,
+      "preview": "彖曰需須也險在前也剛健而不䧟其義不困窮矣需有孚光亨貞吉位乎天位以正中也注謂五也位乎天位用其中正以此待物需道畢矣故光亨貞吉利涉大川徃有功也注乾德𫉬進徃輙亨也音義(䧟䧟沒之䧟/位乎之位如)(字鄭/"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雲上於天需君子以飲食宴樂注童蒙已發盛德",
+      "start_char": 877,
+      "end_char": 1131,
+      "char_count": 252,
+      "line_count": 13,
+      "preview": "象曰雲上於天需君子以飲食宴樂注童蒙已發盛德光亨飲食宴樂其在兹乎音義(上時掌反干寳云升也/王肅本作雲在天上宴)(烏練反徐烏殄反安也下同鄭云/享宴也李軌烏衍反樂音洛注同)疏(正義曰坎既爲險/又爲雨"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九需于郊利用恒无咎注居需之時最逺於難能抑",
+      "start_char": 1131,
+      "end_char": 1368,
+      "char_count": 235,
+      "line_count": 13,
+      "preview": "初九需于郊利用恒无咎注居需之時最逺於難能抑其進以逺險待時雖不應幾可以保常也象曰需于郊不犯難行也利用恒无咎未失常也音義(逺袁萬反下/逺險同難乃)(旦反下及/文皆同)疏(正義曰但難在於坎初九去難既"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二需于沙小有言終吉注轉近於難故曰需于沙也",
+      "start_char": 1368,
+      "end_char": 1596,
+      "char_count": 226,
+      "line_count": 13,
+      "preview": "九二需于沙小有言終吉注轉近於難故曰需于沙也不至致宼故曰小有言也近不逼難逺不後時履健居中以待其㑹雖小有言以吉終也象曰需于沙衍在中也雖小有言以吉終也音義(沙如字鄭作沚近附近之/近後胡豆反衍以善反徐"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三需于泥致宼至注以剛逼難欲進其道所以招宼",
+      "start_char": 1596,
+      "end_char": 1853,
+      "char_count": 255,
+      "line_count": 15,
+      "preview": "九三需于泥致宼至注以剛逼難欲進其道所以招宼而致敵也猶有須焉不䧟其剛宼之來也自我所招敬愼防備可以不敗象曰需于泥災在外也自我致宼敬愼不敗也音義(宼如字鄭王/肅本作戎)疏(正義曰泥者水傍之地/泥溺之"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四需于血出自穴注凡稱血者陰陽相傷者也陰陽",
+      "start_char": 1853,
+      "end_char": 2276,
+      "char_count": 421,
+      "line_count": 23,
+      "preview": "六四需于血出自穴注凡稱血者陰陽相傷者也陰陽相近而不相得陽欲進而陰塞之則相害也穴者陰之路也處坎之始居穴者也九三剛進四不能距見侵則辟順以聽命者也故曰需于血出自穴也象曰需于血順以聽也音義(辟音避/下"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五需于酒食貞吉注需之所須以待逹也已得天位",
+      "start_char": 2276,
+      "end_char": 2430,
+      "char_count": 152,
+      "line_count": 9,
+      "preview": "九五需于酒食貞吉注需之所須以待逹也已得天位暢其中正无所復須故酒食而己𫉬貞吉也象曰酒食貞吉以中正也音義(己得之己音紀又/音已復扶又反)疏(正義曰需于/酒食貞吉者)(五既爲需之主已得天位无所復需但"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六入于穴有不速之客三人來敬之終吉注六四所",
+      "start_char": 2430,
+      "end_char": 3066,
+      "char_count": 636,
+      "line_count": 37,
+      "preview": "上六入于穴有不速之客三人來敬之終吉注六四所以出自穴者以不與三相得而塞其路不辟則害故不得不出自穴而辟之也至於上六處卦之終非塞路者也與三爲應三來之已乃爲巳援故无畏害之辟而乃有入穴之固也三陽所以不敢"
+    }
+  ]
+}

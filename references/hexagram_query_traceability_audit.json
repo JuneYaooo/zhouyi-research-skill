@@ -1,0 +1,3420 @@
+{
+  "name": "hexagram_query_traceability_audit",
+  "purpose": "Audit whether a user hexagram/divination question can route to original text, distilled interpretation, commentary, and image/course evidence.",
+  "coverage_note": "All 64 hexagrams have textual and commentary routes. Course-specific image hits are sparse and mostly support method/structure or Qian-Kun lessons rather than every hexagram.",
+  "rows": [
+    {
+      "order": 1,
+      "name": "乾",
+      "raw_file": "documents/hexagrams_raw/001_乾.md",
+      "distilled_file": "documents/hexagrams_distilled/001_乾.md",
+      "commentary_card": "documents/commentaries/by_hexagram/001_乾.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": true,
+      "raw_has_wenyan": true,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/001_乾.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/001_乾.json",
+        "section_count": 11,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6",
+          "yong_jiu",
+          "tuan",
+          "xiang",
+          "wenyan"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/001_乾.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/001_乾.json",
+        "section_count": 11,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6",
+          "yong_jiu",
+          "tuan",
+          "xiang",
+          "wenyan"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 40,
+      "course_specific_image_examples": [
+        {
+          "lesson": "p01",
+          "timestamp": "25:00",
+          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0026.jpg",
+          "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p01_model_keyframes_manifest.json",
+          "keywords": [
+            "乾卦",
+            "六爻",
+            "爻题"
+          ]
+        },
+        {
+          "lesson": "p01",
+          "timestamp": "34:00",
+          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p01/frame_0035.jpg",
+          "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p01_model_keyframes_manifest.json",
+          "keywords": [
+            "乾卦",
+            "初九",
+            "上九",
+            "爻位"
+          ]
+        },
+        {
+          "lesson": "p03",
+          "timestamp": "127:00",
+          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p03/frame_0128.jpg",
+          "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p03_model_keyframes_manifest.json",
+          "keywords": [
+            "筮数",
+            "乾卦",
+            "卦画"
+          ]
+        }
+      ],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 2,
+      "name": "坤",
+      "raw_file": "documents/hexagrams_raw/002_坤.md",
+      "distilled_file": "documents/hexagrams_distilled/002_坤.md",
+      "commentary_card": "documents/commentaries/by_hexagram/002_坤.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": true,
+      "raw_has_wenyan": true,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/002_坤.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/002_坤.json",
+        "section_count": 11,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6",
+          "yong_liu",
+          "wenyan"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/002_坤.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/002_坤.json",
+        "section_count": 11,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6",
+          "yong_liu",
+          "wenyan"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 37,
+      "course_specific_image_examples": [
+        {
+          "lesson": "p05",
+          "timestamp": "00:00",
+          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0001.jpg",
+          "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p05_model_keyframes_manifest.json",
+          "keywords": [
+            "成数",
+            "坤",
+            "震坎艮"
+          ]
+        },
+        {
+          "lesson": "p06",
+          "timestamp": "49:00",
+          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0050.jpg",
+          "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p06_model_keyframes_manifest.json",
+          "keywords": [
+            "八卦"
+          ]
+        },
+        {
+          "lesson": "p10",
+          "timestamp": "96:00",
+          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p10/frame_0097.jpg",
+          "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p10_model_keyframes_manifest.json",
+          "keywords": [
+            "六爻",
+            "乾卦",
+            "坤卦",
+            "卦解"
+          ]
+        }
+      ],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 3,
+      "name": "屯",
+      "raw_file": "documents/hexagrams_raw/003_屯.md",
+      "distilled_file": "documents/hexagrams_distilled/003_屯.md",
+      "commentary_card": "documents/commentaries/by_hexagram/003_屯.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/003_屯.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/003_屯.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/003_屯.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/003_屯.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 4,
+      "name": "蒙",
+      "raw_file": "documents/hexagrams_raw/004_蒙.md",
+      "distilled_file": "documents/hexagrams_distilled/004_蒙.md",
+      "commentary_card": "documents/commentaries/by_hexagram/004_蒙.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/004_蒙.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/004_蒙.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_6",
+          "yao_4",
+          "yao_5"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/004_蒙.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/004_蒙.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 5,
+      "name": "需",
+      "raw_file": "documents/hexagrams_raw/005_需.md",
+      "distilled_file": "documents/hexagrams_distilled/005_需.md",
+      "commentary_card": "documents/commentaries/by_hexagram/005_需.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/005_需.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/005_需.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/005_需.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/005_需.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 6,
+      "name": "訟",
+      "raw_file": "documents/hexagrams_raw/006_訟.md",
+      "distilled_file": "documents/hexagrams_distilled/006_訟.md",
+      "commentary_card": "documents/commentaries/by_hexagram/006_訟.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/006_訟.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/006_訟.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/006_訟.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/006_訟.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 7,
+      "name": "師",
+      "raw_file": "documents/hexagrams_raw/007_師.md",
+      "distilled_file": "documents/hexagrams_distilled/007_師.md",
+      "commentary_card": "documents/commentaries/by_hexagram/007_師.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/007_師.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/007_師.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/007_師.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/007_師.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 8,
+      "name": "比",
+      "raw_file": "documents/hexagrams_raw/008_比.md",
+      "distilled_file": "documents/hexagrams_distilled/008_比.md",
+      "commentary_card": "documents/commentaries/by_hexagram/008_比.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/008_比.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/008_比.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "yao_5",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/008_比.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/008_比.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 9,
+      "name": "小畜",
+      "raw_file": "documents/hexagrams_raw/009_小畜.md",
+      "distilled_file": "documents/hexagrams_distilled/009_小畜.md",
+      "commentary_card": "documents/commentaries/by_hexagram/009_小畜.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/009_小畜.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/009_小畜.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "yao_6",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/009_小畜.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/009_小畜.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 10,
+      "name": "履",
+      "raw_file": "documents/hexagrams_raw/010_履.md",
+      "distilled_file": "documents/hexagrams_distilled/010_履.md",
+      "commentary_card": "documents/commentaries/by_hexagram/010_履.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/010_履.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/010_履.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/010_履.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/010_履.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 11,
+      "name": "泰",
+      "raw_file": "documents/hexagrams_raw/011_泰.md",
+      "distilled_file": "documents/hexagrams_distilled/011_泰.md",
+      "commentary_card": "documents/commentaries/by_hexagram/011_泰.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/011_泰.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/011_泰.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/011_泰.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/011_泰.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 12,
+      "name": "否",
+      "raw_file": "documents/hexagrams_raw/012_否.md",
+      "distilled_file": "documents/hexagrams_distilled/012_否.md",
+      "commentary_card": "documents/commentaries/by_hexagram/012_否.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/012_否.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/012_否.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/012_否.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/012_否.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 13,
+      "name": "同人",
+      "raw_file": "documents/hexagrams_raw/013_同人.md",
+      "distilled_file": "documents/hexagrams_distilled/013_同人.md",
+      "commentary_card": "documents/commentaries/by_hexagram/013_同人.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/013_同人.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/013_同人.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/013_同人.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/013_同人.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 14,
+      "name": "大有",
+      "raw_file": "documents/hexagrams_raw/014_大有.md",
+      "distilled_file": "documents/hexagrams_distilled/014_大有.md",
+      "commentary_card": "documents/commentaries/by_hexagram/014_大有.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/014_大有.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/014_大有.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/014_大有.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/014_大有.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 15,
+      "name": "謙",
+      "raw_file": "documents/hexagrams_raw/015_謙.md",
+      "distilled_file": "documents/hexagrams_distilled/015_謙.md",
+      "commentary_card": "documents/commentaries/by_hexagram/015_謙.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/015_謙.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/015_謙.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/015_謙.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/015_謙.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 16,
+      "name": "豫",
+      "raw_file": "documents/hexagrams_raw/016_豫.md",
+      "distilled_file": "documents/hexagrams_distilled/016_豫.md",
+      "commentary_card": "documents/commentaries/by_hexagram/016_豫.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/016_豫.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/016_豫.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/016_豫.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/016_豫.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 17,
+      "name": "隨",
+      "raw_file": "documents/hexagrams_raw/017_隨.md",
+      "distilled_file": "documents/hexagrams_distilled/017_隨.md",
+      "commentary_card": "documents/commentaries/by_hexagram/017_隨.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/017_隨.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/017_隨.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/017_隨.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/017_隨.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 18,
+      "name": "蠱",
+      "raw_file": "documents/hexagrams_raw/018_蠱.md",
+      "distilled_file": "documents/hexagrams_distilled/018_蠱.md",
+      "commentary_card": "documents/commentaries/by_hexagram/018_蠱.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/018_蠱.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/018_蠱.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/018_蠱.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/018_蠱.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 19,
+      "name": "臨",
+      "raw_file": "documents/hexagrams_raw/019_臨.md",
+      "distilled_file": "documents/hexagrams_distilled/019_臨.md",
+      "commentary_card": "documents/commentaries/by_hexagram/019_臨.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/019_臨.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/019_臨.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/019_臨.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/019_臨.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 20,
+      "name": "觀",
+      "raw_file": "documents/hexagrams_raw/020_觀.md",
+      "distilled_file": "documents/hexagrams_distilled/020_觀.md",
+      "commentary_card": "documents/commentaries/by_hexagram/020_觀.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/020_觀.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/020_觀.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/020_觀.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/020_觀.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 21,
+      "name": "噬嗑",
+      "raw_file": "documents/hexagrams_raw/021_噬嗑.md",
+      "distilled_file": "documents/hexagrams_distilled/021_噬嗑.md",
+      "commentary_card": "documents/commentaries/by_hexagram/021_噬嗑.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/021_噬嗑.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/021_噬嗑.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/021_噬嗑.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/021_噬嗑.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 22,
+      "name": "賁",
+      "raw_file": "documents/hexagrams_raw/022_賁.md",
+      "distilled_file": "documents/hexagrams_distilled/022_賁.md",
+      "commentary_card": "documents/commentaries/by_hexagram/022_賁.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/022_賁.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/022_賁.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/022_賁.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/022_賁.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 23,
+      "name": "剝",
+      "raw_file": "documents/hexagrams_raw/023_剝.md",
+      "distilled_file": "documents/hexagrams_distilled/023_剝.md",
+      "commentary_card": "documents/commentaries/by_hexagram/023_剝.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/023_剝.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/023_剝.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/023_剝.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/023_剝.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 24,
+      "name": "復",
+      "raw_file": "documents/hexagrams_raw/024_復.md",
+      "distilled_file": "documents/hexagrams_distilled/024_復.md",
+      "commentary_card": "documents/commentaries/by_hexagram/024_復.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/024_復.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/024_復.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/024_復.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/024_復.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 25,
+      "name": "無妄",
+      "raw_file": "documents/hexagrams_raw/025_無妄.md",
+      "distilled_file": "documents/hexagrams_distilled/025_無妄.md",
+      "commentary_card": "documents/commentaries/by_hexagram/025_無妄.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/025_無妄.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/025_無妄.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/025_無妄.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/025_無妄.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 26,
+      "name": "大畜",
+      "raw_file": "documents/hexagrams_raw/026_大畜.md",
+      "distilled_file": "documents/hexagrams_distilled/026_大畜.md",
+      "commentary_card": "documents/commentaries/by_hexagram/026_大畜.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/026_大畜.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/026_大畜.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/026_大畜.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/026_大畜.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 27,
+      "name": "頤",
+      "raw_file": "documents/hexagrams_raw/027_頤.md",
+      "distilled_file": "documents/hexagrams_distilled/027_頤.md",
+      "commentary_card": "documents/commentaries/by_hexagram/027_頤.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/027_頤.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/027_頤.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/027_頤.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/027_頤.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 28,
+      "name": "大過",
+      "raw_file": "documents/hexagrams_raw/028_大過.md",
+      "distilled_file": "documents/hexagrams_distilled/028_大過.md",
+      "commentary_card": "documents/commentaries/by_hexagram/028_大過.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/028_大過.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/028_大過.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/028_大過.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/028_大過.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 29,
+      "name": "坎",
+      "raw_file": "documents/hexagrams_raw/029_坎.md",
+      "distilled_file": "documents/hexagrams_distilled/029_坎.md",
+      "commentary_card": "documents/commentaries/by_hexagram/029_坎.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/029_坎.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/029_坎.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/029_坎.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/029_坎.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 2,
+      "course_specific_image_examples": [
+        {
+          "lesson": "p05",
+          "timestamp": "00:00",
+          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0001.jpg",
+          "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p05_model_keyframes_manifest.json",
+          "keywords": [
+            "成数",
+            "坤",
+            "震坎艮"
+          ]
+        },
+        {
+          "lesson": "p06",
+          "timestamp": "49:00",
+          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0050.jpg",
+          "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p06_model_keyframes_manifest.json",
+          "keywords": [
+            "八卦"
+          ]
+        }
+      ],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 30,
+      "name": "離",
+      "raw_file": "documents/hexagrams_raw/030_離.md",
+      "distilled_file": "documents/hexagrams_distilled/030_離.md",
+      "commentary_card": "documents/commentaries/by_hexagram/030_離.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/030_離.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/030_離.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/030_離.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/030_離.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 31,
+      "name": "咸",
+      "raw_file": "documents/hexagrams_raw/031_咸.md",
+      "distilled_file": "documents/hexagrams_distilled/031_咸.md",
+      "commentary_card": "documents/commentaries/by_hexagram/031_咸.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/031_咸.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/031_咸.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/031_咸.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/031_咸.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 32,
+      "name": "恆",
+      "raw_file": "documents/hexagrams_raw/032_恆.md",
+      "distilled_file": "documents/hexagrams_distilled/032_恆.md",
+      "commentary_card": "documents/commentaries/by_hexagram/032_恆.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/032_恆.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/032_恆.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/032_恆.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/032_恆.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 33,
+      "name": "遯",
+      "raw_file": "documents/hexagrams_raw/033_遯.md",
+      "distilled_file": "documents/hexagrams_distilled/033_遯.md",
+      "commentary_card": "documents/commentaries/by_hexagram/033_遯.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/033_遯.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/033_遯.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/033_遯.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/033_遯.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 34,
+      "name": "大壯",
+      "raw_file": "documents/hexagrams_raw/034_大壯.md",
+      "distilled_file": "documents/hexagrams_distilled/034_大壯.md",
+      "commentary_card": "documents/commentaries/by_hexagram/034_大壯.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/034_大壯.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/034_大壯.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/034_大壯.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/034_大壯.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 35,
+      "name": "晉",
+      "raw_file": "documents/hexagrams_raw/035_晉.md",
+      "distilled_file": "documents/hexagrams_distilled/035_晉.md",
+      "commentary_card": "documents/commentaries/by_hexagram/035_晉.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/035_晉.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/035_晉.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/035_晉.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/035_晉.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 36,
+      "name": "明夷",
+      "raw_file": "documents/hexagrams_raw/036_明夷.md",
+      "distilled_file": "documents/hexagrams_distilled/036_明夷.md",
+      "commentary_card": "documents/commentaries/by_hexagram/036_明夷.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/036_明夷.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/036_明夷.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/036_明夷.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/036_明夷.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 37,
+      "name": "家人",
+      "raw_file": "documents/hexagrams_raw/037_家人.md",
+      "distilled_file": "documents/hexagrams_distilled/037_家人.md",
+      "commentary_card": "documents/commentaries/by_hexagram/037_家人.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/037_家人.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/037_家人.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/037_家人.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/037_家人.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 38,
+      "name": "睽",
+      "raw_file": "documents/hexagrams_raw/038_睽.md",
+      "distilled_file": "documents/hexagrams_distilled/038_睽.md",
+      "commentary_card": "documents/commentaries/by_hexagram/038_睽.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/038_睽.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/038_睽.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/038_睽.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/038_睽.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 39,
+      "name": "蹇",
+      "raw_file": "documents/hexagrams_raw/039_蹇.md",
+      "distilled_file": "documents/hexagrams_distilled/039_蹇.md",
+      "commentary_card": "documents/commentaries/by_hexagram/039_蹇.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/039_蹇.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/039_蹇.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/039_蹇.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/039_蹇.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 40,
+      "name": "解",
+      "raw_file": "documents/hexagrams_raw/040_解.md",
+      "distilled_file": "documents/hexagrams_distilled/040_解.md",
+      "commentary_card": "documents/commentaries/by_hexagram/040_解.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/040_解.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/040_解.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/040_解.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/040_解.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 41,
+      "name": "損",
+      "raw_file": "documents/hexagrams_raw/041_損.md",
+      "distilled_file": "documents/hexagrams_distilled/041_損.md",
+      "commentary_card": "documents/commentaries/by_hexagram/041_損.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/041_損.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/041_損.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/041_損.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/041_損.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 42,
+      "name": "益",
+      "raw_file": "documents/hexagrams_raw/042_益.md",
+      "distilled_file": "documents/hexagrams_distilled/042_益.md",
+      "commentary_card": "documents/commentaries/by_hexagram/042_益.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/042_益.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/042_益.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/042_益.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/042_益.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 43,
+      "name": "夬",
+      "raw_file": "documents/hexagrams_raw/043_夬.md",
+      "distilled_file": "documents/hexagrams_distilled/043_夬.md",
+      "commentary_card": "documents/commentaries/by_hexagram/043_夬.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/043_夬.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/043_夬.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/043_夬.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/043_夬.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 44,
+      "name": "姤",
+      "raw_file": "documents/hexagrams_raw/044_姤.md",
+      "distilled_file": "documents/hexagrams_distilled/044_姤.md",
+      "commentary_card": "documents/commentaries/by_hexagram/044_姤.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/044_姤.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/044_姤.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/044_姤.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/044_姤.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 45,
+      "name": "萃",
+      "raw_file": "documents/hexagrams_raw/045_萃.md",
+      "distilled_file": "documents/hexagrams_distilled/045_萃.md",
+      "commentary_card": "documents/commentaries/by_hexagram/045_萃.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/045_萃.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/045_萃.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/045_萃.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/045_萃.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 46,
+      "name": "升",
+      "raw_file": "documents/hexagrams_raw/046_升.md",
+      "distilled_file": "documents/hexagrams_distilled/046_升.md",
+      "commentary_card": "documents/commentaries/by_hexagram/046_升.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/046_升.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/046_升.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/046_升.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/046_升.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 47,
+      "name": "困",
+      "raw_file": "documents/hexagrams_raw/047_困.md",
+      "distilled_file": "documents/hexagrams_distilled/047_困.md",
+      "commentary_card": "documents/commentaries/by_hexagram/047_困.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/047_困.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/047_困.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/047_困.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/047_困.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 48,
+      "name": "井",
+      "raw_file": "documents/hexagrams_raw/048_井.md",
+      "distilled_file": "documents/hexagrams_distilled/048_井.md",
+      "commentary_card": "documents/commentaries/by_hexagram/048_井.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/048_井.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/048_井.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/048_井.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/048_井.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 49,
+      "name": "革",
+      "raw_file": "documents/hexagrams_raw/049_革.md",
+      "distilled_file": "documents/hexagrams_distilled/049_革.md",
+      "commentary_card": "documents/commentaries/by_hexagram/049_革.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/049_革.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/049_革.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/049_革.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/049_革.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 50,
+      "name": "鼎",
+      "raw_file": "documents/hexagrams_raw/050_鼎.md",
+      "distilled_file": "documents/hexagrams_distilled/050_鼎.md",
+      "commentary_card": "documents/commentaries/by_hexagram/050_鼎.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/050_鼎.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/050_鼎.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/050_鼎.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/050_鼎.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 51,
+      "name": "震",
+      "raw_file": "documents/hexagrams_raw/051_震.md",
+      "distilled_file": "documents/hexagrams_distilled/051_震.md",
+      "commentary_card": "documents/commentaries/by_hexagram/051_震.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/051_震.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/051_震.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/051_震.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/051_震.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 2,
+      "course_specific_image_examples": [
+        {
+          "lesson": "p05",
+          "timestamp": "00:00",
+          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0001.jpg",
+          "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p05_model_keyframes_manifest.json",
+          "keywords": [
+            "成数",
+            "坤",
+            "震坎艮"
+          ]
+        },
+        {
+          "lesson": "p06",
+          "timestamp": "49:00",
+          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0050.jpg",
+          "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p06_model_keyframes_manifest.json",
+          "keywords": [
+            "八卦"
+          ]
+        }
+      ],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 52,
+      "name": "艮",
+      "raw_file": "documents/hexagrams_raw/052_艮.md",
+      "distilled_file": "documents/hexagrams_distilled/052_艮.md",
+      "commentary_card": "documents/commentaries/by_hexagram/052_艮.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/052_艮.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/052_艮.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/052_艮.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/052_艮.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 2,
+      "course_specific_image_examples": [
+        {
+          "lesson": "p05",
+          "timestamp": "00:00",
+          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p05/frame_0001.jpg",
+          "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p05_model_keyframes_manifest.json",
+          "keywords": [
+            "成数",
+            "坤",
+            "震坎艮"
+          ]
+        },
+        {
+          "lesson": "p06",
+          "timestamp": "49:00",
+          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0050.jpg",
+          "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p06_model_keyframes_manifest.json",
+          "keywords": [
+            "八卦"
+          ]
+        }
+      ],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 53,
+      "name": "漸",
+      "raw_file": "documents/hexagrams_raw/053_漸.md",
+      "distilled_file": "documents/hexagrams_distilled/053_漸.md",
+      "commentary_card": "documents/commentaries/by_hexagram/053_漸.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/053_漸.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/053_漸.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/053_漸.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/053_漸.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 54,
+      "name": "歸妹",
+      "raw_file": "documents/hexagrams_raw/054_歸妹.md",
+      "distilled_file": "documents/hexagrams_distilled/054_歸妹.md",
+      "commentary_card": "documents/commentaries/by_hexagram/054_歸妹.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/054_歸妹.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/054_歸妹.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/054_歸妹.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/054_歸妹.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 55,
+      "name": "豐",
+      "raw_file": "documents/hexagrams_raw/055_豐.md",
+      "distilled_file": "documents/hexagrams_distilled/055_豐.md",
+      "commentary_card": "documents/commentaries/by_hexagram/055_豐.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/055_豐.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/055_豐.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/055_豐.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/055_豐.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 56,
+      "name": "旅",
+      "raw_file": "documents/hexagrams_raw/056_旅.md",
+      "distilled_file": "documents/hexagrams_distilled/056_旅.md",
+      "commentary_card": "documents/commentaries/by_hexagram/056_旅.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/056_旅.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/056_旅.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/056_旅.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/056_旅.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 57,
+      "name": "巽",
+      "raw_file": "documents/hexagrams_raw/057_巽.md",
+      "distilled_file": "documents/hexagrams_distilled/057_巽.md",
+      "commentary_card": "documents/commentaries/by_hexagram/057_巽.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/057_巽.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/057_巽.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/057_巽.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/057_巽.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 1,
+      "course_specific_image_examples": [
+        {
+          "lesson": "p06",
+          "timestamp": "49:00",
+          "image_path": "source_courses/lin-yizheng-yijing-jiedu/keyframes_model_selected/p06/frame_0050.jpg",
+          "manifest_path": "source_courses/lin-yizheng-yijing-jiedu/keyframe_selection/p06_model_keyframes_manifest.json",
+          "keywords": [
+            "八卦"
+          ]
+        }
+      ],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 58,
+      "name": "兌",
+      "raw_file": "documents/hexagrams_raw/058_兌.md",
+      "distilled_file": "documents/hexagrams_distilled/058_兌.md",
+      "commentary_card": "documents/commentaries/by_hexagram/058_兌.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/058_兌.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/058_兌.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/058_兌.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/058_兌.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 59,
+      "name": "渙",
+      "raw_file": "documents/hexagrams_raw/059_渙.md",
+      "distilled_file": "documents/hexagrams_distilled/059_渙.md",
+      "commentary_card": "documents/commentaries/by_hexagram/059_渙.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/059_渙.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/059_渙.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/059_渙.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/059_渙.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 60,
+      "name": "節",
+      "raw_file": "documents/hexagrams_raw/060_節.md",
+      "distilled_file": "documents/hexagrams_distilled/060_節.md",
+      "commentary_card": "documents/commentaries/by_hexagram/060_節.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/060_節.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/060_節.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/060_節.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/060_節.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 61,
+      "name": "中孚",
+      "raw_file": "documents/hexagrams_raw/061_中孚.md",
+      "distilled_file": "documents/hexagrams_distilled/061_中孚.md",
+      "commentary_card": "documents/commentaries/by_hexagram/061_中孚.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/061_中孚.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/061_中孚.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/061_中孚.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/061_中孚.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 62,
+      "name": "小過",
+      "raw_file": "documents/hexagrams_raw/062_小過.md",
+      "distilled_file": "documents/hexagrams_distilled/062_小過.md",
+      "commentary_card": "documents/commentaries/by_hexagram/062_小過.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/062_小過.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/062_小過.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/062_小過.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/062_小過.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 63,
+      "name": "既濟",
+      "raw_file": "documents/hexagrams_raw/063_既濟.md",
+      "distilled_file": "documents/hexagrams_distilled/063_既濟.md",
+      "commentary_card": "documents/commentaries/by_hexagram/063_既濟.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/063_既濟.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/063_既濟.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/063_既濟.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/063_既濟.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    },
+    {
+      "order": 64,
+      "name": "未濟",
+      "raw_file": "documents/hexagrams_raw/064_未濟.md",
+      "distilled_file": "documents/hexagrams_distilled/064_未濟.md",
+      "commentary_card": "documents/commentaries/by_hexagram/064_未濟.md",
+      "raw_exists": true,
+      "distilled_exists": true,
+      "commentary_card_exists": true,
+      "raw_has_guaci_yaoci_xiang": true,
+      "raw_has_special_yong": false,
+      "raw_has_wenyan": false,
+      "kong_yingda": {
+        "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/064_未濟.md",
+        "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/064_未濟.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "li_dingzuo": {
+        "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/064_未濟.md",
+        "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/064_未濟.json",
+        "section_count": 9,
+        "has_required_sections": true,
+        "section_ids": [
+          "guaci",
+          "tuan",
+          "xiang",
+          "yao_1",
+          "yao_2",
+          "yao_3",
+          "yao_4",
+          "yao_5",
+          "yao_6"
+        ]
+      },
+      "wang_zhu_refined_marker": true,
+      "course_specific_image_hits": 0,
+      "course_specific_image_examples": [],
+      "query_readiness": "complete-textual-route"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 16,
+  "name": "豫",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/016_豫.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/016_豫.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/016_豫.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_004.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_004.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷04",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 130,
+      "char_count": 128,
+      "line_count": 11,
+      "preview": "䷏(坤下/震上)豫利建侯行師鄭𤣥曰坤順也震動也順其性而動者莫不得其所故謂之豫豫喜豫悦樂之貌也震又謂雷諸侯之象坤又為衆師役之象故利建侯行師矣○虞翻曰復初之四與小畜旁通坤為邦國震為諸侯初至五體比象"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰豫剛應而志行",
+      "start_char": 130,
+      "end_char": 705,
+      "char_count": 573,
+      "line_count": 65,
+      "preview": "彖曰豫剛應而志行侯果曰四為卦主五隂應之剛志大行故曰剛應而志行順以動豫崔憬曰坤下震上順以動也豫順以動故天地如之虞翻曰小畜乾為天坤為地如之者謂天地亦動以成四時而况建侯行師言其皆應而逸豫也而况建侯行"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雷出地奮豫",
+      "start_char": 705,
+      "end_char": 959,
+      "char_count": 252,
+      "line_count": 23,
+      "preview": "象曰雷出地奮豫崔憬曰震在坤上故言雷出地雷陽氣亦謂龍也夏至後陽氣極而一隂爻生隂陽相擊而成雷聲雷聲之疾有龍奮迅豫躍之象故曰奮豫先王以作樂崇德殷薦之上帝以配祖考鄭𤣥曰奮動也雷動於地上萬物乃豫也以者取"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六鳴豫凶",
+      "start_char": 959,
+      "end_char": 1037,
+      "char_count": 76,
+      "line_count": 9,
+      "preview": "初六鳴豫凶虞翻曰應震善鳴失位故鳴豫凶也象曰初六鳴豫志窮凶也虞翻曰體剝蔑貞故志窮凶也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二介于石",
+      "start_char": 1037,
+      "end_char": 1205,
+      "char_count": 166,
+      "line_count": 19,
+      "preview": "六二介于石虞翻曰介纎也與四為艮艮為石故介于石不終日貞吉虞翻曰與小畜通應在五終變成離離為日得位欲四急復初已得休之故不終日貞吉象曰不終日貞吉以中正也侯果曰得位居中柔順正一眀豫動之可否辯趣舍之權宜假"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三盱豫悔遲有悔象曰盱豫有悔位不當也",
+      "start_char": 1205,
+      "end_char": 1287,
+      "char_count": 80,
+      "line_count": 7,
+      "preview": "六三盱豫悔遲有悔象曰盱豫有悔位不當也王弼曰履非其位承動豫之主若其睢盱而豫悔亦至焉遲而不從豫之所疾進退離悔位不當也○向秀曰睢盱小人喜悦佞媚之貌也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四由豫大有得勿疑朋盍簪",
+      "start_char": 1287,
+      "end_char": 1525,
+      "char_count": 236,
+      "line_count": 23,
+      "preview": "九四由豫大有得勿疑朋盍簪侯果曰為豫之主衆隂所宗莫不由之以得其逸體剛心直志不懷疑故得羣物依歸朋從大合若以簪篸之固括也○虞翻曰由自從也據有五隂坤以衆順故大有得得羣隂也坎為疑故勿疑小畜兊為朋盍合也坤"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五貞疾恒不死",
+      "start_char": 1525,
+      "end_char": 1633,
+      "char_count": 106,
+      "line_count": 11,
+      "preview": "六五貞疾恒不死虞翻曰恒常也坎為疾應在坤坤為死震為反生位在震中與坤體絶故貞疾恒不死也象曰六五貞疾乘剛也恒不死中未亡也侯果曰六五居尊而乘於四四以剛動非己所乘乘剛為政終亦病若恒不死者以其中也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六㝠豫成有渝无咎",
+      "start_char": 1633,
+      "end_char": 1810,
+      "char_count": 177,
+      "line_count": 37,
+      "preview": "上六㝠豫成有渝无咎虞翻曰應在三坤為㝠渝變也三失位无應多凶變乃得正體艮成故成有渝无咎象曰㝠豫在上何可長也荀爽曰隂性㝠昧居尊在上而猶豫悦故不可長周易集解卷四"
+    }
+  ]
+}

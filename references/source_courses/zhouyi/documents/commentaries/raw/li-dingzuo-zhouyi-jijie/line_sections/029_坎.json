@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 29,
+  "name": "坎",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/029_坎.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/029_坎.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/029_坎.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_006.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_006.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷06",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 165,
+      "char_count": 163,
+      "line_count": 19,
+      "preview": "䷜(坎下/坎上)習坎有孚虞翻曰乾二五之坤與離旁通於爻觀上之二習常也孚信謂二五水行往來朝宗于海不失其時如月行天故習坎為孚也維心亨虞翻曰坎為心乾二五旁行流坤隂陽會合故亨也行有尚虞翻曰行謂二尚謂五也"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰習坎重險也",
+      "start_char": 165,
+      "end_char": 660,
+      "char_count": 493,
+      "line_count": 59,
+      "preview": "彖曰習坎重險也虞翻曰兩象也天險地險故曰重險也水流而不盈荀爽曰陽動隂中故流陽䧟隂中故不盈也○陸績曰水性趨下不盈溢崖岸也月者水精月在天滿則虧不盈溢之義也行險而不失其信荀爽曰謂陽來為險而不失中中稱信"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰水洊至習坎君子以常德行習教事",
+      "start_char": 660,
+      "end_char": 812,
+      "char_count": 150,
+      "line_count": 13,
+      "preview": "象曰水洊至習坎君子以常德行習教事陸績曰洊再重習也水再至而益通流不舎晝夜重重習相隨以為常有似於習故君子象之以常習教事如水不息也○虞翻曰君子謂乾五在乾稱大人在坎為君子坎為習為常乾為德震為行巽為教令"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六習坎入于坎窞凶",
+      "start_char": 812,
+      "end_char": 993,
+      "char_count": 179,
+      "line_count": 17,
+      "preview": "初六習坎入于坎窞凶干寳曰窞坎之深者也江河淮濟百川之流行乎地中水之正也及其為災則泛溢平地而入于坎窞是水失其道也刑獄之用必當于理刑之正也及其不平則枉濫无辜是法失其道也故曰入于坎窞凶矣象曰習坎入坎失"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二坎有險求小得",
+      "start_char": 993,
+      "end_char": 1091,
+      "char_count": 96,
+      "line_count": 11,
+      "preview": "九二坎有險求小得虞翻曰陽陷隂中故有險據隂有實故求小得也象曰求小得未出中也荀爽曰處中而比初三未足為援雖求小得未出於險中"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三來之坎坎險且枕入于坎窞勿用",
+      "start_char": 1091,
+      "end_char": 1295,
+      "char_count": 202,
+      "line_count": 19,
+      "preview": "六三來之坎坎險且枕入于坎窞勿用虞翻曰坎在内稱來在坎終坎故來之坎坎枕止也艮為止三失位乘二則險承五隔四故險且枕入于坎窞體師三輿故勿用象曰來之坎坎終无功也干寳曰坎十一月卦也又失其位喻殷之執法者失中之"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四樽酒簋貳用缶",
+      "start_char": 1295,
+      "end_char": 1608,
+      "char_count": 311,
+      "line_count": 31,
+      "preview": "六四樽酒簋貳用缶虞翻曰震主祭器故有樽簋坎為酒簋黍稷器三至五有頤口象震獻在中故為簋坎為木震為足坎酒在上樽酒之象貳副也坤為缶禮有副樽故貳用缶耳納約自牖終无咎虞翻曰坎為納也四隂小故約艮為牖坤為戸艮小"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五坎不盈祗旣平无咎",
+      "start_char": 1608,
+      "end_char": 1689,
+      "char_count": 79,
+      "line_count": 9,
+      "preview": "九五坎不盈祗旣平无咎虞翻曰盈溢也艮為止謂水流而不盈坎為平祇安也艮止坤安故祇旣平得位正中故无咎象曰坎不盈中未光大也虞翻曰體屯五中故未光大也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六係用徽纆寘于叢棘三歲不得凶",
+      "start_char": 1689,
+      "end_char": 2063,
+      "char_count": 374,
+      "line_count": 37,
+      "preview": "上六係用徽纆寘于叢棘三歲不得凶虞翻曰徽纆黑索也觀巽為繩艮為手上變入坎故係用徽繩寘置也坎多心故叢棘獄外種九棘故稱叢棘二變則五體剥剥傷坤殺故寘于叢棘也不得謂不得出獄艮止坎獄乾為歲五從乾來三非其應故"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "lesson": "p06",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 86,
+  "selected_count": 13,
+  "selected_dir": "keyframes_model_selected/p06",
+  "selected": [
+    {
+      "frame": "frame_0021.jpg",
+      "timestamp": "20:00",
+      "reason": "完整展示“老阴、少阳、少阴、老阳”四象及其对应符号的初始板书",
+      "keywords": [
+        "四象",
+        "老阴",
+        "老阳",
+        "少阳",
+        "少阴"
+      ],
+      "selected_path": "keyframes_model_selected/p06/frame_0021.jpg"
+    },
+    {
+      "frame": "frame_0027.jpg",
+      "timestamp": "26:00",
+      "reason": "在四象基础上补充了筮占对应的数字（6、7、8、9）及变爻规则",
+      "keywords": [
+        "占筮数字",
+        "六七八九",
+        "爻变"
+      ],
+      "selected_path": "keyframes_model_selected/p06/frame_0027.jpg"
+    },
+    {
+      "frame": "frame_0028.jpg",
+      "timestamp": "27:00",
+      "reason": "展示了与阴阳爻变化及数字规律相关的阶梯状图表",
+      "keywords": [
+        "爻变图表",
+        "数字规律"
+      ],
+      "selected_path": "keyframes_model_selected/p06/frame_0028.jpg"
+    },
+    {
+      "frame": "frame_0034.jpg",
+      "timestamp": "33:00",
+      "reason": "完整绘制了易学核心的“理、象、数、占”四维度三角框架图",
+      "keywords": [
+        "理象数占",
+        "易学框架"
+      ],
+      "selected_path": "keyframes_model_selected/p06/frame_0034.jpg"
+    },
+    {
+      "frame": "frame_0042.jpg",
+      "timestamp": "41:00",
+      "reason": "详细呈现了包含“道”、“太极”、“气”、“形”、“器”等概念的宇宙生成论板书",
+      "keywords": [
+        "太极",
+        "形而上",
+        "形而下",
+        "道器"
+      ],
+      "selected_path": "keyframes_model_selected/p06/frame_0042.jpg"
+    },
+    {
+      "frame": "frame_0048.jpg",
+      "timestamp": "47:00",
+      "reason": "开始书写并讲解筮法中关键的“大衍之数”概念",
+      "keywords": [
+        "大衍之数",
+        "筮占流程"
+      ],
+      "selected_path": "keyframes_model_selected/p06/frame_0048.jpg"
+    },
+    {
+      "frame": "frame_0050.jpg",
+      "timestamp": "49:00",
+      "reason": "板书列出八卦的名称（乾、坤、震、巽、坎、离、艮、兑）。",
+      "keywords": [
+        "八卦"
+      ],
+      "selected_path": "keyframes_model_selected/p06/frame_0050.jpg"
+    },
+    {
+      "frame": "frame_0053.jpg",
+      "timestamp": "52:00",
+      "reason": "板书画出六爻卦画，并在一旁标出6、7、8、9四个筮占数字。",
+      "keywords": [
+        "卦画",
+        "筮数"
+      ],
+      "selected_path": "keyframes_model_selected/p06/frame_0053.jpg"
+    },
+    {
+      "frame": "frame_0060.jpg",
+      "timestamp": "59:00",
+      "reason": "板书详细展示由“本卦”通过变爻（9变8）推演至“之卦”的过程。",
+      "keywords": [
+        "本卦",
+        "之卦",
+        "变爻"
+      ],
+      "selected_path": "keyframes_model_selected/p06/frame_0060.jpg"
+    },
+    {
+      "frame": "frame_0064.jpg",
+      "timestamp": "63:00",
+      "reason": "进一步完善了本卦与之卦的图示，增加了另一爻的变动（6变7）。",
+      "keywords": [
+        "本卦",
+        "之卦",
+        "变爻"
+      ],
+      "selected_path": "keyframes_model_selected/p06/frame_0064.jpg"
+    },
+    {
+      "frame": "frame_0072.jpg",
+      "timestamp": "71:00",
+      "reason": "板书中新增了“健”、“顺”等用于描述卦德的重要概念。",
+      "keywords": [
+        "卦德",
+        "健",
+        "顺"
+      ],
+      "selected_path": "keyframes_model_selected/p06/frame_0072.jpg"
+    },
+    {
+      "frame": "frame_0079.jpg",
+      "timestamp": "78:00",
+      "reason": "板书开始在卦画旁标注“时”、“位”、“中”、“正”、“应”等核心的爻位分析术语。",
+      "keywords": [
+        "爻位",
+        "时",
+        "位",
+        "中",
+        "正",
+        "应"
+      ],
+      "selected_path": "keyframes_model_selected/p06/frame_0079.jpg"
+    },
+    {
+      "frame": "frame_0084.jpg",
+      "timestamp": "83:00",
+      "reason": "讲者未遮挡，完整展示了包含本卦、之卦、筮数以及详细爻位关系（乘、承、比、应）的综合性板书。",
+      "keywords": [
+        "爻位",
+        "乘承比应"
+      ],
+      "selected_path": "keyframes_model_selected/p06/frame_0084.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0021.jpg",
+          "timestamp": "20:00",
+          "reason": "完整展示“老阴、少阳、少阴、老阳”四象及其对应符号的初始板书",
+          "keywords": [
+            "四象",
+            "老阴",
+            "老阳",
+            "少阳",
+            "少阴"
+          ]
+        },
+        {
+          "frame": "frame_0027.jpg",
+          "timestamp": "26:00",
+          "reason": "在四象基础上补充了筮占对应的数字（6、7、8、9）及变爻规则",
+          "keywords": [
+            "占筮数字",
+            "六七八九",
+            "爻变"
+          ]
+        },
+        {
+          "frame": "frame_0028.jpg",
+          "timestamp": "27:00",
+          "reason": "展示了与阴阳爻变化及数字规律相关的阶梯状图表",
+          "keywords": [
+            "爻变图表",
+            "数字规律"
+          ]
+        },
+        {
+          "frame": "frame_0034.jpg",
+          "timestamp": "33:00",
+          "reason": "完整绘制了易学核心的“理、象、数、占”四维度三角框架图",
+          "keywords": [
+            "理象数占",
+            "易学框架"
+          ]
+        },
+        {
+          "frame": "frame_0042.jpg",
+          "timestamp": "41:00",
+          "reason": "详细呈现了包含“道”、“太极”、“气”、“形”、“器”等概念的宇宙生成论板书",
+          "keywords": [
+            "太极",
+            "形而上",
+            "形而下",
+            "道器"
+          ]
+        },
+        {
+          "frame": "frame_0048.jpg",
+          "timestamp": "47:00",
+          "reason": "开始书写并讲解筮法中关键的“大衍之数”概念",
+          "keywords": [
+            "大衍之数",
+            "筮占流程"
+          ]
+        }
+      ],
+      "dropped_summary": "剔除了大量讲者单纯讲话、无板书变化的画面，以及书写未完成、被讲者遮挡或与前后核心内容高度重复的过渡帧",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0050.jpg",
+          "timestamp": "49:00",
+          "reason": "板书列出八卦的名称（乾、坤、震、巽、坎、离、艮、兑）。",
+          "keywords": [
+            "八卦"
+          ]
+        },
+        {
+          "frame": "frame_0053.jpg",
+          "timestamp": "52:00",
+          "reason": "板书画出六爻卦画，并在一旁标出6、7、8、9四个筮占数字。",
+          "keywords": [
+            "卦画",
+            "筮数"
+          ]
+        },
+        {
+          "frame": "frame_0060.jpg",
+          "timestamp": "59:00",
+          "reason": "板书详细展示由“本卦”通过变爻（9变8）推演至“之卦”的过程。",
+          "keywords": [
+            "本卦",
+            "之卦",
+            "变爻"
+          ]
+        },
+        {
+          "frame": "frame_0064.jpg",
+          "timestamp": "63:00",
+          "reason": "进一步完善了本卦与之卦的图示，增加了另一爻的变动（6变7）。",
+          "keywords": [
+            "本卦",
+            "之卦",
+            "变爻"
+          ]
+        },
+        {
+          "frame": "frame_0072.jpg",
+          "timestamp": "71:00",
+          "reason": "板书中新增了“健”、“顺”等用于描述卦德的重要概念。",
+          "keywords": [
+            "卦德",
+            "健",
+            "顺"
+          ]
+        },
+        {
+          "frame": "frame_0079.jpg",
+          "timestamp": "78:00",
+          "reason": "板书开始在卦画旁标注“时”、“位”、“中”、“正”、“应”等核心的爻位分析术语。",
+          "keywords": [
+            "爻位",
+            "时",
+            "位",
+            "中",
+            "正",
+            "应"
+          ]
+        },
+        {
+          "frame": "frame_0084.jpg",
+          "timestamp": "83:00",
+          "reason": "讲者未遮挡，完整展示了包含本卦、之卦、筮数以及详细爻位关系（乘、承、比、应）的综合性板书。",
+          "keywords": [
+            "爻位",
+            "乘承比应"
+          ]
+        }
+      ],
+      "dropped_summary": "未入选帧多为讲者姿势或手势的变化过渡，板书内容无显著增加，或存在讲者遮挡核心板书的情况。",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "86 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

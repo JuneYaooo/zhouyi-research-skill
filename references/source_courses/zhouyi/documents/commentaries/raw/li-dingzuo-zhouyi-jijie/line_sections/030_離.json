@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 30,
+  "name": "離",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/030_離.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/030_離.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/030_離.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_006.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_006.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷06",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 122,
+      "char_count": 120,
+      "line_count": 13,
+      "preview": "䷝(離下/離上)離利貞亨虞翻曰坤二五之乾與坎旁通於爻遯初之五柔麗中正故利貞亨畜牝牛吉虞翻曰畜養也坤為牝牛乾二五之坤成坎體頤養象故畜牝牛吉俗説皆以離為牝牛失之矣"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰離麗也",
+      "start_char": 122,
+      "end_char": 465,
+      "char_count": 341,
+      "line_count": 41,
+      "preview": "彖曰離麗也荀爽曰隂麗於陽相附麗也亦為别離以隂隔陽也離者火也託於木是其附麗也煙燄飛升炭灰降滯是其别離也日月麗乎天虞翻曰乾五之坤成坎為月離為日日月麗天也百穀草木麗乎土虞翻曰震為百穀巽為草木坤為地乾"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰眀兩作離",
+      "start_char": 465,
+      "end_char": 630,
+      "char_count": 163,
+      "line_count": 17,
+      "preview": "象曰眀兩作離虞翻曰兩謂日與月也乾五之坤成坎坤二之乾成離離坎日月之象故眀兩作離作成也日月在天動成萬物故稱作矣或以日與火為眀兩作也大人以繼眀照于四方虞翻曰陽氣稱大人則乾五大人也乾二五之光繼日之眀坤"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九履錯然敬之无咎",
+      "start_char": 630,
+      "end_char": 749,
+      "char_count": 117,
+      "line_count": 13,
+      "preview": "初九履錯然敬之无咎荀爽曰火性炎上故初欲履錯於三二為三所據故敬之則无咎矣象曰履錯之敬以辟咎也王弼曰錯然敬愼之貌也處離之始將進其盛故宜愼所履以敬為務辟其咎也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二黄離元吉象曰黄離元吉得中道也",
+      "start_char": 749,
+      "end_char": 790,
+      "char_count": 39,
+      "line_count": 3,
+      "preview": "六二黄離元吉象曰黄離元吉得中道也侯果曰此本坤爻故云黄離來得中道所以元吉也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三日昃之離",
+      "start_char": 790,
+      "end_char": 1047,
+      "char_count": 255,
+      "line_count": 27,
+      "preview": "九三日昃之離荀爽曰初為日出二為日中三為日昃以喻君道衰也不鼔缶而歌則大耋之嗟凶九家易曰鼓缶者以目下視離為大腹瓦缶之象謂不取二也歌者口仰向上謂兑為口而向上取五也日昃者向下也今不取二而上取五則上九耋"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四突如其來如焚如死如棄如",
+      "start_char": 1047,
+      "end_char": 1206,
+      "char_count": 157,
+      "line_count": 15,
+      "preview": "九四突如其來如焚如死如棄如荀爽曰陽升居五光炎宣揚故突如也隂退居四灰炭降墜故其來如也隂以不正居尊乘陽厯盡數終天命所誅位喪民畔下離所害故焚如也以離入坎故死如也火息灰損故棄如也象曰突如其來如无所容也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五出涕沱若",
+      "start_char": 1206,
+      "end_char": 1376,
+      "char_count": 168,
+      "line_count": 21,
+      "preview": "六五出涕沱若荀爽曰六五隂柔退居於四出離為坎故出涕沱若而下以順隂陽也戚嗟若吉虞翻曰坎為心震為聲兑為口故戚嗟若動而得正尊麗陽故吉也象曰六五之吉離王公也九家易曰戚嗟順陽附麗於五故曰離王公也陽當居五隂"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九王用出征有嘉折首獲匪其醜无咎",
+      "start_char": 1376,
+      "end_char": 1535,
+      "char_count": 159,
+      "line_count": 25,
+      "preview": "上九王用出征有嘉折首獲匪其醜无咎虞翻曰王謂乾乾二五之坤成坎體師象震為出故王用出征首謂坤二來折乾故有嘉折首醜類也乾征得坤隂類乾陽物故獲非其醜无咎矣象曰王用出征以正邦也虞翻曰乾五出征坤故正邦也周易"
+    }
+  ]
+}

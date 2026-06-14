@@ -1,0 +1,270 @@
+{
+  "lesson": "p05",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 96,
+  "selected_count": 12,
+  "selected_dir": "keyframes_model_selected/p05",
+  "selected": [
+    {
+      "frame": "frame_0001.jpg",
+      "timestamp": "00:00",
+      "reason": "展示初始关于易卦成数规律的详细文字板书",
+      "keywords": [
+        "成数",
+        "坤",
+        "震坎艮"
+      ],
+      "selected_path": "keyframes_model_selected/p05/frame_0001.jpg"
+    },
+    {
+      "frame": "frame_0015.jpg",
+      "timestamp": "14:00",
+      "reason": "黑板中间新增完整的五行与方位对应图解",
+      "keywords": [
+        "五行",
+        "方位图",
+        "图解"
+      ],
+      "selected_path": "keyframes_model_selected/p05/frame_0015.jpg"
+    },
+    {
+      "frame": "frame_0025.jpg",
+      "timestamp": "24:00",
+      "reason": "黑板中右侧开始引入“和”、“同”等新的概念板书",
+      "keywords": [
+        "和",
+        "同",
+        "新概念"
+      ],
+      "selected_path": "keyframes_model_selected/p05/frame_0025.jpg"
+    },
+    {
+      "frame": "frame_0032.jpg",
+      "timestamp": "31:00",
+      "reason": "关于“和”、“同”、“独”的核心概念板书框架书写完整",
+      "keywords": [
+        "和同",
+        "独",
+        "概念框架"
+      ],
+      "selected_path": "keyframes_model_selected/p05/frame_0032.jpg"
+    },
+    {
+      "frame": "frame_0037.jpg",
+      "timestamp": "36:00",
+      "reason": "黑板右侧开始大面积书写长段的解释性经传文本",
+      "keywords": [
+        "长文本",
+        "经传",
+        "解释"
+      ],
+      "selected_path": "keyframes_model_selected/p05/frame_0037.jpg"
+    },
+    {
+      "frame": "frame_0042.jpg",
+      "timestamp": "41:00",
+      "reason": "长文本板书完成，且讲者对关键语句进行了圈画标记",
+      "keywords": [
+        "圈注",
+        "重点分析",
+        "完整文本"
+      ],
+      "selected_path": "keyframes_model_selected/p05/frame_0042.jpg"
+    },
+    {
+      "frame": "frame_0047.jpg",
+      "timestamp": "46:00",
+      "reason": "展现本节课最终包含丰富连线关系与标记的全局完整板书",
+      "keywords": [
+        "综合板书",
+        "连线",
+        "关系标记"
+      ],
+      "selected_path": "keyframes_model_selected/p05/frame_0047.jpg"
+    },
+    {
+      "frame": "frame_0056.jpg",
+      "timestamp": "55:00",
+      "reason": "讲者指示黑板中部大段文字板书，展示当前讲解的核心文本",
+      "keywords": [
+        "文字板书",
+        "文本讲解"
+      ],
+      "selected_path": "keyframes_model_selected/p05/frame_0056.jpg"
+    },
+    {
+      "frame": "frame_0066.jpg",
+      "timestamp": "65:00",
+      "reason": "讲者移至黑板最右侧指示特定板书内容，展示黑板不同区域的布局",
+      "keywords": [
+        "文字板书",
+        "右侧内容"
+      ],
+      "selected_path": "keyframes_model_selected/p05/frame_0066.jpg"
+    },
+    {
+      "frame": "frame_0073.jpg",
+      "timestamp": "72:00",
+      "reason": "黑板左侧出现清晰的“2^3=8”数学公式，用以解释八卦的生成原理，为关键知识点",
+      "keywords": [
+        "八卦生成",
+        "数学公式",
+        "阴阳"
+      ],
+      "selected_path": "keyframes_model_selected/p05/frame_0073.jpg"
+    },
+    {
+      "frame": "frame_0079.jpg",
+      "timestamp": "78:00",
+      "reason": "讲者指示黑板左侧的“A→B→C”逻辑推演链条图示，解释事物的发展变化规律",
+      "keywords": [
+        "逻辑推演",
+        "发展变化",
+        "图示"
+      ],
+      "selected_path": "keyframes_model_selected/p05/frame_0079.jpg"
+    },
+    {
+      "frame": "frame_0090.jpg",
+      "timestamp": "89:00",
+      "reason": "讲者指示黑板右侧的一个圆形图示，用于辅助讲解特定的循环或整体概念",
+      "keywords": [
+        "圆形图示",
+        "概念讲解"
+      ],
+      "selected_path": "keyframes_model_selected/p05/frame_0090.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0001.jpg",
+          "timestamp": "00:00",
+          "reason": "展示初始关于易卦成数规律的详细文字板书",
+          "keywords": [
+            "成数",
+            "坤",
+            "震坎艮"
+          ]
+        },
+        {
+          "frame": "frame_0015.jpg",
+          "timestamp": "14:00",
+          "reason": "黑板中间新增完整的五行与方位对应图解",
+          "keywords": [
+            "五行",
+            "方位图",
+            "图解"
+          ]
+        },
+        {
+          "frame": "frame_0025.jpg",
+          "timestamp": "24:00",
+          "reason": "黑板中右侧开始引入“和”、“同”等新的概念板书",
+          "keywords": [
+            "和",
+            "同",
+            "新概念"
+          ]
+        },
+        {
+          "frame": "frame_0032.jpg",
+          "timestamp": "31:00",
+          "reason": "关于“和”、“同”、“独”的核心概念板书框架书写完整",
+          "keywords": [
+            "和同",
+            "独",
+            "概念框架"
+          ]
+        },
+        {
+          "frame": "frame_0037.jpg",
+          "timestamp": "36:00",
+          "reason": "黑板右侧开始大面积书写长段的解释性经传文本",
+          "keywords": [
+            "长文本",
+            "经传",
+            "解释"
+          ]
+        },
+        {
+          "frame": "frame_0042.jpg",
+          "timestamp": "41:00",
+          "reason": "长文本板书完成，且讲者对关键语句进行了圈画标记",
+          "keywords": [
+            "圈注",
+            "重点分析",
+            "完整文本"
+          ]
+        },
+        {
+          "frame": "frame_0047.jpg",
+          "timestamp": "46:00",
+          "reason": "展现本节课最终包含丰富连线关系与标记的全局完整板书",
+          "keywords": [
+            "综合板书",
+            "连线",
+            "关系标记"
+          ]
+        }
+      ],
+      "dropped_summary": "未选帧主要为讲者肢体位移、讲解时的无板书变化画面，或板书正在书写过程中的过渡态。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0056.jpg",
+          "timestamp": "55:00",
+          "reason": "讲者指示黑板中部大段文字板书，展示当前讲解的核心文本",
+          "keywords": [
+            "文字板书",
+            "文本讲解"
+          ]
+        },
+        {
+          "frame": "frame_0066.jpg",
+          "timestamp": "65:00",
+          "reason": "讲者移至黑板最右侧指示特定板书内容，展示黑板不同区域的布局",
+          "keywords": [
+            "文字板书",
+            "右侧内容"
+          ]
+        },
+        {
+          "frame": "frame_0073.jpg",
+          "timestamp": "72:00",
+          "reason": "黑板左侧出现清晰的“2^3=8”数学公式，用以解释八卦的生成原理，为关键知识点",
+          "keywords": [
+            "八卦生成",
+            "数学公式",
+            "阴阳"
+          ]
+        },
+        {
+          "frame": "frame_0079.jpg",
+          "timestamp": "78:00",
+          "reason": "讲者指示黑板左侧的“A→B→C”逻辑推演链条图示，解释事物的发展变化规律",
+          "keywords": [
+            "逻辑推演",
+            "发展变化",
+            "图示"
+          ]
+        },
+        {
+          "frame": "frame_0090.jpg",
+          "timestamp": "89:00",
+          "reason": "讲者指示黑板右侧的一个圆形图示，用于辅助讲解特定的循环或整体概念",
+          "keywords": [
+            "圆形图示",
+            "概念讲解"
+          ]
+        }
+      ],
+      "dropped_summary": "剔除的帧主要为讲者在固定板书前持续讲解时的姿态变化，由于黑板核心内容和图示未发生实质性新增或改变，属于冗余画面。",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "96 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

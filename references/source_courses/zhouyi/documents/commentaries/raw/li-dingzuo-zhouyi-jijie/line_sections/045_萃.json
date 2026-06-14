@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 45,
+  "name": "萃",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/045_萃.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/045_萃.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/045_萃.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_009.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_009.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷09",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 404,
+      "char_count": 402,
+      "line_count": 39,
+      "preview": "䷬(坤下/兌上)萃亨王假有廟虞翻曰觀上之四也觀乾為王假至也艮為廟體觀享祀上之四故假有廟致孝享矣利見大人亨利貞虞翻曰大人謂五三四失位利之正變成離離為見故利見大人亨利貞聚以正也用大牲吉利有攸往虞翻"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰萃聚也順以説剛中而應故聚也",
+      "start_char": 404,
+      "end_char": 752,
+      "char_count": 346,
+      "line_count": 41,
+      "preview": "彖曰萃聚也順以説剛中而應故聚也荀爽曰謂五以剛居中羣隂順説而從之故能聚衆也王假有廟陸績曰王五廟上也王者聚百物以祭其先諸侯助祭于廟中假大也言五親奉上矣致孝享也虞翻曰享享祀也五至初有觀象謂享坤牛故致"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤上於地萃",
+      "start_char": 752,
+      "end_char": 918,
+      "char_count": 164,
+      "line_count": 15,
+      "preview": "象曰澤上於地萃荀爽曰澤者卑下流潦歸之萬物生焉故謂之萃也君子以除戎器戒不虞虞翻曰君子謂五除修戎兵也詩曰脩爾車馬弓矢戎兵陽在三四為脩坤為器三四之正離為戎兵甲胄飛矢坎為弓弧巽為繩艮為石謂&KR312"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六有孚不終乃亂乃萃",
+      "start_char": 918,
+      "end_char": 1121,
+      "char_count": 201,
+      "line_count": 21,
+      "preview": "初六有孚不終乃亂乃萃虞翻曰孚謂五也初四易位五坎中故有孚失正當變坤為終故不終萃聚也坤為亂為聚故乃亂乃萃失位不變則相聚為亂故象曰其志亂也若號一握為笑勿恤往无咎虞翻曰巽為號艮為手初稱一故一握初動成震"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二引吉无咎",
+      "start_char": 1121,
+      "end_char": 1373,
+      "char_count": 250,
+      "line_count": 25,
+      "preview": "六二引吉无咎虞翻曰應巽為繩艮為手故引吉得正應五故无咎利引四之初使避己巳得之五也孚乃利用禴虞翻曰孚謂五禴夏祭也體觀象故利用禴四之三故用大牲離為夏故禴祭詩曰禴祠烝嘗是其義象曰引吉无咎中未變也虞翻曰"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三萃如嗟如无攸利往无咎小吝",
+      "start_char": 1373,
+      "end_char": 1478,
+      "char_count": 103,
+      "line_count": 11,
+      "preview": "六三萃如嗟如无攸利往无咎小吝虞翻曰坤為萃故萃如巽為號故嗟如失正故无攸利動得位故往无咎小吝謂往之四象曰往无咎上巽也虞翻曰動之四故上巽"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四大吉无咎象曰大吉无咎位不當也",
+      "start_char": 1478,
+      "end_char": 1528,
+      "char_count": 48,
+      "line_count": 5,
+      "preview": "九四大吉无咎象曰大吉无咎位不當也虞翻曰以陽居隂故位不當動而得正承五應初故大吉而无咎矣"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五萃有位无咎匪孚元永貞悔亡",
+      "start_char": 1528,
+      "end_char": 1652,
+      "char_count": 122,
+      "line_count": 13,
+      "preview": "九五萃有位无咎匪孚元永貞悔亡虞翻曰得位居中故有位无咎匪孚謂四也四變之正則五體皆正故元永貞與比彖同義四動之初故悔亡象曰萃有位志未光也虞翻曰陽在坎中故志未光與屯五同義"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六齎咨涕洟无咎",
+      "start_char": 1652,
+      "end_char": 1974,
+      "char_count": 322,
+      "line_count": 31,
+      "preview": "上六齎咨涕洟无咎虞翻曰齎持資賻也貨財喪稱賻自目曰涕自鼻稱洟坤為財巽為進故齎資也三之四體離坎艮為鼻涕淚流鼻目故涕洟得位應三故无咎上體大過死象故有齎資涕洟之哀象曰齎&KR2235;涕洟未安上也虞翻"
+    }
+  ]
+}

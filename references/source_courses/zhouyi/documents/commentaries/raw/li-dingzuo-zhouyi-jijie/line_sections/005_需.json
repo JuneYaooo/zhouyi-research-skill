@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 5,
+  "name": "需",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/005_需.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/005_需.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/005_需.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_002.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_002.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷02",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 128,
+      "char_count": 126,
+      "line_count": 13,
+      "preview": "䷄(乾下/坎上)需有孚光亨貞吉虞翻曰大壯四之五孚謂五離日為光四之五得位正中故光亨貞吉謂壯于大轝之輻也利涉大川何妥曰大川者大難也須之待時本欲渉難旣能以信而待故可以利涉大川矣"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰需須也險在前也",
+      "start_char": 128,
+      "end_char": 340,
+      "char_count": 210,
+      "line_count": 23,
+      "preview": "彖曰需須也險在前也何妥曰此眀得名由於坎也坎為險也有險在前不可妄涉故須待時然後動也剛健而不陷其義不困窮矣侯果曰乾體剛健遇險能通險不能險義不窮也需有孚光亨貞吉位乎天位以正中也蜀才曰此本大壯卦案六五"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雲上於天需",
+      "start_char": 340,
+      "end_char": 453,
+      "char_count": 111,
+      "line_count": 13,
+      "preview": "象曰雲上於天需宋衷曰雲上於天須時而降也君子以飲食宴樂虞翻曰君子謂乾坎水兌口水流入口為飲二夫位變體噬嗑為食故以飲食陽在内稱宴大壯震為樂故宴樂也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九需于郊利用恒无咎",
+      "start_char": 453,
+      "end_char": 618,
+      "char_count": 163,
+      "line_count": 15,
+      "preview": "初九需于郊利用恒无咎干寳曰郊乾坎之際也旣已受命進道北郊未可以進故曰需于郊處不避汙出不辭難臣之常節也得位有應故曰利用恒雖小稽畱終於必達故曰无咎象曰需于郊不犯難行也利用恒无咎未失常也王弼曰居需之時"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二需于沙小有言終吉",
+      "start_char": 618,
+      "end_char": 824,
+      "char_count": 204,
+      "line_count": 23,
+      "preview": "九二需于沙小有言終吉虞翻曰沙謂五水中之陽稱沙也二變之隂稱小大壯震為言兌為口四之五震象半見故小有言二變應之象曰需于沙衍在中也虞翻曰衍流也中謂五也○荀爽曰二應於五水中之剛故曰沙知前有沙漠而不進也體"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三需于泥致寇至",
+      "start_char": 824,
+      "end_char": 1003,
+      "char_count": 177,
+      "line_count": 21,
+      "preview": "九三需于泥致寇至荀爽曰親與坎接故稱泥須止不進不取於四不致寇害象曰需于泥災在外也崔憬曰泥近乎外者也三逼於坎坎為險盜故致宼至是災在外也自我致宼敬愼不敗也虞翻曰離為戎乾為敬隂消至五遯臣將弑君四上壯坤"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四需于血出自穴",
+      "start_char": 1003,
+      "end_char": 1183,
+      "char_count": 178,
+      "line_count": 17,
+      "preview": "六四需于血出自穴案六四體坎坎為雲又為血卦血以喻隂隂體卑弱宜順從陽故曰需于血○九家易曰雲從地出上升于天自地出者莫不由穴故曰需于血出自穴也象曰需于血順以聽也王弼曰穴者隂之路也四處坎始居穴者也九三剛"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五需于酒食貞吉",
+      "start_char": 1183,
+      "end_char": 1349,
+      "char_count": 164,
+      "line_count": 17,
+      "preview": "九五需于酒食貞吉荀爽曰五互離坎水在火上酒食之象需者飲食之道故坎在需家為酒食也雲須時欲降乾須時當升五有剛德處中居正故能帥羣隂舉坎以降陽能正居其所則吉故曰需于酒食也象曰酒食貞吉以中正也九家易曰謂乾"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六入于穴",
+      "start_char": 1349,
+      "end_char": 1586,
+      "char_count": 237,
+      "line_count": 33,
+      "preview": "上六入于穴荀爽曰須道已終雲當下入穴也雲上升極則降而為雨故詩云朝躋于西崇朝其雨則還入地故曰入于穴雲雨入地則下三陽動而自至者也有不速之客三人來敬之終吉荀爽曰三人謂下三陽也須時當升非有召者故曰不速之"
+    }
+  ]
+}

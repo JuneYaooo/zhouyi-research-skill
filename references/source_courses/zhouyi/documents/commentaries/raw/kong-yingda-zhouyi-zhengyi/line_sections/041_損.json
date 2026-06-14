@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 41,
+  "name": "損",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/041_損.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/041_損.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/041_損.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_024.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_024.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/41損",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 410,
+      "char_count": 408,
+      "line_count": 21,
+      "preview": "䷨(兌下/艮上)損有孚元吉无咎可貞利有攸往曷之用二簋可用享音義(損孫本反虧減之義也又訓失序卦曰緩必有所/失是也艮宮三世卦曷何葛反簋蜀才作軌享香)(兩反下同蜀/才許庚反)疏(正義曰損者減損之名此"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰損損下益上其道上行注艮爲陽兌爲陰凡陰順",
+      "start_char": 410,
+      "end_char": 1289,
+      "char_count": 877,
+      "line_count": 55,
+      "preview": "彖曰損損下益上其道上行注艮爲陽兌爲陰凡陰順於陽者也陽止於上陰說而順損下益上上行之義也損而有孚元吉无咎可貞利有攸往注損之爲道損下益上損剛益柔也損下益上非補不足也損剛益柔非長君子之道也爲損而可以𫉬"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山下有澤損注山下有澤損之象也君子以懲忿",
+      "start_char": 1289,
+      "end_char": 1510,
+      "char_count": 219,
+      "line_count": 11,
+      "preview": "象曰山下有澤損注山下有澤損之象也君子以懲忿窒欲注可損之善莫善忿欲也音義(忿芳粉反窒珍栗/反徐得悉反鄭劉)(作懫懫止也孟作恎陸/作&KR3831;欲如字孟作浴)疏(正義曰山下有澤損君子以/懲忿窒"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九已事遄往无咎酌損之注損之爲道損下益上損",
+      "start_char": 1510,
+      "end_char": 1848,
+      "char_count": 336,
+      "line_count": 21,
+      "preview": "初九已事遄往无咎酌損之注損之爲道損下益上損剛益柔以應其時者也居於下極損剛奉柔則不可以逸處損之始則不可以盈事已則往不敢宴安乃𫉬无咎也剛以奉柔雖免乎咎猶未親也故旣𫉬无咎復自酌損乃得合志也遄速也象曰"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二利貞征凶弗損益之注柔不可全益剛不可全削",
+      "start_char": 1848,
+      "end_char": 2140,
+      "char_count": 290,
+      "line_count": 17,
+      "preview": "九二利貞征凶弗損益之注柔不可全益剛不可全削下不可以无正初九已損剛以順柔九二履中而復損已以益柔則剝道成焉故不可遄往而利貞也進之於柔則凶矣故曰征凶也故九二不損而務益以中爲志也象曰九二利貞中以爲志也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三三人行則損一人一人行則得其友注損之爲道",
+      "start_char": 2140,
+      "end_char": 2568,
+      "char_count": 426,
+      "line_count": 25,
+      "preview": "六三三人行則損一人一人行則得其友注損之爲道損下益上其道上行三人謂自六三已上三陰也三陰竝行以承於上則上失其友内无其主名之曰益其實乃損故天地相應乃得化醇男女匹配乃得化生陰陽不對生可得乎故六三獨行乃"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四損其疾使遄有喜无咎注履得其位以柔納剛能",
+      "start_char": 2568,
+      "end_char": 2821,
+      "char_count": 251,
+      "line_count": 13,
+      "preview": "六四損其疾使遄有喜无咎注履得其位以柔納剛能損其疾也疾何可久故速乃有喜損疾以離其咎有喜乃免故使速乃有喜有喜乃无咎也象曰損其疾亦可喜也音義(離力/智反)疏(正義曰損其疾使遄有喜无咎者疾/者相思之疾"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五或益之十朋之龜弗克違元吉注以柔居尊而爲",
+      "start_char": 2821,
+      "end_char": 3303,
+      "char_count": 480,
+      "line_count": 27,
+      "preview": "六五或益之十朋之龜弗克違元吉注以柔居尊而爲損道江海處下百谷歸之履尊以損則或益之矣朋黨也龜者決疑之物也陰非先唱柔非自任尊以自居損以守之故人用其力事竭其功知者慮能明者慮策弗能違也則衆才之用盡矣𫉬益"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九弗損益之无咎貞吉利有攸往得臣无家注處損",
+      "start_char": 3303,
+      "end_char": 3700,
+      "char_count": 397,
+      "line_count": 23,
+      "preview": "上九弗損益之无咎貞吉利有攸往得臣无家注處損之終上无所奉損終反益剛德不損乃反益之而不憂於咎用正而吉不制於柔剛德遂長故曰弗損益之无咎貞吉利有攸往也居上乘柔處損之極尚夫剛德爲物所歸故曰得臣得臣則天下"
+    }
+  ]
+}

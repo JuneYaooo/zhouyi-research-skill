@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 34,
+  "name": "大壯",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/034_大壯.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/034_大壯.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/034_大壯.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_022.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_022.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/34大壯",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 138,
+      "char_count": 136,
+      "line_count": 7,
+      "preview": "䷡(乾下/震上)大壯利貞音義(壯莊亮反威盛強猛之名鄭云氣力浸/強之名王肅云壯盛也廣雅云健也馬)(云傷也郭璞云今淮南人/呼壯為傷坤宫四世卦)疏(正義曰大壯卦名也壯者/強盛之名以陽稱大陽長)(既多"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰大壯大者壯也注大者謂陽爻小道將滅大者獲",
+      "start_char": 138,
+      "end_char": 441,
+      "char_count": 301,
+      "line_count": 17,
+      "preview": "彖曰大壯大者壯也注大者謂陽爻小道將滅大者獲正故利貞也剛以動故壯大壯利貞大者正也正大而天地之情可見矣注天地之情正大而巳矣𢎞正極大則天地之情可見矣疏(正義曰大者壯也者就爻釋卦/名陽爻浸長巳至於四是"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雷在天上大壯注剛以動也君子以非禮弗履注",
+      "start_char": 441,
+      "end_char": 585,
+      "char_count": 142,
+      "line_count": 9,
+      "preview": "象曰雷在天上大壯注剛以動也君子以非禮弗履注壯而違禮則凶凶則失壯也故君子以大壯而順禮也疏(正義曰雷在天上大壯者震雷爲威動乾天主剛健/雷在天上是剛以動所以為大壯君子以非禮弗履)(者盛極之時好生驕溢"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九壯于趾征凶有孚注夫得大壯者必能自終成也",
+      "start_char": 585,
+      "end_char": 794,
+      "char_count": 207,
+      "line_count": 13,
+      "preview": "初九壯于趾征凶有孚注夫得大壯者必能自終成也未有陵犯於物而得終其壯者在下而壯故曰壯于趾也居下而用剛壯以斯而進窮凶可必也故曰征凶有孚象曰壯于趾其孚窮也注言其信窮疏(正義曰壯于/趾征凶有孚)(者趾足"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二貞吉注居得中位以陽居陰履謙不亢是以貞吉",
+      "start_char": 794,
+      "end_char": 851,
+      "char_count": 55,
+      "line_count": 3,
+      "preview": "九二貞吉注居得中位以陽居陰履謙不亢是以貞吉象曰九二貞吉以中也疏(正義曰以其居中履謙行/不違禮故得正而吉也)"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三小人用壯君子用罔貞厲羝羊觸藩羸其角注處",
+      "start_char": 851,
+      "end_char": 1237,
+      "char_count": 384,
+      "line_count": 21,
+      "preview": "九三小人用壯君子用罔貞厲羝羊觸藩羸其角注處健之極以陽處陽用其壯者也故小人用之以為壯君子用之以為羅巳者也貞厲以壯雖復羝羊以之觸藩能无羸乎象曰小人用壯君子罔也音義(罔羅也馬王/肅云无羝音)(低張云"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四貞吉悔亡藩決不羸壯于大輿之輹注下剛而進",
+      "start_char": 1237,
+      "end_char": 1556,
+      "char_count": 317,
+      "line_count": 19,
+      "preview": "九四貞吉悔亡藩決不羸壯于大輿之輹注下剛而進將有憂虞而以陽處陰行不違謙不失其壯故得貞吉而悔亡也巳得其壯而上陰不罔巳路故藩決不羸也壯于大輿之輹无有能說其輹者可以往也象曰藩決不羸尚往也音義(決音穴注"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五喪羊于易无悔注居于大壯以陽處陽猶不免咎",
+      "start_char": 1556,
+      "end_char": 2088,
+      "char_count": 530,
+      "line_count": 29,
+      "preview": "六五喪羊于易无悔注居于大壯以陽處陽猶不免咎而况以陰處陽以柔乗剛者乎羊壯也必喪其羊失其所居也能喪壯于易不于險難故得无悔二履貞吉能幹其任而巳委焉則得无悔委之則難不至居之則敵宼來故曰喪羊于易象曰喪羊"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六羝羊觸藩不能退不能遂无攸利艱則吉注有應",
+      "start_char": 2088,
+      "end_char": 2431,
+      "char_count": 343,
+      "line_count": 21,
+      "preview": "上六羝羊觸藩不能退不能遂无攸利艱則吉注有應於三故不能退懼於剛長故不能遂持疑猶豫志无所定以斯決事未見所利雖處剛長剛不害正茍定其分固志在三以斯自處則憂患消亡故曰艱則吉也象曰不能退不能遂不詳也艱則吉"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "lesson": "p02",
+    "candidate_count": 80,
+    "selected_count": 11,
+    "selected_dir": "keyframes_model_selected/p02"
+  },
+  {
+    "lesson": "p03",
+    "candidate_count": 145,
+    "selected_count": 16,
+    "selected_dir": "keyframes_model_selected/p03"
+  },
+  {
+    "lesson": "p04",
+    "candidate_count": 84,
+    "selected_count": 10,
+    "selected_dir": "keyframes_model_selected/p04"
+  },
+  {
+    "lesson": "p05",
+    "candidate_count": 96,
+    "selected_count": 12,
+    "selected_dir": "keyframes_model_selected/p05"
+  },
+  {
+    "lesson": "p06",
+    "candidate_count": 86,
+    "selected_count": 13,
+    "selected_dir": "keyframes_model_selected/p06"
+  },
+  {
+    "lesson": "p07",
+    "candidate_count": 81,
+    "selected_count": 9,
+    "selected_dir": "keyframes_model_selected/p07"
+  },
+  {
+    "lesson": "p08",
+    "candidate_count": 98,
+    "selected_count": 14,
+    "selected_dir": "keyframes_model_selected/p08"
+  },
+  {
+    "lesson": "p09",
+    "candidate_count": 93,
+    "selected_count": 13,
+    "selected_dir": "keyframes_model_selected/p09"
+  },
+  {
+    "lesson": "p10",
+    "candidate_count": 97,
+    "selected_count": 13,
+    "selected_dir": "keyframes_model_selected/p10"
+  },
+  {
+    "lesson": "p11",
+    "candidate_count": 96,
+    "selected_count": 9,
+    "selected_dir": "keyframes_model_selected/p11"
+  },
+  {
+    "lesson": "p12",
+    "candidate_count": 95,
+    "selected_count": 12,
+    "selected_dir": "keyframes_model_selected/p12"
+  },
+  {
+    "lesson": "p13",
+    "candidate_count": 102,
+    "selected_count": 13,
+    "selected_dir": "keyframes_model_selected/p13"
+  },
+  {
+    "lesson": "p14",
+    "candidate_count": 97,
+    "selected_count": 11,
+    "selected_dir": "keyframes_model_selected/p14"
+  }
+]

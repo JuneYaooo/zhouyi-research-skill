@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 47,
+  "name": "困",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/047_困.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/047_困.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/047_困.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_026.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_026.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/47困",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 277,
+      "char_count": 275,
+      "line_count": 15,
+      "preview": "䷮(坎下/兌上)困亨注窮必通也處窮而不能自通者小人也貞大人吉无咎注處困而得无咎吉乃免也有言不信音義(困/窮)(也窮悴掩蔽之義故彖云剛掩/也廣雅云困悴也兌宫一世卦)疏(正義曰困者窮厄委/頓之名道"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰困剛揜也注剛見揜於柔也險以説困而不失其",
+      "start_char": 277,
+      "end_char": 806,
+      "char_count": 527,
+      "line_count": 31,
+      "preview": "彖曰困剛揜也注剛見揜於柔也險以説困而不失其所亨注處險而不改其説困而不失其所亨也其惟君子乎貞大人吉以剛中也注處困而用剛不失其中履正而能體大者也能正而不能大博未能濟困者也故曰貞大人吉也有言不信尚口"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤无水困君子以致命遂志注澤无水則水在澤",
+      "start_char": 806,
+      "end_char": 964,
+      "char_count": 156,
+      "line_count": 9,
+      "preview": "象曰澤无水困君子以致命遂志注澤无水則水在澤下水在澤下困之象也處困而屈其志者小人也君子固窮道可忘乎音義(固如字或/作困窮非)疏(正義曰澤无水困者/謂水在澤下則澤上)(枯槁萬物皆困故曰澤无水困也君"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六臀困于株木入于幽谷三歳不覿注最處底下沈",
+      "start_char": 964,
+      "end_char": 1368,
+      "char_count": 402,
+      "line_count": 25,
+      "preview": "初六臀困于株木入于幽谷三歳不覿注最處底下沈滯卑困居无所安故曰臀困于株木也欲之其應二隔其路居則困于株木進不𫉬拯必隱遯者也故曰入于幽谷也困之為道不過數歳者也以困而藏困解乃出故曰三歳不覿也象曰入于幽"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二困于酒食朱紱方來利用享祀征凶无咎注以陽",
+      "start_char": 1368,
+      "end_char": 1867,
+      "char_count": 497,
+      "line_count": 31,
+      "preview": "九二困于酒食朱紱方來利用享祀征凶无咎注以陽居隂尚謙者也居困之時處得其中體夫剛質而用中履謙應不在一心无所私盛莫先焉夫謙以待物物之所歸剛以處險難之所濟履中則不失其宜无應則心无私恃以斯處困物莫不至不"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三困于石據于蒺蔾入于其宫不見其妻凶注石之",
+      "start_char": 1867,
+      "end_char": 2217,
+      "char_count": 348,
+      "line_count": 21,
+      "preview": "六三困于石據于蒺蔾入于其宫不見其妻凶注石之為物堅而不納者也謂四也三以隂居陽志武者也四自納初不受已者也二非所據剛非所乘上比困石下據蒺蔾无應而入焉得配偶在困處斯凶其宜也象曰據于蒺蔾乘剛也入于其宫不"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四來徐徐困于金車吝有終注金車謂二也二剛以",
+      "start_char": 2217,
+      "end_char": 2581,
+      "char_count": 362,
+      "line_count": 23,
+      "preview": "九四來徐徐困于金車吝有終注金車謂二也二剛以載者也故謂之金車徐徐者疑懼之辭也志在於初而隔於二履不當位威命不行棄之則不能欲往則畏二故曰來徐徐困于金車也有應而不能濟之故曰吝也然以陽居隂履謙之道量力而"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五劓刖困于赤紱乃徐有説利用祭祀注以陽居陽",
+      "start_char": 2581,
+      "end_char": 3206,
+      "char_count": 623,
+      "line_count": 37,
+      "preview": "九五劓刖困于赤紱乃徐有説利用祭祀注以陽居陽任其壯者也不能以謙致物物則不附忿物不附而用其壯猛行其威刑異方愈乖遐邇愈叛刑之欲以得乃益所以失也故曰劓則困于赤紱也二以謙得之五以剛失之體在中直能不遂迷困"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六困于葛藟于臲卼曰動悔有悔征吉注居困之極",
+      "start_char": 3206,
+      "end_char": 3774,
+      "char_count": 568,
+      "line_count": 33,
+      "preview": "上六困于葛藟于臲卼曰動悔有悔征吉注居困之極而乘於剛下无其應行則愈繞者也行則纒繞居不獲安故曰困于葛藟于臲卼也下句无困因於上也處困之極行无通路居无所安困之至也凡物窮則思變困則謀通處至困之地用謀之時"
+    }
+  ]
+}

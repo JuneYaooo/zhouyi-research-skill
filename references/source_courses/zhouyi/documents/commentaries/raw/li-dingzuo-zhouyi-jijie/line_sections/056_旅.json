@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 56,
+  "name": "旅",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/056_旅.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/056_旅.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/056_旅.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_011.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_011.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷11",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 123,
+      "char_count": 121,
+      "line_count": 11,
+      "preview": "䷷(艮下/離上)旅小亨旅貞吉虞翻曰賁初之四否三之五非乾坤往來也與噬嗑之豐同義小謂柔得貴位而順剛麗乎大眀故旅小亨旅貞吉再言旅者謂四凶惡進退无恒無所容處故再言旅惡而愍之"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰旅小亨",
+      "start_char": 123,
+      "end_char": 343,
+      "char_count": 218,
+      "line_count": 23,
+      "preview": "彖曰旅小亨姚信曰此本否卦三五交易去其本體故曰客旅○荀爽曰謂隂升居五與陽通者也柔得中乎外而順乎剛止而麗乎眀是以小亨旅貞吉也蜀才曰否三升五柔得中於外上順於剛九五降三降不失正止而麗乎眀所以小亨旅貞吉"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山上有火旅",
+      "start_char": 343,
+      "end_char": 464,
+      "char_count": 119,
+      "line_count": 13,
+      "preview": "象曰山上有火旅侯果曰火在山上勢非長久旅之象也君子以眀愼用刑而不留獄虞翻曰君子謂三離為眀艮為愼兊為刑坎為獄賁初之四獄象不見故以眀愼用刑而不留獄與豐折獄同義者也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六旅瑣瑣斯其所取災",
+      "start_char": 464,
+      "end_char": 622,
+      "char_count": 156,
+      "line_count": 17,
+      "preview": "初六旅瑣瑣斯其所取災陸績曰瑣瑣小也艮為小石故曰旅瑣瑣也履非其正應離之始離為火艮為山以應火災焚自取也故曰斯其所取災也象曰旅瑣瑣志窮災也虞翻曰瑣瑣最蔽之貌也失位遠應之正介坎坎為災眚艮手為取謂三動應"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二旅卽次懷其資得僮僕貞",
+      "start_char": 622,
+      "end_char": 790,
+      "char_count": 166,
+      "line_count": 17,
+      "preview": "六二旅卽次懷其資得僮僕貞九家易曰卽就次舍資財也以隂居二即就其舎故旅即次承陽有實故懷其資也初者卑賤二得履之故得僮僕處和得位正居是故曰得僮僕貞矣象曰得僮僕貞終无尤也虞翻曰艮為僮僕得正承三故得僮僕貞"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三旅焚其次喪其僮僕貞厲",
+      "start_char": 790,
+      "end_char": 932,
+      "char_count": 140,
+      "line_count": 15,
+      "preview": "九三旅焚其次喪其僮僕貞厲虞翻曰離為火艮為僮僕三動艮壞故焚其次坤為喪三動艮滅入坤故喪其僮僕動而失正故貞厲矣象曰旅焚其次亦以傷矣虞翻曰三動體剝故傷也以旅與下其義喪也虞翻曰三變成坤坤為下為喪故其義喪"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四旅于處得其資斧我心不快",
+      "start_char": 932,
+      "end_char": 1174,
+      "char_count": 240,
+      "line_count": 23,
+      "preview": "九四旅于處得其資斧我心不快虞翻曰巽為處四焚棄惡人失位遠應故旅于處言無所從也離為資斧故得其資斧三動四坎為心其位未至故我心不快也象曰旅于處未得位也得其資斧心未快也王弼曰斧所以斫除荆棘以安其舍者也雖"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五射雉一矢亡",
+      "start_char": 1174,
+      "end_char": 1451,
+      "char_count": 275,
+      "line_count": 29,
+      "preview": "六五射雉一矢亡虞翻曰三變坎為弓離為矢故射雉五變乾體矢動雉飛雉象不見故一矢亡矣終以譽命虞翻曰譽謂二巽為命五終變成乾則二來應已故終以譽命象曰終以譽命上逮也虞翻曰逮及也謂二上及也○干寶曰離為雉為矢巽"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九鳥焚其巢旅人先笑後號咷",
+      "start_char": 1451,
+      "end_char": 1813,
+      "char_count": 362,
+      "line_count": 37,
+      "preview": "上九鳥焚其巢旅人先笑後號咷虞翻曰離為鳥為火巽為木為高四失位變震為筐巢之象也今巢象不見故鳥焚其巢震為笑震在前故先笑應在巽巽為號咷巽象在後故後號咷喪牛于易凶虞翻曰謂三動時坤為牛五動成乾乾為易上失三"
+    }
+  ]
+}

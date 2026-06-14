@@ -1,0 +1,301 @@
+{
+  "lesson": "p10",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 97,
+  "selected_count": 13,
+  "selected_dir": "keyframes_model_selected/p10",
+  "selected": [
+    {
+      "frame": "frame_0003.jpg",
+      "timestamp": "02:00",
+      "reason": "建立基础的“筮-卦-爻”流程及“元亨利贞”等核心概念。",
+      "keywords": [
+        "筮",
+        "卦",
+        "爻",
+        "元亨利贞"
+      ],
+      "selected_path": "keyframes_model_selected/p10/frame_0003.jpg"
+    },
+    {
+      "frame": "frame_0008.jpg",
+      "timestamp": "07:00",
+      "reason": "板书增加“经”与“传”的结构关系及连线，展示经传架构。",
+      "keywords": [
+        "经",
+        "传",
+        "结构"
+      ],
+      "selected_path": "keyframes_model_selected/p10/frame_0008.jpg"
+    },
+    {
+      "frame": "frame_0014.jpg",
+      "timestamp": "13:00",
+      "reason": "补充“十翼”、“彖”、“象”、“辞”等《易传》细节内容。",
+      "keywords": [
+        "十翼",
+        "彖",
+        "象",
+        "辞"
+      ],
+      "selected_path": "keyframes_model_selected/p10/frame_0014.jpg"
+    },
+    {
+      "frame": "frame_0020.jpg",
+      "timestamp": "19:00",
+      "reason": "讲者在黑板右侧完成圆形示意图的绘制。",
+      "keywords": [
+        "示意图",
+        "圆图"
+      ],
+      "selected_path": "keyframes_model_selected/p10/frame_0020.jpg"
+    },
+    {
+      "frame": "frame_0027.jpg",
+      "timestamp": "26:00",
+      "reason": "增加方形与圆形的“象数”图解结构，丰富理论框架。",
+      "keywords": [
+        "象数",
+        "方圆图解"
+      ],
+      "selected_path": "keyframes_model_selected/p10/frame_0027.jpg"
+    },
+    {
+      "frame": "frame_0033.jpg",
+      "timestamp": "32:00",
+      "reason": "板书列出《易经》的四大应用：“言”、“动”、“制器”、“卜筮”。",
+      "keywords": [
+        "言",
+        "动",
+        "制器",
+        "卜筮"
+      ],
+      "selected_path": "keyframes_model_selected/p10/frame_0033.jpg"
+    },
+    {
+      "frame": "frame_0038.jpg",
+      "timestamp": "37:00",
+      "reason": "右侧进一步补充“神”与“大衍之数”等相关概念。",
+      "keywords": [
+        "神",
+        "大衍之数"
+      ],
+      "selected_path": "keyframes_model_selected/p10/frame_0038.jpg"
+    },
+    {
+      "frame": "frame_0043.jpg",
+      "timestamp": "42:00",
+      "reason": "在黑板最左侧补充内容，呈现擦除前最完整、信息量最大的板书全貌。",
+      "keywords": [
+        "板书全景",
+        "知"
+      ],
+      "selected_path": "keyframes_model_selected/p10/frame_0043.jpg"
+    },
+    {
+      "frame": "frame_0050.jpg",
+      "timestamp": "49:00",
+      "reason": "讲者指引讲解左侧'天人地'与思想、意志等对应关系的板书",
+      "keywords": [
+        "天人地",
+        "三才",
+        "思想"
+      ],
+      "selected_path": "keyframes_model_selected/p10/frame_0050.jpg"
+    },
+    {
+      "frame": "frame_0064.jpg",
+      "timestamp": "63:00",
+      "reason": "讲者指示中间板书，清晰展示六爻爻位与三才的对应结构",
+      "keywords": [
+        "爻位",
+        "三才",
+        "六爻"
+      ],
+      "selected_path": "keyframes_model_selected/p10/frame_0064.jpg"
+    },
+    {
+      "frame": "frame_0072.jpg",
+      "timestamp": "71:00",
+      "reason": "讲者指向黑板右侧，讲解相关的图示与文字",
+      "keywords": [
+        "图示",
+        "板书"
+      ],
+      "selected_path": "keyframes_model_selected/p10/frame_0072.jpg"
+    },
+    {
+      "frame": "frame_0096.jpg",
+      "timestamp": "95:00",
+      "reason": "讲者位于边缘，完整呈现满版板书全局，涵盖爻位、三才等核心概念",
+      "keywords": [
+        "板书全景",
+        "爻位",
+        "三才"
+      ],
+      "selected_path": "keyframes_model_selected/p10/frame_0096.jpg"
+    },
+    {
+      "frame": "frame_0097.jpg",
+      "timestamp": "96:00",
+      "reason": "黑板上展示了完整的六爻卦画及乾坤等卦解板书，讲者无明显遮挡，信息丰富。",
+      "keywords": [
+        "六爻",
+        "乾卦",
+        "坤卦",
+        "卦解"
+      ],
+      "selected_path": "keyframes_model_selected/p10/frame_0097.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0003.jpg",
+          "timestamp": "02:00",
+          "reason": "建立基础的“筮-卦-爻”流程及“元亨利贞”等核心概念。",
+          "keywords": [
+            "筮",
+            "卦",
+            "爻",
+            "元亨利贞"
+          ]
+        },
+        {
+          "frame": "frame_0008.jpg",
+          "timestamp": "07:00",
+          "reason": "板书增加“经”与“传”的结构关系及连线，展示经传架构。",
+          "keywords": [
+            "经",
+            "传",
+            "结构"
+          ]
+        },
+        {
+          "frame": "frame_0014.jpg",
+          "timestamp": "13:00",
+          "reason": "补充“十翼”、“彖”、“象”、“辞”等《易传》细节内容。",
+          "keywords": [
+            "十翼",
+            "彖",
+            "象",
+            "辞"
+          ]
+        },
+        {
+          "frame": "frame_0020.jpg",
+          "timestamp": "19:00",
+          "reason": "讲者在黑板右侧完成圆形示意图的绘制。",
+          "keywords": [
+            "示意图",
+            "圆图"
+          ]
+        },
+        {
+          "frame": "frame_0027.jpg",
+          "timestamp": "26:00",
+          "reason": "增加方形与圆形的“象数”图解结构，丰富理论框架。",
+          "keywords": [
+            "象数",
+            "方圆图解"
+          ]
+        },
+        {
+          "frame": "frame_0033.jpg",
+          "timestamp": "32:00",
+          "reason": "板书列出《易经》的四大应用：“言”、“动”、“制器”、“卜筮”。",
+          "keywords": [
+            "言",
+            "动",
+            "制器",
+            "卜筮"
+          ]
+        },
+        {
+          "frame": "frame_0038.jpg",
+          "timestamp": "37:00",
+          "reason": "右侧进一步补充“神”与“大衍之数”等相关概念。",
+          "keywords": [
+            "神",
+            "大衍之数"
+          ]
+        },
+        {
+          "frame": "frame_0043.jpg",
+          "timestamp": "42:00",
+          "reason": "在黑板最左侧补充内容，呈现擦除前最完整、信息量最大的板书全貌。",
+          "keywords": [
+            "板书全景",
+            "知"
+          ]
+        }
+      ],
+      "dropped_summary": "大量未选帧为讲者姿势变化但板书无新增内容，或为黑板擦除过程及观众镜头，信息冗余度高。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0050.jpg",
+          "timestamp": "49:00",
+          "reason": "讲者指引讲解左侧'天人地'与思想、意志等对应关系的板书",
+          "keywords": [
+            "天人地",
+            "三才",
+            "思想"
+          ]
+        },
+        {
+          "frame": "frame_0064.jpg",
+          "timestamp": "63:00",
+          "reason": "讲者指示中间板书，清晰展示六爻爻位与三才的对应结构",
+          "keywords": [
+            "爻位",
+            "三才",
+            "六爻"
+          ]
+        },
+        {
+          "frame": "frame_0072.jpg",
+          "timestamp": "71:00",
+          "reason": "讲者指向黑板右侧，讲解相关的图示与文字",
+          "keywords": [
+            "图示",
+            "板书"
+          ]
+        },
+        {
+          "frame": "frame_0096.jpg",
+          "timestamp": "95:00",
+          "reason": "讲者位于边缘，完整呈现满版板书全局，涵盖爻位、三才等核心概念",
+          "keywords": [
+            "板书全景",
+            "爻位",
+            "三才"
+          ]
+        }
+      ],
+      "dropped_summary": "大部分帧为讲者在同一板书背景前的走动与手势变化，板书内容无明显增减，故剔除高度重复帧",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0097.jpg",
+          "timestamp": "96:00",
+          "reason": "黑板上展示了完整的六爻卦画及乾坤等卦解板书，讲者无明显遮挡，信息丰富。",
+          "keywords": [
+            "六爻",
+            "乾卦",
+            "坤卦",
+            "卦解"
+          ]
+        }
+      ],
+      "dropped_summary": "本 contact sheet 仅有一张候选帧，且符合保留标准，无剔除帧。",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "97 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 52,
+  "name": "艮",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/052_艮.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/052_艮.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/052_艮.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_010.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_010.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷10",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 199,
+      "char_count": 197,
+      "line_count": 19,
+      "preview": "䷳(艮下/艮上)艮其背鄭𤣥曰艮為山山立峙各於其所无相順之時猶君在上臣在下恩敬不相與通故謂之艮也不獲其身行其庭不見其人无咎虞翻曰觀五之三也艮為多節故稱背觀坤為身觀五之三折坤為背故艮其背坤象不見故"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰艮止也",
+      "start_char": 199,
+      "end_char": 440,
+      "char_count": 239,
+      "line_count": 31,
+      "preview": "彖曰艮止也虞翻曰位窮於上故止也時止則止時行則行虞翻曰時止謂上陽窮止故止時行謂三體處震為行也動靜不失其時其道光眀虞翻曰動謂三靜謂上艮止則止震行則行故不失時五動成離故其道光眀艮其止止其所也虞翻曰謂"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰兼山艮君子以思不出其位",
+      "start_char": 440,
+      "end_char": 490,
+      "char_count": 48,
+      "line_count": 5,
+      "preview": "象曰兼山艮君子以思不出其位虞翻曰君子謂三也三君子位震為出坎為隱伏為思故以思不出其位也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六艮其趾无咎利永貞",
+      "start_char": 490,
+      "end_char": 583,
+      "char_count": 91,
+      "line_count": 11,
+      "preview": "初六艮其趾无咎利永貞虞翻曰震為趾故艮其趾矣失位變得正故无咎永貞也象曰艮其趾未失正也虞翻曰動而得正故未失正也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二艮其腓不拯其隨其心不快",
+      "start_char": 583,
+      "end_char": 668,
+      "char_count": 83,
+      "line_count": 9,
+      "preview": "六二艮其腓不拯其隨其心不快虞翻曰巽長為股艮小為腓拯取也隨謂下二隂艮為止震為動故不拯其隨坎為心故其心不快象曰不拯其隨未退聽也虞翻曰坎為耳故未退聽也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三艮其限裂其夤厲閽心",
+      "start_char": 668,
+      "end_char": 848,
+      "char_count": 178,
+      "line_count": 17,
+      "preview": "九三艮其限裂其夤厲閽心虞翻曰限腰帶處也坎為腰五來之三故艮其限夤脊肉艮為背坎為脊艮為手震起艮止故裂其夤坎為心厲危也艮為閽閽守門人坎盜動門故厲閽心古閽作熏字馬因言熏灼其心未聞易道以坎水熏灼人也荀氏"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四艮其身无咎",
+      "start_char": 848,
+      "end_char": 995,
+      "char_count": 145,
+      "line_count": 15,
+      "preview": "六四艮其身无咎虞翻曰身腹也觀坤為身故艮其身得位承五故无咎或謂妊身也五動則四體離婦離為大腹孕之象也故艮其身得正承五而受陽施故无咎詩曰大任有身生此文王也象曰艮其身止諸躬也虞翻曰艮為止五動乘四則任身"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五艮其輔言有孚悔亡",
+      "start_char": 995,
+      "end_char": 1121,
+      "char_count": 124,
+      "line_count": 13,
+      "preview": "六五艮其輔言有孚悔亡虞翻曰輔面頰骨上頰車者也三至上體頤象艮為止在坎車上故艮其輔謂輔車相依震為言五失位悔也動得正故言有孚悔亡也象曰艮其輔以中正也虞翻曰五動之中故以正中也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九敦艮吉",
+      "start_char": 1121,
+      "end_char": 1283,
+      "char_count": 162,
+      "line_count": 43,
+      "preview": "上九敦艮吉虞翻曰无應靜止下據二隂故敦艮吉也象曰敦艮之吉以厚終也虞翻曰坤為厚陽上據坤故以厚終也周易集解卷十"
+    }
+  ]
+}

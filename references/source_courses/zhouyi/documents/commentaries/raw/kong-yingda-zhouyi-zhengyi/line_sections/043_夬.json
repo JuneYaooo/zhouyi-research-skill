@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 43,
+  "name": "夬",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/043_夬.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/043_夬.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/043_夬.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_024.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_024.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/43夬",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 424,
+      "char_count": 422,
+      "line_count": 25,
+      "preview": "䷪(乾下/兌上)夬揚于王庭孚號有厲告自邑不利即戎利有攸往注夬與剝反者也剝以柔變剛至於剛幾盡夬以剛決柔如剝之消剛剛隕則君子道消柔消則小人道隕君子道消則剛正之德不可得直道而用刑罰之威不可得坦然而行"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰夬決也剛決柔也健而說決而和注健而說則決",
+      "start_char": 424,
+      "end_char": 975,
+      "char_count": 549,
+      "line_count": 33,
+      "preview": "彖曰夬決也剛決柔也健而說決而和注健而說則決而和矣揚于王庭柔乘五剛也注剛德齊長一柔爲逆衆所同誅而无忌者也故可揚于王庭孚號有厲其危乃光也注剛正明信以宣其令則柔邪者危故曰其危乃光也告自邑不利即戎所尚"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤上於天夬君子以施禄及下居德則忌注澤上",
+      "start_char": 975,
+      "end_char": 1255,
+      "char_count": 278,
+      "line_count": 17,
+      "preview": "象曰澤上於天夬君子以施禄及下居德則忌注澤上於天夬之象也澤上於天必來下潤施祿及下之義也夬者明法而決斷之象也忌禁也法明斷嚴不可以慢故居德以明禁也明而能嚴嚴而能施健而能說決而能和美之道也音義(上時掌"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九壯于前趾往不勝爲咎注居健之初爲決之始宜",
+      "start_char": 1255,
+      "end_char": 1511,
+      "char_count": 254,
+      "line_count": 15,
+      "preview": "初九壯于前趾往不勝爲咎注居健之初爲決之始宜審其䇿以行其事壯其前趾往而不勝宜其咎也象曰不勝而往咎也注不勝之理在往前也音義(壯側亮反/趾荀作止)疏(正義曰初九居夬之初當須審其籌策然後乃往而/體健處"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二惕號莫夜有戎勿恤注居健履中以斯決事能審",
+      "start_char": 1511,
+      "end_char": 1754,
+      "char_count": 241,
+      "line_count": 13,
+      "preview": "九二惕號莫夜有戎勿恤注居健履中以斯決事能審已度而不疑者也故雖有惕懼號呼莫夜有戎不憂不惑故勿恤也象曰有戎勿恤得中道也音義(惕勑歴反/荀翟作錫)(云賜也號戸羔反注及下同鄭王廙音号莫音/暮注同鄭如字"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三壯于頄有凶君子夬夬獨行遇雨若濡有慍无咎",
+      "start_char": 1754,
+      "end_char": 2305,
+      "char_count": 549,
+      "line_count": 33,
+      "preview": "九三壯于頄有凶君子夬夬獨行遇雨若濡有慍无咎注頄面權也謂上六也最處體上故曰權也剝之六三以應陽爲善夫剛長則君子道興陰盛則小人道長然則處陰長而助陽則善處剛長而助柔則凶矣夬爲剛長而三獨應上六助於小人是"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四臀无膚其行次且牽羊悔亡聞言不信注下剛而",
+      "start_char": 2305,
+      "end_char": 2858,
+      "char_count": 551,
+      "line_count": 29,
+      "preview": "九四臀无膚其行次且牽羊悔亡聞言不信注下剛而進非已所據必見侵食失其所安故臀无膚其行次且也羊者牴狠難移之物謂五也五爲夬主非下所侵若牽於五則可得悔亡而已剛亢不能納言自任所處聞言不信以斯而行凶可知矣象"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五莧陸夬夬中行无咎注莧陸草之柔脃者也決之",
+      "start_char": 2858,
+      "end_char": 3339,
+      "char_count": 479,
+      "line_count": 27,
+      "preview": "九五莧陸夬夬中行无咎注莧陸草之柔脃者也決之至易故曰夬夬也夬之爲義以剛決柔以君子除小人者也而五處尊位最比小人躬自決者也以至尊而敵至賤雖其克勝未足多也處中而行足以免咎而已未足光也象曰中行无咎中未光"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六无號終有凶注處夬之極小人在上君子道長衆",
+      "start_char": 3339,
+      "end_char": 3543,
+      "char_count": 204,
+      "line_count": 29,
+      "preview": "上六无號終有凶注處夬之極小人在上君子道長衆所共棄故非號咷所能延也象曰无號之凶終不可長也音義(咷徒/刀反)疏(正義曰上六居夬之極以小人而居羣/陽之上衆共棄也君子道長小人必凶)(非號咷所免故禁其號"
+    }
+  ]
+}

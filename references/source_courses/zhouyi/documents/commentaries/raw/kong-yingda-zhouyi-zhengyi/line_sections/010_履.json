@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 10,
+  "name": "履",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/010_履.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/010_履.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/010_履.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_016.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_016.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/10履",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 150,
+      "char_count": 148,
+      "line_count": 9,
+      "preview": "䷉(兌下/乾上)履虎尾不咥人亨音義(履利恥反禮也艮宫五世/卦咥直結反齧也馬云齕)疏(正/義)(曰履卦之義以六三爲主六三以隂柔履踐九二之剛/履危者也猶如履虎尾為危之甚不咥人亨者以六三)(在兌體兌"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰履柔履剛也說而應乎乾是以履虎尾不咥人亨",
+      "start_char": 150,
+      "end_char": 630,
+      "char_count": 478,
+      "line_count": 29,
+      "preview": "彖曰履柔履剛也說而應乎乾是以履虎尾不咥人亨注凡彖者言乎一卦之所以爲主也成卦之體在六三也履虎尾者言其危也三爲履主以柔履剛履危者也履虎尾而不見咥者以其說而應乎乾也乾剛正之徳者也不以說行夫佞邪而以說"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰上天下澤履君子以辯上下定民志疏(正義曰天/尊在上澤)",
+      "start_char": 630,
+      "end_char": 820,
+      "char_count": 188,
+      "line_count": 9,
+      "preview": "象曰上天下澤履君子以辯上下定民志疏(正義曰天/尊在上澤)(卑處下君子法此履卦之象以分辯上下尊卑以定正/民之志意使尊卑有序也但此履卦名含二義若以爻)(言之則在上履踐於下六三履九二也若以二卦上下/"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九素履往无咎注處履之初爲履之始履道惡華故",
+      "start_char": 820,
+      "end_char": 945,
+      "char_count": 123,
+      "line_count": 7,
+      "preview": "初九素履往无咎注處履之初爲履之始履道惡華故素乃无咎處履以素何往不從必獨行其願物无犯也象曰素履之往獨行願也疏(正義曰處履之始而用質/素故徃而无咎若不以質)(素則有咎也象曰獨行願者釋素履之往它人尚"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二履道坦坦幽人貞吉注履道尚謙不憙處盈務在",
+      "start_char": 945,
+      "end_char": 1374,
+      "char_count": 427,
+      "line_count": 23,
+      "preview": "九二履道坦坦幽人貞吉注履道尚謙不憙處盈務在致誠惡夫外飾者也而二以陽處隂履於謙也居内履中隱顯同也履道之美於斯為盛故履道坦坦无險厄也在幽而貞宜其吉也象曰幽人貞吉中不自亂也音義(坦吐但反說文云安也廣"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三眇能視跛能履履虎尾咥人凶武人爲于大君注",
+      "start_char": 1374,
+      "end_char": 1902,
+      "char_count": 526,
+      "line_count": 31,
+      "preview": "六三眇能視跛能履履虎尾咥人凶武人爲于大君注居履之時以陽處陽猶曰不謙而况以隂居陽以柔乘剛者乎故以此爲明眇目者也以此爲行跛足者也以此履危見咥者也志在剛健不脩所履欲以陵武於人爲于大君行未能免於凶而志"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四履虎尾愬愬終吉注逼近至尊以陽承陽處多懼",
+      "start_char": 1902,
+      "end_char": 2150,
+      "char_count": 246,
+      "line_count": 15,
+      "preview": "九四履虎尾愬愬終吉注逼近至尊以陽承陽處多懼之地故曰履虎尾愬愬也然以陽居隂以謙爲本雖處危懼終𫉬其志故終吉也象曰愬愬終吉志行也音義(愬山革反子夏𫝊曰恐懼貌何休注公羊𫝊曰驚愕也/馬本作虩音許逆反云恐"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五夬履貞厲注得位處尊以剛決正故曰夬履貞厲",
+      "start_char": 2150,
+      "end_char": 2347,
+      "char_count": 195,
+      "line_count": 11,
+      "preview": "九五夬履貞厲注得位處尊以剛決正故曰夬履貞厲也履道惡盈而五處尊是以危象曰夬履貞厲位正當也音義(夬古/快反)疏(正義曰夬履者夬者決也得位處尊以/剛決正履道行正故夬履也貞厲者厲)(危也履道惡盈而五以"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九視履考祥其旋元吉注禍福之祥生乎所履處履",
+      "start_char": 2347,
+      "end_char": 2595,
+      "char_count": 248,
+      "line_count": 15,
+      "preview": "上九視履考祥其旋元吉注禍福之祥生乎所履處履之極履道成矣故可視履而考祥也居極應說髙而不危是其旋也履道大成故元吉也象曰元吉在上大有慶也音義(祥本亦/作詳)疏(正義曰視履考祥者祥謂徴祥上/九處履之極"
+    }
+  ]
+}

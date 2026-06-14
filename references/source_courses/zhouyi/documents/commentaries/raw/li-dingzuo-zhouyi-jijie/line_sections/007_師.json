@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 7,
+  "name": "師",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/007_師.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/007_師.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/007_師.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_003.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_003.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷03",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 330,
+      "char_count": 328,
+      "line_count": 29,
+      "preview": "䷆(坎下/坤上)師貞丈人吉无咎何晏曰師者軍旅之名故周禮云二千五百人為師也○王弼曰丈人嚴莊之稱有軍正者也為師之正丈人乃吉興役動衆无功則罪故吉乃无咎○陸績曰丈人者聖人也帥師未必聖人若漢高祖光武應此"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰師衆也貞正也能以衆正可以王矣",
+      "start_char": 330,
+      "end_char": 680,
+      "char_count": 348,
+      "line_count": 37,
+      "preview": "彖曰師衆也貞正也能以衆正可以王矣虞翻曰坤為衆謂二失位變之五為比故能以衆正乃可以王矣○荀爽曰謂二有中和之德而據羣隂上居五位可以王也剛中而應行險而順蜀才曰此本剥卦案上九降二六二升上是剛中而應行險而"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰地中有水師",
+      "start_char": 680,
+      "end_char": 805,
+      "char_count": 123,
+      "line_count": 15,
+      "preview": "象曰地中有水師陸績曰坎在坤内故曰地中有水師衆也坤中衆者莫過於水君子以容民畜衆虞翻曰君子謂二容寛也坤為民衆又畜養也陽在二寛以居之五變執言時有頤養象故以容民畜衆矣"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六師出以律否臧凶象曰師出以律失律凶也",
+      "start_char": 805,
+      "end_char": 928,
+      "char_count": 121,
+      "line_count": 11,
+      "preview": "初六師出以律否臧凶象曰師出以律失律凶也案初六以隂居陽履失其位位旣匪正雖令不從以斯行師失律者也凡首率師出必以律若不以律雖臧亦凶故曰師出以律失律凶也○九家易曰坎為法律也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二在師中吉无咎王三錫命象曰在師中吉承天寵",
+      "start_char": 928,
+      "end_char": 1142,
+      "char_count": 212,
+      "line_count": 21,
+      "preview": "九二在師中吉无咎王三錫命象曰在師中吉承天寵也九家易曰雖當為王尚在師中為天所寵事克功成故言无咎二非其位蓋謂武王受命而未卽位也受命為王定天下以師故曰在師中吉王三錫命懷萬邦也荀爽曰王謂二也三者陽德成"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三師或輿尸凶",
+      "start_char": 1142,
+      "end_char": 1266,
+      "char_count": 122,
+      "line_count": 13,
+      "preview": "六三師或輿尸凶虞翻曰坤為尸坎為車多眚同人離為戈兵為折首失位乘剛无應尸在車上故輿尸凶矣象曰師或輿尸大无功也盧氏曰失位乘剛内外无應以此帥師必大敗故有輿尸之凶功業大喪也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四師左次无咎",
+      "start_char": 1266,
+      "end_char": 1397,
+      "char_count": 129,
+      "line_count": 13,
+      "preview": "六四師左次无咎荀爽曰左謂二也陽稱左次舍也二與四同功四承五五无陽故呼二舍於五四得承之故无咎象曰左次无咎未失常也崔憬曰偏將軍居左左次常備師也師順用柔與險无應進取不可次舍无咎得位故也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五田有禽利執言无咎",
+      "start_char": 1397,
+      "end_char": 1771,
+      "char_count": 372,
+      "line_count": 41,
+      "preview": "六五田有禽利執言无咎虞翻曰田謂二陽稱禽震為言五失位變之正艮為執故利執言无咎○荀爽曰田獵也謂二帥師禽五五利度二之命執行其言故无咎也○案六五居尊失位在師之時蓋由殷紂而被武王擒於鹿臺之類是也以臣伐君"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六大君有命",
+      "start_char": 1771,
+      "end_char": 2420,
+      "char_count": 649,
+      "line_count": 67,
+      "preview": "上六大君有命虞翻曰同人乾為大君巽為有命○干寳曰大君聖人也有命天命也五常為玉位至師之家而變其例者上為郊也故易位以見武王親征與師人同處於野也離上九曰王用出征有嘉折首上六為宗廟武王以文王行故正開國之"
+    }
+  ]
+}

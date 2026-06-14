@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 17,
+  "name": "隨",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/017_隨.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/017_隨.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/017_隨.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_018.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_018.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/17隨",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 396,
+      "char_count": 394,
+      "line_count": 21,
+      "preview": "䷐(震下/兌上)隨元亨利貞无咎音義(隨從也震/宫歸魂卦)疏(正義曰元亨者於/相隨之世必大得)(亨通若其不大亨通則无以相隨逆於時也利貞者相/隨之體湏利在得正隨而不正則邪僻之道必湏利貞)(也无咎者"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰隨剛來而下柔動而説隨大亨貞无咎而天下隨",
+      "start_char": 396,
+      "end_char": 1119,
+      "char_count": 721,
+      "line_count": 39,
+      "preview": "彖曰隨剛來而下柔動而説隨大亨貞无咎而天下隨時隨時之義大矣哉注震剛而兌柔也以剛下柔動而之説乃得隨也為隨而不大通逆於時也相隨而不為利正災之道也故大通利貞乃得无咎也為隨而令大通利貞得於時也得時則天下"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤中有雷隨君子以嚮晦入宴息注澤中有雷動",
+      "start_char": 1119,
+      "end_char": 1294,
+      "char_count": 173,
+      "line_count": 9,
+      "preview": "象曰澤中有雷隨君子以嚮晦入宴息注澤中有雷動説之象也物皆説隨可以无為不勞明鑒故君子嚮晦入宴息也音義(嚮本又作向許亮反王肅本作鄉/音同宴徐烏練反王肅烏顯反)疏(正/義)(曰説卦云動萬物者莫疾乎雷説"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九官有渝貞吉出門交有功注居隨之始上无其應",
+      "start_char": 1294,
+      "end_char": 1682,
+      "char_count": 386,
+      "line_count": 21,
+      "preview": "初九官有渝貞吉出門交有功注居隨之始上无其應无所偏係動能隨時意无所主者也隨不以欲以欲隨宜者也故官有渝變隨不失正也出門无違何所失哉象曰官有渝從正吉也出門交有功不失也音義(官蜀/才本)(作/館)疏("
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二係小子失丈夫注隂之為物以處隨世不能獨立",
+      "start_char": 1682,
+      "end_char": 1898,
+      "char_count": 214,
+      "line_count": 13,
+      "preview": "六二係小子失丈夫注隂之為物以處隨世不能獨立必有係也居隨之時體分柔弱而以乘夫剛動豈能秉志違於所近隨此失彼弗能兼與五處己上初處己下故曰係小子失丈夫也象曰係小子弗兼與也疏(正義/曰小)(子謂初九也丈"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三係丈夫失小子隨有求得利居貞注隂之為物以",
+      "start_char": 1898,
+      "end_char": 2309,
+      "char_count": 409,
+      "line_count": 25,
+      "preview": "六三係丈夫失小子隨有求得利居貞注隂之為物以處隨世不能獨立必有係也雖體下卦二己據初將何所附故舎初係四志在丈夫四俱无應亦欲於巳隨之則得其所求矣故曰隨有求得也應非其正以係於人何可以妄故利居貞也初處己"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四隨有𫉬貞凶有孚在道以明何咎注處説之初下",
+      "start_char": 2309,
+      "end_char": 2695,
+      "char_count": 384,
+      "line_count": 23,
+      "preview": "九四隨有𫉬貞凶有孚在道以明何咎注處説之初下據二隂三求係已不距則𫉬故曰隨有𫉬也居於臣地履非其位以擅其民失於臣道違正者也故曰貞凶體剛居説而得民心能幹其事而成其功者也雖違常義志在濟物心存公誠著信在道"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五孚于嘉吉注履正居中而處隨世盡隨時之宜得",
+      "start_char": 2695,
+      "end_char": 2834,
+      "char_count": 137,
+      "line_count": 9,
+      "preview": "九五孚于嘉吉注履正居中而處隨世盡隨時之宜得物之誠故嘉吉也象曰孚于嘉吉位正中也音義(盡津/忍反)(盡卷末同正中/一本作中正)疏(正義曰孚于嘉吉者嘉善也履中居/正而處隨世盡隨時之義得物之誠)(信故"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六拘係之乃從維之王用亨于西山注隨之為體隂",
+      "start_char": 2834,
+      "end_char": 3181,
+      "char_count": 347,
+      "line_count": 21,
+      "preview": "上六拘係之乃從維之王用亨于西山注隨之為體隂順陽者也長處上極不從者也隨道已成而特不從故拘係之乃從也率土之濱莫非王臣而為不從王之所討也故維之王用亨于西山者兑為西方山者途之險隔也處西方而為不從故王用"
+    }
+  ]
+}

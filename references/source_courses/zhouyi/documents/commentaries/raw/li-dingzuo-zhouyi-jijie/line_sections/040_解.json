@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 40,
+  "name": "解",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/040_解.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/040_解.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/040_解.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_008.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_008.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷08",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 229,
+      "char_count": 227,
+      "line_count": 25,
+      "preview": "䷧(坎下/震上)解利西南虞翻曰臨初之四坤西南卦初之四得坤衆故利西南往得衆也无所往其來復吉虞翻曰謂四本從初之四失位於外而无所應宜來反初故無所往復得正位故其來復吉也二往之五四來之初成屯體復象故稱來"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "象曰解險以動動而免乎險解",
+      "start_char": 229,
+      "end_char": 598,
+      "char_count": 367,
+      "line_count": 45,
+      "preview": "象曰解險以動動而免乎險解虞翻曰險坎動震解二月雷以動之雨以潤之物咸孚甲萬物生震震出險上故免乎險也解利西南往得衆也荀爽曰乾動之坤而得衆西南衆之象也无所往荀爽曰隂處尊位陽无所往也其來復吉乃得中也荀爽"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雷雨作解君子以赦過宥罪",
+      "start_char": 598,
+      "end_char": 728,
+      "char_count": 128,
+      "line_count": 11,
+      "preview": "象曰雷雨作解君子以赦過宥罪虞翻曰君子謂三伏陽出成大過坎為罪入則大過象壞故以赦過二四失位皆在坎獄中三出體乾兩坎不見震喜兌悦罪人皆出故以宥罪謂三入則赦過出則宥罪公用射隼以解悖是其義也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六无咎",
+      "start_char": 728,
+      "end_char": 782,
+      "char_count": 52,
+      "line_count": 7,
+      "preview": "初六无咎虞翻曰與四易位體震得正故无咎也象曰剛柔之際義无咎也虞翻曰體屯初震剛柔始交故无咎也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二田獲三狐得黃矢貞吉",
+      "start_char": 782,
+      "end_char": 903,
+      "char_count": 119,
+      "line_count": 13,
+      "preview": "九二田獲三狐得黃矢貞吉虞翻曰二稱田田獵也變之正艮為狐坎為弓離為黄矢矢貫狐體二之五歴三爻故田獲三狐得黄矢之正得中故貞吉象曰九二貞吉得中道也虞翻曰動得正故得中道"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三負且乘",
+      "start_char": 903,
+      "end_char": 1105,
+      "char_count": 200,
+      "line_count": 21,
+      "preview": "六三負且乘虞翻曰負倍也二變時艮為背謂三以四艮倍五也五來宼三時坤為車三在坤上故負且乘小人而乘君子之器故象曰亦可醜也致寇至貞吝虞翻曰五之二成坎坎為寇盜上位慢五下㬥於二慢藏誨盜故致宼至貞吝象曰自我致"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四解而拇朋至斯孚",
+      "start_char": 1105,
+      "end_char": 1263,
+      "char_count": 156,
+      "line_count": 15,
+      "preview": "九四解而拇朋至斯孚虞翻曰二動時艮為指四變之坤為拇故解而拇臨兌為朋坎為孚四陽從初故朋至斯孚矣象曰解而拇未當位也王弼曰失位不正而比於三故三得附之為其拇也三為之拇則失初之應故解其拇然後朋至斯孚而信矣"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五君子維有解吉有孚于小人",
+      "start_char": 1263,
+      "end_char": 1396,
+      "char_count": 131,
+      "line_count": 13,
+      "preview": "六五君子維有解吉有孚于小人虞翻曰君子謂二之五得正成坎坎為心故君子維有解吉小人謂五隂為小人君子升位則小人退在二故有孚于小人坎為孚也象曰君子有解小人退也虞翻曰二陽上之五五隂小人退之二也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六公用射隼于高墉之上獲之无不利",
+      "start_char": 1396,
+      "end_char": 1648,
+      "char_count": 252,
+      "line_count": 25,
+      "preview": "上六公用射隼于高墉之上獲之无不利虞翻曰上應在三公謂三伏陽也離為隼三失位動出成乾貫隼入大過故公用射隼于髙墉之上獲之无不利也○案二變時體艮艮為山為宮闕三在山半髙墉之象也象曰公用射隼以解悖也虞翻曰坎"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 28,
+  "name": "大過",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/028_大過.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/028_大過.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/028_大過.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_006.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_006.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷06",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 124,
+      "char_count": 122,
+      "line_count": 13,
+      "preview": "䷛(巽下/兌上)大過棟橈虞翻曰大壯五之三或兌三之五棟橈謂三巽為長木稱棟初上隂柔本末弱故棟橈也利有攸往亨虞翻曰謂二也剛過而中失位无應利變應五之外稱往故利有攸往乃亨也"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰大過大者過也",
+      "start_char": 124,
+      "end_char": 392,
+      "char_count": 266,
+      "line_count": 29,
+      "preview": "彖曰大過大者過也虞翻曰陽稱大謂二也二失位故大者過也棟橈本末弱也向秀曰棟橈則屋壞主弱則國荒所以橈由於初上兩隂爻也初為善始末是令終始終皆弱所以棟橈○王弼曰初為本而上為末也○侯果曰本君也末臣也君臣俱"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤滅木大過",
+      "start_char": 392,
+      "end_char": 498,
+      "char_count": 104,
+      "line_count": 11,
+      "preview": "象曰澤滅木大過案兑澤也巽木漫也凡木生近水者楊也遇澤太過木則漫滅焉二五枯楊是其義君子以獨立不懼遯世无悶虞翻曰君子謂乾初陽伏巽中體復一爻潛龍之德故稱獨立不懼憂則違之乾初同義故遯世无悶也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六藉用白茅无咎",
+      "start_char": 498,
+      "end_char": 640,
+      "char_count": 140,
+      "line_count": 15,
+      "preview": "初六藉用白茅无咎虞翻曰位在下稱藉巽柔白為茅故藉用白茅失位咎也承二過四應五士夫故无咎矣象曰藉用白茅柔在下也侯果曰以柔處下履非其正咎也茍能絜誠肅恭不怠雖置羞於地可以薦奉況藉用白茅重愼之至何咎之有矣"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二枯楊生稊老夫得其女妻无不利",
+      "start_char": 640,
+      "end_char": 831,
+      "char_count": 189,
+      "line_count": 19,
+      "preview": "九二枯楊生稊老夫得其女妻无不利虞翻曰稊穉也楊葉未舒稱稊巽為楊乾為老老楊故枯楊在二也十二月時周之二月兑為雨澤枯楊得澤復生稊二體乾老故稱老夫女妻謂上兌兑為少女故曰女妻大過之家過以相與老夫得其女妻故"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三棟橈凶象曰棟橈之凶不可以有輔也",
+      "start_char": 831,
+      "end_char": 907,
+      "char_count": 74,
+      "line_count": 7,
+      "preview": "九三棟橈凶象曰棟橈之凶不可以有輔也虞翻曰本末弱故橈輔之益橈故不可以有輔陽以隂為輔也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四棟隆吉有它吝",
+      "start_char": 907,
+      "end_char": 989,
+      "char_count": 80,
+      "line_count": 9,
+      "preview": "九四棟隆吉有它吝虞翻曰隆上也應在於初己與五意在於上故棟隆吉失位動入險而陷於井故有他吝象曰棟隆之吉不橈乎下也虞翻曰乾為動直遠初近上故不橈下也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五枯楊生華老婦得其士夫无咎无譽",
+      "start_char": 989,
+      "end_char": 1336,
+      "char_count": 345,
+      "line_count": 31,
+      "preview": "九五枯楊生華老婦得其士夫无咎无譽虞翻曰陽在五也夬三月時周之五月枯楊得澤故生華矣老婦謂初巽為婦乾為老故稱老婦也士夫謂五大壯震為夫兌為少故稱士夫五過二使應上二過五使取初五得位故无咎隂在二多譽今退伏"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六過涉滅頂凶无咎",
+      "start_char": 1336,
+      "end_char": 1661,
+      "char_count": 325,
+      "line_count": 31,
+      "preview": "上六過涉滅頂凶无咎虞翻曰大壯震為足兌為水澤震足没水故過涉也頂首也乾為頂頂没兑水中故滅頂凶乘剛咎也得位故无咎與滅耳同義也象曰過涉之凶不可咎也九家易曰君子以禮義為法小人以畏愼為宜至於大過之世不復遵"
+    }
+  ]
+}

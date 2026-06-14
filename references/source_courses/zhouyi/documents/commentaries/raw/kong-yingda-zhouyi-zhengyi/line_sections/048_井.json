@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 48,
+  "name": "井",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/048_井.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/048_井.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/048_井.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_026.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_026.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/48井",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 715,
+      "char_count": 713,
+      "line_count": 37,
+      "preview": "䷯(巽下/坎上)井改邑不改井注井以不變為德者也无喪无得注德有常也往來井井注不渝變也汔至亦未繘井注已來至而未出井也羸其甁凶注井道以已出為功也幾至而覆與未汲同也音義(井精領反雜卦云通也彖云養/而不"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰巽乎水而上水井注音舉上之上井養而不窮也",
+      "start_char": 715,
+      "end_char": 1127,
+      "char_count": 410,
+      "line_count": 23,
+      "preview": "彖曰巽乎水而上水井注音舉上之上井養而不窮也改邑不改井乃以剛中也注以剛處中故能定居其所而不變也汔至亦未繘井未有功也注井以已成為功羸其瓶是以凶也音義(上時掌反注及下注上水/皆同養如字徐以上反)疏("
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰木上有水井君子以勞民勸相注木上有水井之",
+      "start_char": 1127,
+      "end_char": 1294,
+      "char_count": 165,
+      "line_count": 9,
+      "preview": "象曰木上有水井君子以勞民勸相注木上有水井之象也上水以養養而不窮者也相猶助也可以勞民勸助莫若養而不窮也音義(上如字師又時掌反勞力報/反注同相息亮反注同王肅)(如/字)疏(正義曰木上有水則是上水之"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六井泥不食舊井无禽注最在井底上又无應沈滯",
+      "start_char": 1294,
+      "end_char": 1724,
+      "char_count": 428,
+      "line_count": 25,
+      "preview": "初六井泥不食舊井无禽注最在井底上又无應沈滯滓穢故曰井泥不食也井泥而不可食則是久井不見渫治者也久井不見渫治禽所不嚮而况人乎一時所共棄舍也井者不變之物居德之地恒德至賤物无取也象曰井泥不食下也舊井无"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二井谷射鮒甕敝漏注谿谷出水從上注下水常射",
+      "start_char": 1724,
+      "end_char": 2117,
+      "char_count": 391,
+      "line_count": 23,
+      "preview": "九二井谷射鮒甕敝漏注谿谷出水從上注下水常射焉井之為道以下給上者也而无應於上反下與初故曰井谷射鮒鮒謂初也失井之道水不上出而反下注故曰甕敝漏也夫處上宜下處下宜上井已下矣而復下注其道不交則莫之與也象"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三井渫不食為我心惻可用汲王眀竝受其福注渫",
+      "start_char": 2117,
+      "end_char": 2559,
+      "char_count": 440,
+      "line_count": 25,
+      "preview": "九三井渫不食為我心惻可用汲王眀竝受其福注渫不停汙之謂也處下卦之上履得其位而應於上得井之義也當井之義而不見食修已全潔而不見用故為我心惻也為猶使也不下注而應上故可用汲也王眀則見昭眀既嘉其行又欽其用"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四井甃无咎注得位而无應自守而不能給上可以",
+      "start_char": 2559,
+      "end_char": 2773,
+      "char_count": 212,
+      "line_count": 11,
+      "preview": "六四井甃无咎注得位而无應自守而不能給上可以修井之壊補過而已象曰井甃无咎修井也音義(甃側/舊反)(馬云為瓦裏下達上也子夏傳云修冶/也干云以甎壘井曰甃字林云井壁也)疏(正義曰六四/井甃无咎者)(案"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五井洌寒泉食注洌潔也居中得正體剛不撓不食",
+      "start_char": 2773,
+      "end_char": 3055,
+      "char_count": 280,
+      "line_count": 15,
+      "preview": "九五井洌寒泉食注洌潔也居中得正體剛不撓不食不義中正高潔故井洌寒泉然後乃食也象曰寒泉之食中正也音義(洌音列絜也説文云水清也王肅音/例撓乃孝反不食之食如字又音嗣)疏(正義曰井洌寒泉食者餘爻不當貴位"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六井收勿幕有孚元吉注處井上極水已出井井功",
+      "start_char": 3055,
+      "end_char": 3359,
+      "char_count": 304,
+      "line_count": 17,
+      "preview": "上六井收勿幕有孚元吉注處井上極水已出井井功大成在此爻矣故曰井收也羣下仰之以濟淵泉由之以通者也幕猶覆也不擅其有不私其利則物歸之往无窮矣故曰勿幕有孚元吉也象曰元吉在上大成也音義(收徐詩救反又如字馬"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 60,
+  "name": "節",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/060_節.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/060_節.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/060_節.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_030.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_030.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/60節",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 135,
+      "char_count": 133,
+      "line_count": 7,
+      "preview": "䷻(兌下/坎上)節亨苦節不可貞音義(節薦絜反止也明禮有制度之/名一云分段支節之義坎宫一)(世/卦)疏(正義曰節卦名也彖曰節以制度雜卦云節止也/然則節者制度之名節止之義制事有節其道乃)(亨故曰節"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰節亨剛柔分而剛得中注坎陽而兌隂也陽上而",
+      "start_char": 135,
+      "end_char": 703,
+      "char_count": 566,
+      "line_count": 33,
+      "preview": "彖曰節亨剛柔分而剛得中注坎陽而兌隂也陽上而隂下剛柔分也剛柔分而不亂剛得中而為制主節之義也節之大者莫若剛柔分男女别也苦節不可貞其道窮也注為節過苦則物所不能堪也物不能堪則不可復正也說以行險當位以節"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤上有水節君子以制數度議德行音義(上或作/中今不)",
+      "start_char": 703,
+      "end_char": 867,
+      "char_count": 162,
+      "line_count": 9,
+      "preview": "象曰澤上有水節君子以制數度議德行音義(上或作/中今不)(用行下孟/反下注同)疏(正義曰澤上有水節者水在澤中乃得其/節故曰澤上有水節也君子以制數度議)(德行者數度謂尊卑禮命之多少德行謂人才堪任之"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九不出户庭无咎注為節之初將整離散而立制度",
+      "start_char": 867,
+      "end_char": 1070,
+      "char_count": 201,
+      "line_count": 11,
+      "preview": "初九不出户庭无咎注為節之初將整離散而立制度者也故明於通塞慮於險偽不出户庭慎密不失然後事濟而无咎也象曰不出户庭知通塞也疏(正義曰初/九處節之)(初将立制度宜其慎密不出户庭若不慎而泄則民情/姦險應"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二不出門庭凶注初已造之至二宜宣其制矣而故",
+      "start_char": 1070,
+      "end_char": 1240,
+      "char_count": 168,
+      "line_count": 11,
+      "preview": "九二不出門庭凶注初已造之至二宜宣其制矣而故匿之失時之極則遂廢矣故不出門庭則凶也象曰不出門庭凶失時極也音義(匿女/力反)疏(正義曰初巳制法至二/宜宣若猶匿之則失時)(之極可施之事則遂廢矣不出門庭"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三不節若則嗟若无咎注若辭也以隂處陽以柔乗",
+      "start_char": 1240,
+      "end_char": 1437,
+      "char_count": 195,
+      "line_count": 11,
+      "preview": "六三不節若則嗟若无咎注若辭也以隂處陽以柔乗剛違節之道以至哀嗟自已所致无所怨咎故曰无咎也象曰不節之嗟又誰咎也音義(怨紆萬反/又紆元反)疏(正義曰/節者制)(度之卦處節之時位不可失六三以隂處陽以柔"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四安節亨注得位而順不改其節而能亨者也承上",
+      "start_char": 1437,
+      "end_char": 1573,
+      "char_count": 134,
+      "line_count": 7,
+      "preview": "六四安節亨注得位而順不改其節而能亨者也承上以斯得其道也象曰安節之亨承上道也疏(正義曰六/四得位而)(上順於五是得節之道但能安行此節而不改變則何/往不通故曰安節亨明六三以失位乗剛則失節而招)(咎"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五甘節吉往有尚注當位居中為節之主不失其中",
+      "start_char": 1573,
+      "end_char": 1784,
+      "char_count": 209,
+      "line_count": 13,
+      "preview": "九五甘節吉往有尚注當位居中為節之主不失其中不傷財不害民之謂也為節而不苦非甘而何術斯以往往有尚也象曰甘節之吉居位中也疏(正義曰甘者/不苦之名也)(九五居於尊位得正履中能以中正為節之主則當象/曰節"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六苦節貞凶悔亡注過節之中以至亢極苦節者也",
+      "start_char": 1784,
+      "end_char": 1962,
+      "char_count": 178,
+      "line_count": 11,
+      "preview": "上六苦節貞凶悔亡注過節之中以至亢極苦節者也以斯施人物所不堪正之凶也以斯修身行在无妄故得悔亡象曰苦節貞凶其道窮也疏(正義曰上六處節/之極過節之中節)(不能甘以至於苦故曰苦節也為節過苦物所不堪不/"
+    }
+  ]
+}

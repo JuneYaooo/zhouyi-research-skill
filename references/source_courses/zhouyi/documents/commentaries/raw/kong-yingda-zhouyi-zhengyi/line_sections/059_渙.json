@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 59,
+  "name": "渙",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/059_渙.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/059_渙.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/059_渙.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_030.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_030.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/59渙",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 271,
+      "char_count": 269,
+      "line_count": 15,
+      "preview": "䷺(坎下/巽上)渙亨王假有廟利渉大川利貞音義(渙呼亂反散也序/卦云離也離宫五)(世卦假庚白反下/同梁武帝音賈)疏(正義曰渙亨者渙卦名也序卦曰/說而後散之故受之以渙然則渙)(者散釋之名雜卦曰渙離"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "象曰渙亨剛來而不窮柔得位乎外而上同注二以剛",
+      "start_char": 271,
+      "end_char": 1082,
+      "char_count": 809,
+      "line_count": 45,
+      "preview": "象曰渙亨剛來而不窮柔得位乎外而上同注二以剛來居内而不窮於險四以柔得位乎外而與上同内剛而无險困之難外順而无違逆之乖是以亨利渉大川利貞也凡剛得暢而无忌回之累柔履正而同志乎剛則皆亨利渉大川利貞也王假"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰風行水上渙先王以享于帝立廟音義(享香/兩反)疏(正/義)",
+      "start_char": 1082,
+      "end_char": 1195,
+      "char_count": 111,
+      "line_count": 5,
+      "preview": "象曰風行水上渙先王以享于帝立廟音義(享香/兩反)疏(正/義)(曰風行水上渙者風行水上激動波濤散釋之象故曰/風行水上渙先王以享于帝立廟者先王以渙然无難)(之時享于上帝以告太平建立宗廟以/祭祖考故"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六用拯馬壯吉注渙散也處散之初乖散未甚故可",
+      "start_char": 1195,
+      "end_char": 1406,
+      "char_count": 209,
+      "line_count": 13,
+      "preview": "初六用拯馬壯吉注渙散也處散之初乖散未甚故可以逰行得其志而違於難也不在危劇而後乃逃竄故曰用拯馬壯吉象曰初六之吉順也注觀難而行不與險争故曰順也音義(拯拯救之拯馬云舉也伏曼容云/濟也王肅云拔也子夏作"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二渙奔其机悔亡注机承物者也謂初也二俱无應",
+      "start_char": 1406,
+      "end_char": 1576,
+      "char_count": 168,
+      "line_count": 9,
+      "preview": "九二渙奔其机悔亡注机承物者也謂初也二俱无應與初相得而初得散道離散而奔得其所安故悔亡也象曰渙奔其机得願也音義(机音/凡)疏(正義曰渙奔其机/者机承物者也初)(承於二謂初為机二俱无應與初相得而初得"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三渙其躬无悔注渙之為義内險而外安者也散躬",
+      "start_char": 1576,
+      "end_char": 1748,
+      "char_count": 170,
+      "line_count": 11,
+      "preview": "六三渙其躬无悔注渙之為義内險而外安者也散躬志外不固所守與剛合志故得无悔也象曰渙其躬志在外也疏(正義曰渙其躬无悔者渙之為義内險外安/六三内不比二而外應上九是不固所守能)(散其躬故得无悔故曰渙其躬"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四渙其羣元吉渙有丘匪夷所思注踰乎險難得位",
+      "start_char": 1748,
+      "end_char": 2060,
+      "char_count": 310,
+      "line_count": 19,
+      "preview": "六四渙其羣元吉渙有丘匪夷所思注踰乎險難得位體巽與五合志内掌機密外宣化命者也故能散羣之險以光其道然處於卑順不可自專而為散之任猶有丘墟匪夷之慮雖得元吉所思不可忘也象曰渙其羣元吉光大也音義(有丘姚作"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五渙汗其大號渙王居无咎注處尊履正居巽之中",
+      "start_char": 2060,
+      "end_char": 2313,
+      "char_count": 251,
+      "line_count": 15,
+      "preview": "九五渙汗其大號渙王居无咎注處尊履正居巽之中散汗大號以盪險阨者也為渙之主唯王居之乃得无咎也象曰王居无咎正位也注正位不可以假人音義(汗下旦反盪徒黨反/阨於隔反假古雅反)疏(正義曰渙汗其大號者人遇險"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九渙其血去逖出无咎注逖逺也最逺於害不近侵",
+      "start_char": 2313,
+      "end_char": 2533,
+      "char_count": 220,
+      "line_count": 13,
+      "preview": "上九渙其血去逖出无咎注逖逺也最逺於害不近侵克散其憂傷逺出者也散患於逺害之地誰將咎之哉象曰渙其血逺害也音義(逖湯歴反去羌吕反最逺之/逺袁萬反下於逺象逺害並)(同近附/近之近)疏(正義曰渙其血去逖"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 38,
+  "name": "睽",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/038_睽.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/038_睽.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/038_睽.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_024.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_024.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/38睽",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 153,
+      "char_count": 151,
+      "line_count": 9,
+      "preview": "䷥(兌下/離上)睽小事吉音義(睽苦圭反馬鄭王肅徐呂忱並音圭序/卦云乖也雜卦云外也說文云目不相)(視也艮宮/四世卦)疏(正義曰睽者乖異之名物情乖異不可大/事大事謂興役動衆必須大同之世方可)(爲之"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰睽火動而上澤動而下二女同居其志不同行說",
+      "start_char": 153,
+      "end_char": 745,
+      "char_count": 590,
+      "line_count": 31,
+      "preview": "彖曰睽火動而上澤動而下二女同居其志不同行說而麗乎明柔進而上行得中而應乎剛是以小事吉注事皆相違害之道也何由得小事吉以有此三德也天地睽而其事同也男女睽而其志通也萬物睽而其事𩔖也睽之時用大矣哉注睽離"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰上火下澤睽君子以同而異注同於通理異於職",
+      "start_char": 745,
+      "end_char": 856,
+      "char_count": 109,
+      "line_count": 7,
+      "preview": "象曰上火下澤睽君子以同而異注同於通理異於職事疏(正義曰上火下澤睽者動而相背所以爲睽也君/子以同而異者佐主治民其意則同各有司存職)(掌則異故曰君/子以同而異也)"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九悔亡喪馬勿逐自復見惡人无咎注處睽之初居",
+      "start_char": 856,
+      "end_char": 1258,
+      "char_count": 400,
+      "line_count": 23,
+      "preview": "初九悔亡喪馬勿逐自復見惡人无咎注處睽之初居下體之下无應獨立悔也與人合志故得悔亡馬者必顯之物處物之始乖而喪其馬物莫能同其私必相顯也故勿逐而自復也時方乖離而位乎窮下上无應可援下无權可恃顯德自異爲惡"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二遇主于巷无咎注處睽失位將无所安然五亦失",
+      "start_char": 1258,
+      "end_char": 1488,
+      "char_count": 228,
+      "line_count": 13,
+      "preview": "九二遇主于巷无咎注處睽失位將无所安然五亦失位俱求其黨出門同趣不期而遇故曰遇主于巷也處睽得援雖失其位未失道也象曰遇主于巷未失道也音義(巷戸絳反說文云里中道/也廣雅云居也字書作衖)疏(正義曰遇主于"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三見輿曵其牛掣其人天且劓无初有終注凡物近",
+      "start_char": 1488,
+      "end_char": 2007,
+      "char_count": 517,
+      "line_count": 31,
+      "preview": "六三見輿曵其牛掣其人天且劓无初有終注凡物近而不相得則凶處睽之時履非其位以陰居陽以柔乘剛志在於上而不和於四二應於五則近而不相比故見輿曵輿曵者履非其位失所載也其牛掣者滯隔所在不𫉬進也其人天且劓者四"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四睽孤遇元夫交孚厲无咎注无應獨處五自應二",
+      "start_char": 2007,
+      "end_char": 2217,
+      "char_count": 208,
+      "line_count": 15,
+      "preview": "九四睽孤遇元夫交孚厲无咎注无應獨處五自應二三與已睽故曰睽孤也初亦无應特立處睽之時俱在獨立同處體下同志者也而已失位比於三五皆與已乖處無所安故求其疇𩔖而自託焉故曰遇元夫也同志相得而无疑焉故曰交孚也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五悔亡厥宗噬膚往何咎注非位悔也有應故亡厥",
+      "start_char": 2217,
+      "end_char": 2445,
+      "char_count": 226,
+      "line_count": 13,
+      "preview": "六五悔亡厥宗噬膚往何咎注非位悔也有應故亡厥宗謂二也噬膚者齧柔也三雖比二二之所噬非妨已應者也以斯而往何咎之有往必合也象曰厥宗噬膚往有慶也音義(噬市/制反)疏(正義曰悔亡者失位悔也有應/故悔亡也厥"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九睽孤見豕負塗載鬼一車先張之弧後說之弧匪",
+      "start_char": 2445,
+      "end_char": 3328,
+      "char_count": 883,
+      "line_count": 49,
+      "preview": "上九睽孤見豕負塗載鬼一車先張之弧後說之弧匪宼㛰媾往遇雨則吉注處睽之極睽道未通故曰睽孤已居炎極三處澤盛睽之極也以文明之極而觀至穢之物睽之甚也豕而負塗穢莫過焉至睽將合至殊將通恢詭譎怪道將爲一未至於"
+    }
+  ]
+}

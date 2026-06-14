@@ -1,0 +1,72 @@
+# 李鼎祚《周易集解》逐段索引
+
+- 状态：64 卦已生成逐段索引，共 580 个结构段。
+- 分段依据：逐卦摘录中的行首结构标题，如卦辞、初/二/三/四/五/上爻、用九/用六、彖曰、象曰、文言曰。
+- 使用边界：本索引用于定位原文证据；逐字引用前仍需与 Wikisource/影印本交叉校对。
+
+| 卦序 | 卦名 | 段数 | 分段文件 |
+| --- | --- | ---: | --- |
+| 001 | 乾 | 11 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/001_乾.md` |
+| 002 | 坤 | 11 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/002_坤.md` |
+| 003 | 屯 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/003_屯.md` |
+| 004 | 蒙 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/004_蒙.md` |
+| 005 | 需 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/005_需.md` |
+| 006 | 訟 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/006_訟.md` |
+| 007 | 師 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/007_師.md` |
+| 008 | 比 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/008_比.md` |
+| 009 | 小畜 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/009_小畜.md` |
+| 010 | 履 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/010_履.md` |
+| 011 | 泰 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/011_泰.md` |
+| 012 | 否 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/012_否.md` |
+| 013 | 同人 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/013_同人.md` |
+| 014 | 大有 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/014_大有.md` |
+| 015 | 謙 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/015_謙.md` |
+| 016 | 豫 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/016_豫.md` |
+| 017 | 隨 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/017_隨.md` |
+| 018 | 蠱 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/018_蠱.md` |
+| 019 | 臨 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/019_臨.md` |
+| 020 | 觀 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/020_觀.md` |
+| 021 | 噬嗑 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/021_噬嗑.md` |
+| 022 | 賁 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/022_賁.md` |
+| 023 | 剝 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/023_剝.md` |
+| 024 | 復 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/024_復.md` |
+| 025 | 無妄 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/025_無妄.md` |
+| 026 | 大畜 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/026_大畜.md` |
+| 027 | 頤 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/027_頤.md` |
+| 028 | 大過 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/028_大過.md` |
+| 029 | 坎 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/029_坎.md` |
+| 030 | 離 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/030_離.md` |
+| 031 | 咸 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/031_咸.md` |
+| 032 | 恆 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/032_恆.md` |
+| 033 | 遯 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/033_遯.md` |
+| 034 | 大壯 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/034_大壯.md` |
+| 035 | 晉 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/035_晉.md` |
+| 036 | 明夷 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/036_明夷.md` |
+| 037 | 家人 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/037_家人.md` |
+| 038 | 睽 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/038_睽.md` |
+| 039 | 蹇 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/039_蹇.md` |
+| 040 | 解 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/040_解.md` |
+| 041 | 損 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/041_損.md` |
+| 042 | 益 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/042_益.md` |
+| 043 | 夬 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/043_夬.md` |
+| 044 | 姤 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/044_姤.md` |
+| 045 | 萃 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/045_萃.md` |
+| 046 | 升 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/046_升.md` |
+| 047 | 困 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/047_困.md` |
+| 048 | 井 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/048_井.md` |
+| 049 | 革 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/049_革.md` |
+| 050 | 鼎 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/050_鼎.md` |
+| 051 | 震 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/051_震.md` |
+| 052 | 艮 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/052_艮.md` |
+| 053 | 漸 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/053_漸.md` |
+| 054 | 歸妹 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/054_歸妹.md` |
+| 055 | 豐 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/055_豐.md` |
+| 056 | 旅 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/056_旅.md` |
+| 057 | 巽 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/057_巽.md` |
+| 058 | 兌 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/058_兌.md` |
+| 059 | 渙 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/059_渙.md` |
+| 060 | 節 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/060_節.md` |
+| 061 | 中孚 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/061_中孚.md` |
+| 062 | 小過 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/062_小過.md` |
+| 063 | 既濟 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/063_既濟.md` |
+| 064 | 未濟 | 9 | `documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/064_未濟.md` |

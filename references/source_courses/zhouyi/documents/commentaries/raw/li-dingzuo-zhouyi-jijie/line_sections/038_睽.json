@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 38,
+  "name": "睽",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/038_睽.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/038_睽.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/038_睽.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_008.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_008.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷08",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 123,
+      "char_count": 121,
+      "line_count": 11,
+      "preview": "䷥(兌下/離上)睽小事吉虞翻曰大壯上之三在繫葢取无妄二之五也小謂五隂稱小得中應剛故吉○鄭𤣥曰睽乖也火欲上澤欲下猶人同居而志異也故謂之睽二五相應君隂臣陽君而應臣故小事吉"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰睽火動而上澤動而下",
+      "start_char": 123,
+      "end_char": 668,
+      "char_count": 543,
+      "line_count": 61,
+      "preview": "彖曰睽火動而上澤動而下虞翻曰離火炎上澤水潤下也二女同居其志不同行虞翻曰二女離兌也坎為志離上兌下无妄震為行巽為同艮為居二五易位震巽象壞故二女同居其志不同行也説而麗乎眀柔進而上行得中而應乎剛虞翻曰"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰上火下澤睽",
+      "start_char": 668,
+      "end_char": 775,
+      "char_count": 105,
+      "line_count": 11,
+      "preview": "象曰上火下澤睽荀爽曰火性炎上澤性潤下故曰睽也君子以同而異荀爽曰大歸雖同小事當異百官殊職四民異業文武並用威德相反共歸於治故曰君子以同而異也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九悔亡喪馬勿逐自復見惡人无咎象曰見惡人以",
+      "start_char": 775,
+      "end_char": 937,
+      "char_count": 160,
+      "line_count": 15,
+      "preview": "初九悔亡喪馬勿逐自復見惡人无咎象曰見惡人以避咎也虞翻曰无應悔也四動得位故悔亡應在于坎坎為馬四而失位之正入坤坤為喪坎象不見故喪馬震為逐艮為止故勿逐坤為自二至五體復象故自復四動震馬來故勿逐自復也離"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二遇主于巷无咎",
+      "start_char": 937,
+      "end_char": 1114,
+      "char_count": 175,
+      "line_count": 17,
+      "preview": "九二遇主于巷无咎虞翻曰二動體震震為主為大塗艮為徑路大道而有徑路故稱巷變而得正故无咎而未失道也象曰遇主于巷未失道也虞翻曰動得正故未失道○崔憬曰處睽之時與五有應男女雖隔其志終通而三比焉近不相得遇者"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三見輿曳其牛&KR3026;",
+      "start_char": 1114,
+      "end_char": 1345,
+      "char_count": 229,
+      "line_count": 21,
+      "preview": "九三見輿曳其牛&KR3026;虞翻曰離為見坎為車為曳故見輿曳四動坤為牛為類牛角一低一仰故稱&KR3026;離上而坎下其牛&KR3026;也其人天且劓无初有終虞翻曰其人謂四惡人也黥額為天割鼻為劓"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四睽孤遇元夫交孚厲无咎",
+      "start_char": 1345,
+      "end_char": 1472,
+      "char_count": 125,
+      "line_count": 13,
+      "preview": "九四睽孤遇元夫交孚厲无咎虞翻曰孤顧也在兩隂間睽五顧三故曰睽孤震為元夫謂二已變動而應震故遇元夫也震為交坎為孚動而得正故交孚厲无咎矣象曰交孚无咎志行也虞翻曰坎動成震故志行也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五悔亡厥宗噬膚往何咎",
+      "start_char": 1472,
+      "end_char": 1665,
+      "char_count": 191,
+      "line_count": 19,
+      "preview": "六五悔亡厥宗噬膚往何咎虞翻曰往得位悔亡也動而之乾乾為宗二體噬嗑故曰噬四變時艮為膚故曰厥宗噬膚也變得正成乾乾為慶故往无咎而有慶矣象曰厥宗噬膚往有慶也王弼曰非位悔也有應故悔亡厥宗謂二也噬膚者齧柔也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九睽孤見豕負塗載鬼一車",
+      "start_char": 1665,
+      "end_char": 2042,
+      "char_count": 377,
+      "line_count": 39,
+      "preview": "上九睽孤見豕負塗載鬼一車虞翻曰睽三顧五故曰睽孤也離為見坎為豕為雨四變時坤為土土得雨為泥塗四動艮為背豕背有泥故見豕負塗矣坤為鬼坎為車變在坎上故載鬼一車也先張之弧後説之壺虞翻曰謂五已變乾為先應在三"
+    }
+  ]
+}

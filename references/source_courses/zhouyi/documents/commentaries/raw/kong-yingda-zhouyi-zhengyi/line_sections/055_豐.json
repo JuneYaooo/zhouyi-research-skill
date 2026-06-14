@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 55,
+  "name": "豐",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/055_豐.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/055_豐.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/055_豐.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_028.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_028.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/55豐",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 449,
+      "char_count": 447,
+      "line_count": 27,
+      "preview": "䷶(離下/震上)豐亨王假之注大而亨者王之所至勿憂宜日中注豐之為義闡𢎞微細通夫隠滯者也為天下之主而令微隠者不亨憂未已也故至豐亨乃得勿憂也用夫豐亨不憂之徳宜處天中以徧照者也故曰宜日中也音義(豐芳忠"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰豐大也注音闡大之大也明以動故豐王假之尚",
+      "start_char": 449,
+      "end_char": 1083,
+      "char_count": 632,
+      "line_count": 35,
+      "preview": "彖曰豐大也注音闡大之大也明以動故豐王假之尚大也注大者王之所尚故至之也勿憂宜日中宜照天下也注以勿憂之徳故宜照天下也日中則昃月盈則食天地盈虚與時消息而况於人乎况於鬼神乎注豐之為用困於昃食者也施於未"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雷電皆至豐君子以折獄致刑注文明以動不失",
+      "start_char": 1083,
+      "end_char": 1250,
+      "char_count": 165,
+      "line_count": 9,
+      "preview": "象曰雷電皆至豐君子以折獄致刑注文明以動不失情理也音義(折之舌反㫁/也下及注同)疏(正義曰雷電皆至豐者雷/者天之威動電者天之光)(耀雷電俱至則威明備足以為豐也君子以折獄致刑/者君子法象天威而用刑"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九遇其配主雖旬无咎徃有尚注處豐之初其配在",
+      "start_char": 1250,
+      "end_char": 1614,
+      "char_count": 362,
+      "line_count": 19,
+      "preview": "初九遇其配主雖旬无咎徃有尚注處豐之初其配在四以陽適陽以明之動能相光大者也旬均也雖均无咎徃有尚也初四俱陽爻故曰均也象曰雖旬无咎過旬災也注過均則争交斯叛也音義(配如字鄭作妃云/嘉耦曰妃旬如字)(均"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二豐其蔀日中見斗徃得疑疾有孚𤼵若吉注蔀覆",
+      "start_char": 1614,
+      "end_char": 2161,
+      "char_count": 545,
+      "line_count": 33,
+      "preview": "六二豐其蔀日中見斗徃得疑疾有孚𤼵若吉注蔀覆曖鄣光明之物也處明動之時不能自豐以光大之徳既處乎内而又以隂居隂所豐在蔀幽而无覩者也故曰豐其蔀日中見斗也日中者明之盛也斗見者闇之極也處盛明而豐其蔀故曰日"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三豐其沛日中見沬折其右肱无咎注沛幡幔所以",
+      "start_char": 2161,
+      "end_char": 2689,
+      "char_count": 526,
+      "line_count": 31,
+      "preview": "九三豐其沛日中見沬折其右肱无咎注沛幡幔所以禦盛光也沬微昧之明也應在上六志在乎隂雖愈乎以隂處隂亦未足以免於闇也所豐在沛日中則見沬之謂也施明則見沬而已施用則折其右肱故可以自守而已未足用也象曰豐其沛"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四豐其蔀日中見斗遇其夷主吉注以陽居隂豐其",
+      "start_char": 2689,
+      "end_char": 3021,
+      "char_count": 330,
+      "line_count": 17,
+      "preview": "九四豐其蔀日中見斗遇其夷主吉注以陽居隂豐其蔀也得初以發夷主吉也象曰豐其蔀位不當也日中見斗幽不明也遇其夷主吉行也疏(正義曰豐其蔀者/九四以陽居隂闇)(同於六二故曰豐其蔀也日中見斗遇其夷主吉者夷/"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五來章有慶譽吉注以隂之質來適尊陽之位能自",
+      "start_char": 3021,
+      "end_char": 3144,
+      "char_count": 121,
+      "line_count": 7,
+      "preview": "六五來章有慶譽吉注以隂之質來適尊陽之位能自光大章顯其徳𫉬慶譽也象曰六五之吉有慶也疏(正/義)(曰六五處豐大之世以隂柔之質來適尊陽之位能自/光大章顯其徳而𫉬慶善也故曰來章有慶譽吉也象)(曰有變也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六豐其屋蔀其家闚其戸闃其无人三嵗不覿凶注",
+      "start_char": 3144,
+      "end_char": 3824,
+      "char_count": 680,
+      "line_count": 41,
+      "preview": "上六豐其屋蔀其家闚其戸闃其无人三嵗不覿凶注屋藏䕃之物以隂處極而最在外不履於位深自幽隠絶跡深藏者也既豐其屋又蔀其家屋厚家覆闇之甚也雖闚其戸闃其无人棄其所處而自深藏也處於明動尚大之時而深自幽隠以高"
+    }
+  ]
+}

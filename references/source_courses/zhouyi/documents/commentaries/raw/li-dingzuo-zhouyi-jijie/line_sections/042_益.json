@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 42,
+  "name": "益",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/042_益.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/042_益.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/042_益.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_008.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_008.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷08",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 236,
+      "char_count": 234,
+      "line_count": 23,
+      "preview": "䷩(震下/巽上)益利有攸往虞翻曰否上之初也損上益下其道大光二利往坎應五故利有攸往中正有慶也利涉大川虞翻曰謂三失正動成坎體渙坎為大川故利涉大川渙舟檝象木道乃行也○鄭𤣥曰隂陽之義陽稱為君隂稱為臣今"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰益損上益下",
+      "start_char": 236,
+      "end_char": 645,
+      "char_count": 407,
+      "line_count": 49,
+      "preview": "彖曰益損上益下蜀才曰此本否卦案乾之上九下處坤初坤之初六上升乾四損上益下者也民説无疆虞翻曰上之初坤為无疆震為喜笑以貴下賤大得民故説无疆矣自上下下其道大光虞翻曰乾為大眀以乾照坤故其道大光或以上之三"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰風雷益君子以見善則遷有過則改",
+      "start_char": 645,
+      "end_char": 725,
+      "char_count": 78,
+      "line_count": 7,
+      "preview": "象曰風雷益君子以見善則遷有過則改虞翻曰君子謂乾也上之三離為見乾為善坤為過坤三進之乾四故見善則遷乾上之坤初改坤之過體復象復以自知故有過則改也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九利用為大作元吉无咎",
+      "start_char": 725,
+      "end_char": 921,
+      "char_count": 194,
+      "line_count": 17,
+      "preview": "初九利用為大作元吉无咎虞翻曰大作謂耕播耒耨之利葢取諸此也坤為用乾為大震為作故利用為大作體復初得正朋來无咎故元吉无咎震三月卦日中星鳥敬授民時故以耕播也象曰元吉无咎下不厚事也侯果曰大作為耕植也處益"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二或益之十朋之龜弗克違永貞吉",
+      "start_char": 921,
+      "end_char": 1182,
+      "char_count": 259,
+      "line_count": 25,
+      "preview": "六二或益之十朋之龜弗克違永貞吉虞翻曰謂上從外來益三故或益之二得正遠應利三之正已得承之坤數十損兌為朋謂三變離為龜故十朋之龜坤為永上之三得正故永貞吉王用享于帝吉虞翻曰震稱帝王謂五否乾為王體觀象艮為"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三益之用凶事无咎",
+      "start_char": 1182,
+      "end_char": 1566,
+      "char_count": 382,
+      "line_count": 37,
+      "preview": "六三益之用凶事无咎虞翻曰坤為事三多凶上來益三得正故益用凶事无咎有孚中行告公用圭虞翻曰公謂三伏陽也三動體坎故有孚震為中行為告位在中故曰中行三公位乾為圭乾之三故告公用圭圭桓圭也○九家易曰天子以尺二"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四中行告公從",
+      "start_char": 1566,
+      "end_char": 1833,
+      "char_count": 265,
+      "line_count": 29,
+      "preview": "六四中行告公從虞翻曰中行謂正位在中震為行為從故曰中行公謂三三上失位四利三之正已得以為實故曰告公從矣利用為依遷國虞翻曰坤為國遷徙也三動坤從故利用為依遷國也象曰告公從以益志也虞翻曰坎為志三之上有兩"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五有孚惠心勿問元吉",
+      "start_char": 1833,
+      "end_char": 2081,
+      "char_count": 246,
+      "line_count": 27,
+      "preview": "九五有孚惠心勿問元吉虞翻曰謂三上也震為問三上易位三五體坎已成旣濟坎為心故有孚惠心勿問元吉故象曰勿問之矣有孚惠我德虞翻曰坤為我乾為德三之上體坎為孚故惠我德象曰大得志象曰有孚惠心勿問之矣惠我德大得"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九莫益之",
+      "start_char": 2081,
+      "end_char": 2324,
+      "char_count": 243,
+      "line_count": 41,
+      "preview": "上九莫益之虞翻曰莫无也自非上无益三者唯初當无應故莫益之矣或擊之虞翻曰謂上不益初則以剝滅乾艮為手故或擊之立心勿恒凶虞翻曰上體巽為進退故勿恒動成坎心以隂乘陽故立心勿恒凶矣象曰莫益之徧辭也虞翻曰徧周"
+    }
+  ]
+}

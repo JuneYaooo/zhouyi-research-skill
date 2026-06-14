@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 4,
+  "name": "蒙",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/004_蒙.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/004_蒙.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/004_蒙.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_002.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_002.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷02",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 383,
+      "char_count": 381,
+      "line_count": 41,
+      "preview": "䷃(坎下/艮上)蒙亨虞翻曰艮三之二亨謂二震剛柔接故亨蒙亨以通行時中也○干寳曰蒙者離宫隂也世在四八月之時降陽布德薺麥並生而息來在寅故蒙於世為八月於消息為正月卦也正月之時陽氣上達故屯為物之始生蒙為"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰蒙山下有險險而止蒙",
+      "start_char": 383,
+      "end_char": 784,
+      "char_count": 399,
+      "line_count": 47,
+      "preview": "彖曰蒙山下有險險而止蒙侯果曰艮為山坎為險是山下有險險被山止止則未通蒙昧之象也蒙亨以亨行時中也荀爽曰此本艮卦也案二進居三三降居二剛柔得中故能通發蒙時令得時中矣故曰蒙亨以亨行時中也匪我求童蒙陸績曰"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山下出泉蒙",
+      "start_char": 784,
+      "end_char": 859,
+      "char_count": 73,
+      "line_count": 9,
+      "preview": "象曰山下出泉蒙虞翻曰艮為山震為出坎泉流出故山下出泉君子以果行育德虞翻曰君子為二艮為果震為行育養也二至上有頤養象故以果行育德也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六發蒙利用刑人用説桎梏以往吝",
+      "start_char": 859,
+      "end_char": 1175,
+      "char_count": 314,
+      "line_count": 29,
+      "preview": "初六發蒙利用刑人用説桎梏以往吝虞翻曰發蒙之正初為蒙始而失其位發蒙之正以成兌兌為刑人坤為用故曰利用刑人矣坎為穿木震足艮手互與坎連故稱桎梏初發成兌兌為説坎象毁壞故曰用説桎梏之應歴險故以往吝吝小疵也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二包蒙吉納婦吉子克家象曰子克家剛柔接也",
+      "start_char": 1175,
+      "end_char": 1293,
+      "char_count": 116,
+      "line_count": 9,
+      "preview": "九二包蒙吉納婦吉子克家象曰子克家剛柔接也虞翻曰坤為包應五據初一與三四同體包養四隂故包蒙吉震剛為夫伏巽為婦二以剛接柔故納婦吉二稱家震長子主器者納婦成初故有子克家也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三勿用娶女見金夫不有躬无攸利",
+      "start_char": 1293,
+      "end_char": 1467,
+      "char_count": 172,
+      "line_count": 17,
+      "preview": "六三勿用娶女見金夫不有躬无攸利虞翻曰謂三誡上也金夫謂二初發成兌故三稱女兌為見陽稱金震為夫三逆乘二陽所行不順為二所淫上來之三陟隂故曰勿用娶女見金夫矣坤身稱躬三為二所乘兌澤動下不得之應故不有躬失位"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四困蒙吝象曰困䝉之吝獨遠實也",
+      "start_char": 1467,
+      "end_char": 1536,
+      "char_count": 67,
+      "line_count": 7,
+      "preview": "六四困蒙吝象曰困䝉之吝獨遠實也王弼曰陽稱實也獨遠於陽處兩隂之中闇莫之發故曰困蒙也困於蒙昧不能比賢以發其志亦鄙矣故曰吝"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五童蒙吉",
+      "start_char": 1536,
+      "end_char": 1631,
+      "char_count": 93,
+      "line_count": 11,
+      "preview": "六五童蒙吉虞翻曰艮為童蒙處貴承上有應於二動而成巽故吉也象曰童蒙之吉順以巽也荀爽曰順於上巽於二有似成王任用周召也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九擊蒙不利為宼利禦宼",
+      "start_char": 1631,
+      "end_char": 1889,
+      "char_count": 258,
+      "line_count": 27,
+      "preview": "上九擊蒙不利為宼利禦宼虞翻曰體艮為手故擊謂五已變上動成坎稱宼而逆乘陽故不利為冦矣禦止也此宼謂二坎為寇巽為高艮為山登山備下順有師象故利禦寇也象曰利用禦寇上下順也虞翻曰自上禦下故順也序卦曰物穉不可"
+    }
+  ]
+}

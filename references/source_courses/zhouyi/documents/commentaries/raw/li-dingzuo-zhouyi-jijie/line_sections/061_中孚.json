@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 61,
+  "name": "中孚",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/061_中孚.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/061_中孚.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/061_中孚.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_012.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_012.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷12",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 312,
+      "char_count": 310,
+      "line_count": 35,
+      "preview": "䷼(兌下/巽上)中孚虞翻曰訟四之初也坎孚象在中謂二也故稱中孚此當從四陽二隂之例遯隂未及三而大壯陽已至四故從訟來二在訟時體離為鶴在坎隂中故有鳴鶴在隂之義也豚魚吉案坎為豕訟四降初折坎稱豚初隂升四體"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰中孚柔在内而剛得中説而巽孚",
+      "start_char": 312,
+      "end_char": 524,
+      "char_count": 210,
+      "line_count": 23,
+      "preview": "彖曰中孚柔在内而剛得中説而巽孚王肅曰三四在内二五得中兌説而巽順故孚也乃化邦也虞翻曰二化應五成坤坤為邦故化邦也豚魚吉信及豚魚也虞翻曰豚魚謂四三也艮為山陸豚所處三為兌澤魚所在豚者卑賤魚者幽隱中信之"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤上有風中孚",
+      "start_char": 524,
+      "end_char": 643,
+      "char_count": 117,
+      "line_count": 13,
+      "preview": "象曰澤上有風中孚崔憬曰流風令於上布澤惠於下中孚之象也君子以議獄緩死虞翻曰君子謂乾也訟坎為獄震為議為緩坤為死乾四之初則二出坎獄兌説震喜坎獄不見故議獄緩死也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九虞吉有它不燕",
+      "start_char": 643,
+      "end_char": 762,
+      "char_count": 117,
+      "line_count": 13,
+      "preview": "初九虞吉有它不燕荀爽曰震宴也初應於四宜自安虞无意於四則吉故曰虞吉也四者乘五有它意於四則不安故曰有它不燕也象曰初九虞吉志未變也荀爽曰初位潛藏未得變而應四也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二鳴鶴在隂其子和之我有好爵吾與爾靡之",
+      "start_char": 762,
+      "end_char": 952,
+      "char_count": 188,
+      "line_count": 17,
+      "preview": "九二鳴鶴在隂其子和之我有好爵吾與爾靡之虞翻曰靡共也震為鳴訟離為鶴坎為隂夜鶴知夜半故鳴鶴在隂二動成坤體益互艮為子震巽同聲者相應故其子和之坤為身故稱我吾謂五也離為爵爵位也坤為邦國五在艮閽寺庭闕之象"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三得敵或鼓或罷或泣或歌",
+      "start_char": 952,
+      "end_char": 1130,
+      "char_count": 176,
+      "line_count": 17,
+      "preview": "六三得敵或鼓或罷或泣或歌荀爽曰三四俱隂故稱得也四得位有位故鼓而歌三失位無實故罷而泣之也象曰或鼓或罷位不當也王弼曰三四俱隂金水巽性敵之謂也以隂居陽自疆而進進而礙敵故或鼔也四履正位非三敵所尅故或罷"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四月幾望馬匹亡无咎",
+      "start_char": 1130,
+      "end_char": 1274,
+      "char_count": 142,
+      "line_count": 15,
+      "preview": "六四月幾望馬匹亡无咎虞翻曰訟坎為月離為日兌西震東月在兌二離在震三日月象對故月幾望乾坎兩馬匹初四易位震為奔走體遯山中乾坎不見故馬匹亡初四易位故无咎矣象曰馬匹亡絶類上也虞翻曰訟初之四體與上絶故絶類"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五有孚攣如无咎",
+      "start_char": 1274,
+      "end_char": 1353,
+      "char_count": 77,
+      "line_count": 9,
+      "preview": "九五有孚攣如无咎虞翻曰孚信也謂二在坎為孚巽繩艮手故攣二使化為邦得正應已故无咎也象曰有孚攣如位正當也案以陽居五有信攣二使變已是位正當也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九翰音登于天貞凶",
+      "start_char": 1353,
+      "end_char": 1555,
+      "char_count": 202,
+      "line_count": 21,
+      "preview": "上九翰音登于天貞凶虞翻曰巽為雞應在震震為音翰高也巽為髙乾為天故翰音登于天失位故貞凶禮薦牲雞稱翰音也象曰翰音登于天何可長也侯果曰窮上失位信不由中以此申命有聲無實中實内喪虛華外揚是翰音登天也巽為雞"
+    }
+  ]
+}

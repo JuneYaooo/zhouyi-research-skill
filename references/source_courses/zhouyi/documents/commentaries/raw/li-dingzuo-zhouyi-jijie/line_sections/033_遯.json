@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 33,
+  "name": "遯",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/033_遯.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/033_遯.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/033_遯.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_007.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_007.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷07",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 263,
+      "char_count": 261,
+      "line_count": 25,
+      "preview": "䷠(艮下/乾上)遯亨虞翻曰隂消姤二也艮為山巽為入乾為遠遠山入藏故遯以隂消陽子弑其父小人道長避之乃通故遯而通則當位而應與時行之也小利貞虞翻曰小隂謂二得位浸長以柔變剛故小利貞鄭𤣥曰遯逃去之名也艮為"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰遯亨遯而亨也",
+      "start_char": 263,
+      "end_char": 441,
+      "char_count": 176,
+      "line_count": 21,
+      "preview": "彖曰遯亨遯而亨也侯果曰此本乾卦隂長剛殞君子遯避遯則通也剛當位而應與時行也虞翻曰剛謂五而應二艮為時故與時行矣小利貞浸而長也荀爽曰隂稱小浸而長則將消陽故利正居是與五相應也遯之時義大矣哉陸績曰謂陽氣"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天下有山遯",
+      "start_char": 441,
+      "end_char": 617,
+      "char_count": 174,
+      "line_count": 17,
+      "preview": "象曰天下有山遯崔憬曰天喻君子山比小人小人浸長若山之侵天君子遯避若天之遠山故言天下有山遯也君子以遠小人不惡而嚴虞翻曰君子謂乾乾為遠為嚴小人謂隂坤為惡為小人故以遠小人不惡而嚴也○侯果曰羣小浸盛剛德"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六遯尾厲勿用有攸徃",
+      "start_char": 617,
+      "end_char": 762,
+      "char_count": 143,
+      "line_count": 15,
+      "preview": "初六遯尾厲勿用有攸徃陸績曰隂氣已至於二而初在其後故曰遯尾也避難當在前而在後故厲往則與災難㑹故勿用有攸往象曰遯尾之厲不往何災也虞翻曰艮為尾也初失位動而得正故遯尾厲之應成坎為災在艮宜靜若不往於四則"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二執之用黃牛之革莫之勝説",
+      "start_char": 762,
+      "end_char": 955,
+      "char_count": 191,
+      "line_count": 19,
+      "preview": "六二執之用黃牛之革莫之勝説虞翻曰艮為手稱執否坤為黃牛艮為皮四變之初則坎水濡皮離日乾之故執之用黃牛之革莫无也勝能説解也乾為堅剛巽為繩艮為手持革縛三在坎中故莫之勝説也象曰執用黃牛固志也侯果曰六二離"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三係遯有疾厲畜臣妾吉",
+      "start_char": 955,
+      "end_char": 1200,
+      "char_count": 243,
+      "line_count": 25,
+      "preview": "九三係遯有疾厲畜臣妾吉虞翻曰厲危也巽繩為係四變三體坎坎為疾故有疾厲遯隂剥陽三消成坤與上易位坤為臣兌為妾上來之三據坤應兌故畜臣妾吉也象曰係遯之厲有疾憊也王肅曰三上係于二而獲遯故曰係遯病此係執而獲"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四好遯君子吉小人否",
+      "start_char": 1200,
+      "end_char": 1353,
+      "char_count": 151,
+      "line_count": 15,
+      "preview": "九四好遯君子吉小人否虞翻曰否乾為好為君子隂稱小人動之初故君子吉隂在四多懼故小人否得位承五故无凶咎矣象曰君子好遯小人否也侯果曰不處其位而遯於外好遯者也然有應在初情未能棄君子剛斷故能舍之小人係戀必"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五嘉遯貞吉",
+      "start_char": 1353,
+      "end_char": 1494,
+      "char_count": 139,
+      "line_count": 15,
+      "preview": "九五嘉遯貞吉虞翻曰乾為嘉剛當位應二故貞吉謂三已變上來之三成坎象曰以正志也象曰嘉遯貞吉以正志也侯果曰時否德剛雖遯中正嘉遯者也故曰貞吉遯而得正則羣小應命所謂紐以紊之剛正羣小之志則殷之髙宗當此爻矣"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九肥遯无不利",
+      "start_char": 1494,
+      "end_char": 1678,
+      "char_count": 184,
+      "line_count": 21,
+      "preview": "上九肥遯无不利虞翻曰乾盈為肥二不及上故肥遯无不利故象曰无所疑也象曰肥遯无不利无所疑也侯果曰最處外極无應於内心无疑戀超世髙舉果行育德安時无悶遯之肥也故曰肥遯无不利則潁濱巢許當此爻矣序卦曰物不可以"
+    }
+  ]
+}

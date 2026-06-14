@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 9,
+  "name": "小畜",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/009_小畜.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/009_小畜.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/009_小畜.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_016.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_016.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/09小畜",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 325,
+      "char_count": 323,
+      "line_count": 17,
+      "preview": "䷈(乾下/巽上)小畜亨注不能畜大止健剛志故行是以亨密雲不雨自我西郊音義(畜本又作蓄同敕六反積也聚也卦/内皆同鄭許六反養也巽宫一世卦)疏(正義曰小畜亨者但小有所畜唯畜九三而已初九九/二猶剛健得行"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰小畜柔得位而上下應之曰小畜注謂六四也成",
+      "start_char": 325,
+      "end_char": 605,
+      "char_count": 278,
+      "line_count": 23,
+      "preview": "彖曰小畜柔得位而上下應之曰小畜注謂六四也成卦之義在此爻也體无二陰以分其應故上下應之也旣得其位而上下應之三不能陵小畜之義健而巽剛中而志行乃亨密雲不雨尚往也自我西郊施未行也注小畜之勢足作密雲乃自我"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九之善畜則能雨明矣故舉一卦而論之能爲小畜",
+      "start_char": 605,
+      "end_char": 1492,
+      "char_count": 885,
+      "line_count": 45,
+      "preview": "上九之善畜則能雨明矣故舉一卦而論之能爲小畜密雲而已陰茍不足以固陽則雖復至盛密雲自我西郊故不能雨也雨之未下卽施之未行也彖全論一卦之體故曰密雲不雨象各言一爻之德故曰旣雨旣處也音義(施始䜴反注皆同陽"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰風行天上小畜君子以懿文德注未能行其施者",
+      "start_char": 1492,
+      "end_char": 1802,
+      "char_count": 308,
+      "line_count": 15,
+      "preview": "象曰風行天上小畜君子以懿文德注未能行其施者故可以懿文徳而已疏(正義曰君子以懿文徳者懿美/也以於其時施未得行喻君子)(之人但修美文徳待時而𤼵風爲號令若風行天下則/施附於物不得云施未行也今風在天上"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九復自道何其咎吉注處乾之始以升巽初四爲已",
+      "start_char": 1802,
+      "end_char": 1944,
+      "char_count": 140,
+      "line_count": 9,
+      "preview": "初九復自道何其咎吉注處乾之始以升巽初四爲已應不距已者也以陽升陰復自其道順而无違何所犯咎得義之吉象曰復自道其義吉也疏(正義曰處乾之/始以升巽初四)(爲已應以陽升陰反復於上自用已道四則順而无違/於"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二牽復吉注處乾之中以升巽五五非畜極非固已",
+      "start_char": 1944,
+      "end_char": 2122,
+      "char_count": 176,
+      "line_count": 11,
+      "preview": "九二牽復吉注處乾之中以升巽五五非畜極非固已者也雖不能若陰之不違可牽以𫉬復是以吉也象曰牽復在中亦不自失也疏(正義曰牽謂牽連復謂反復/二欲徃五五非止畜之極不)(閉固於已可自牽連反復於上而得吉也象曰"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三輿說輻夫妻反目注上爲畜盛不可牽征以斯而",
+      "start_char": 2122,
+      "end_char": 2372,
+      "char_count": 248,
+      "line_count": 15,
+      "preview": "九三輿說輻夫妻反目注上爲畜盛不可牽征以斯而進故必說輻也已爲陽極上爲陰長畜於陰長不能自復方之夫妻反目之義也象曰夫妻反目不能正室也音義(輿音餘輻音福本亦作輹音服馬云/車下縛也鄭云伏菟長之丈反下同)"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四有孚血去惕出无咎注夫言血者陽犯陰也四乘",
+      "start_char": 2372,
+      "end_char": 2721,
+      "char_count": 347,
+      "line_count": 19,
+      "preview": "六四有孚血去惕出无咎注夫言血者陽犯陰也四乘於三近不相得三務於進而已隔之將懼侵克者也上亦惡三而能制焉志與上合共同斯誠三雖逼已而不能犯故得血去懼除保无咎也象曰有孚惕出上合志也音義(血如字馬云當作恤"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五有孚攣如富以其鄰注處得尊位不疑於二來而",
+      "start_char": 2721,
+      "end_char": 4267,
+      "char_count": 1546,
+      "line_count": 89,
+      "preview": "九五有孚攣如富以其鄰注處得尊位不疑於二來而不距二牽已攣不爲專固有孚攣如之謂也以陽居陽處實者也居盛處實而不專固富以其鄰者也象曰有孚攣如不獨富也音義(攣力專反馬云連也徐又力/轉反子夏𫝊作戀云思也)"
+    }
+  ]
+}

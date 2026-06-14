@@ -1,0 +1,205 @@
+{
+  "lesson": "p11",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 96,
+  "selected_count": 9,
+  "selected_dir": "keyframes_model_selected/p11",
+  "selected": [
+    {
+      "frame": "frame_0012.jpg",
+      "timestamp": "11:00",
+      "reason": "开始板书，出现上下、位、始、终等基本概念",
+      "keywords": [
+        "上下",
+        "位",
+        "始终"
+      ],
+      "selected_path": "keyframes_model_selected/p11/frame_0012.jpg"
+    },
+    {
+      "frame": "frame_0016.jpg",
+      "timestamp": "15:00",
+      "reason": "详细标出六爻位置（初、二、三、四、五、上）及得位概念",
+      "keywords": [
+        "爻位",
+        "得位",
+        "初上"
+      ],
+      "selected_path": "keyframes_model_selected/p11/frame_0016.jpg"
+    },
+    {
+      "frame": "frame_0024.jpg",
+      "timestamp": "23:00",
+      "reason": "板书增加相应、失位等卦爻关系分析",
+      "keywords": [
+        "相应",
+        "失位",
+        "卦爻关系"
+      ],
+      "selected_path": "keyframes_model_selected/p11/frame_0024.jpg"
+    },
+    {
+      "frame": "frame_0031.jpg",
+      "timestamp": "30:00",
+      "reason": "明确列出三才（天、人、地）与爻位的对应关系",
+      "keywords": [
+        "三才",
+        "天人地"
+      ],
+      "selected_path": "keyframes_model_selected/p11/frame_0031.jpg"
+    },
+    {
+      "frame": "frame_0041.jpg",
+      "timestamp": "40:00",
+      "reason": "擦除前第一部分板书的最完整状态，包含所有卦爻位图解",
+      "keywords": [
+        "综合图解",
+        "卦爻位"
+      ],
+      "selected_path": "keyframes_model_selected/p11/frame_0041.jpg"
+    },
+    {
+      "frame": "frame_0046.jpg",
+      "timestamp": "45:00",
+      "reason": "擦黑板后开始新主题，板书乾卦与龙的意象",
+      "keywords": [
+        "乾卦",
+        "龙"
+      ],
+      "selected_path": "keyframes_model_selected/p11/frame_0046.jpg"
+    },
+    {
+      "frame": "frame_0048.jpg",
+      "timestamp": "47:00",
+      "reason": "进一步展开乾卦，画出卦画并讲解",
+      "keywords": [
+        "乾卦",
+        "卦画",
+        "九"
+      ],
+      "selected_path": "keyframes_model_selected/p11/frame_0048.jpg"
+    },
+    {
+      "frame": "frame_0051.jpg",
+      "timestamp": "50:00",
+      "reason": "完整展示易经六爻位结构与天地人三才对应的核心板书图解",
+      "keywords": [
+        "六爻",
+        "爻位",
+        "三才",
+        "天地人"
+      ],
+      "selected_path": "keyframes_model_selected/p11/frame_0051.jpg"
+    },
+    {
+      "frame": "frame_0094.jpg",
+      "timestamp": "93:00",
+      "reason": "讲者在板书左下方新增补充了关于“进退”等动态变化的文字说明",
+      "keywords": [
+        "进退"
+      ],
+      "selected_path": "keyframes_model_selected/p11/frame_0094.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0012.jpg",
+          "timestamp": "11:00",
+          "reason": "开始板书，出现上下、位、始、终等基本概念",
+          "keywords": [
+            "上下",
+            "位",
+            "始终"
+          ]
+        },
+        {
+          "frame": "frame_0016.jpg",
+          "timestamp": "15:00",
+          "reason": "详细标出六爻位置（初、二、三、四、五、上）及得位概念",
+          "keywords": [
+            "爻位",
+            "得位",
+            "初上"
+          ]
+        },
+        {
+          "frame": "frame_0024.jpg",
+          "timestamp": "23:00",
+          "reason": "板书增加相应、失位等卦爻关系分析",
+          "keywords": [
+            "相应",
+            "失位",
+            "卦爻关系"
+          ]
+        },
+        {
+          "frame": "frame_0031.jpg",
+          "timestamp": "30:00",
+          "reason": "明确列出三才（天、人、地）与爻位的对应关系",
+          "keywords": [
+            "三才",
+            "天人地"
+          ]
+        },
+        {
+          "frame": "frame_0041.jpg",
+          "timestamp": "40:00",
+          "reason": "擦除前第一部分板书的最完整状态，包含所有卦爻位图解",
+          "keywords": [
+            "综合图解",
+            "卦爻位"
+          ]
+        },
+        {
+          "frame": "frame_0046.jpg",
+          "timestamp": "45:00",
+          "reason": "擦黑板后开始新主题，板书乾卦与龙的意象",
+          "keywords": [
+            "乾卦",
+            "龙"
+          ]
+        },
+        {
+          "frame": "frame_0048.jpg",
+          "timestamp": "47:00",
+          "reason": "进一步展开乾卦，画出卦画并讲解",
+          "keywords": [
+            "乾卦",
+            "卦画",
+            "九"
+          ]
+        }
+      ],
+      "dropped_summary": "大量帧为纯讲者画面、黑板空白或与已选关键帧板书内容高度重复",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0051.jpg",
+          "timestamp": "50:00",
+          "reason": "完整展示易经六爻位结构与天地人三才对应的核心板书图解",
+          "keywords": [
+            "六爻",
+            "爻位",
+            "三才",
+            "天地人"
+          ]
+        },
+        {
+          "frame": "frame_0094.jpg",
+          "timestamp": "93:00",
+          "reason": "讲者在板书左下方新增补充了关于“进退”等动态变化的文字说明",
+          "keywords": [
+            "进退"
+          ]
+        }
+      ],
+      "dropped_summary": "大部分画面板书核心内容保持静态，仅为讲者指示位置或站位发生变化，属于高度重复帧",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "96 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

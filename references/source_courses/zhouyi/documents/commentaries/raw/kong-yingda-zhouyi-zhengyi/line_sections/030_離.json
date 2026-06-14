@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 30,
+  "name": "離",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/030_離.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/030_離.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/030_離.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_020.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_020.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/30離",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 606,
+      "char_count": 604,
+      "line_count": 33,
+      "preview": "䷝(離下/離上)離利貞亨注離之為卦以柔為正故必貞而後乃亨故曰利貞亨也畜牝牛吉注柔處于内而履正中牝之善也外彊而内順牛之善也離之為體以柔順為主者也故不可以畜剛猛之物而吉於畜牝牛也音義(離列池/反麗"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰離麗也注麗猶著也各得所著之宜日月麗乎天",
+      "start_char": 606,
+      "end_char": 1198,
+      "char_count": 590,
+      "line_count": 31,
+      "preview": "彖曰離麗也注麗猶著也各得所著之宜日月麗乎天百穀草木麗乎土重明以麗乎正乃化成天下柔麗乎中正故亨是以畜牝牛吉也注柔著于中正乃得通也柔通之吉極於畜牝牛不能及剛猛也音義(著直畧反/卦内同草)(木麗之麗"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰明兩作離大人以繼明照于四方注繼謂不絶也",
+      "start_char": 1198,
+      "end_char": 1555,
+      "char_count": 355,
+      "line_count": 17,
+      "preview": "象曰明兩作離大人以繼明照于四方注繼謂不絶也明照相繼不絶曠也音義(作鄭云起也荀云用也明/照相繼一本無明照二字)疏(正義曰明両作離者離為日日為明今有上下二體故/云明両作離也案八純之卦論象不同各因卦"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九履錯然敬之无咎注錯然者警慎之貌也處離之",
+      "start_char": 1555,
+      "end_char": 1847,
+      "char_count": 290,
+      "line_count": 15,
+      "preview": "初九履錯然敬之无咎注錯然者警慎之貌也處離之始將進而盛未在既濟故宜慎其所履以敬為務辟其咎也象曰履錯之敬以辟咎也音義(錯鄭徐七各反馬/七路反警京領反)(辟音避/象同)疏(正義曰履錯然者身處離初将欲"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二黄離元吉注居中得位以柔處柔履文明之盛而",
+      "start_char": 1847,
+      "end_char": 1938,
+      "char_count": 89,
+      "line_count": 5,
+      "preview": "六二黄離元吉注居中得位以柔處柔履文明之盛而得其中故曰黄離元吉也象曰黄離元吉得中道也疏(正義曰黄者中色離者文明居中得位而處於文明/故元吉也故象云得中道以其得中央黄色之道也)"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三日昃之離不鼓缶而歌則大耋之嗟凶注嗟憂歎",
+      "start_char": 1938,
+      "end_char": 2271,
+      "char_count": 331,
+      "line_count": 19,
+      "preview": "九三日昃之離不鼓缶而歌則大耋之嗟凶注嗟憂歎之辭也處下離之終明在將沒故曰日昃之離也明在將終若不委之於人養志无為則至於老而有嗟凶故曰不鼔缶而歌則大耋之嗟凶也象曰日昃之離何可久也音義(&KR0628"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四突如其來如焚如死如棄如注處於明道始變之",
+      "start_char": 2271,
+      "end_char": 2578,
+      "char_count": 305,
+      "line_count": 19,
+      "preview": "九四突如其來如焚如死如棄如注處於明道始變之際昬而始曉沒而始出故曰突如其來如其明始進其炎始盛故曰焚如逼近至尊履非其位欲進其盛以炎其上命必不終故曰死如違離之義无應无承衆所不容故曰棄如也象曰突如其來"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五出涕沱若戚嗟若吉注履非其位不勝所履以柔",
+      "start_char": 2578,
+      "end_char": 2991,
+      "char_count": 411,
+      "line_count": 23,
+      "preview": "六五出涕沱若戚嗟若吉注履非其位不勝所履以柔乗剛不能制下下剛而進將來害已憂傷之深至于沱嗟也然所麗在尊四為逆首憂傷至深衆之所助故乃沱嗟而𫉬吉也象曰六五之吉離王公也音義(出如字/徐尺遂)(反王嗣宗勑"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九王用出征有嘉折首𫉬匪其醜无咎注離麗也各",
+      "start_char": 2991,
+      "end_char": 3357,
+      "char_count": 366,
+      "line_count": 49,
+      "preview": "上九王用出征有嘉折首𫉬匪其醜无咎注離麗也各得安其所麗謂之離處離之極離道已成則除其非𩔖以去民害王用出征之時也故必有嘉折首𫉬匪其醜乃得无咎也象曰王用出征以正邦也音義(折徐之舌/反注同去)(羌呂反以"
+    }
+  ]
+}

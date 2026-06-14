@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 64,
+  "name": "未濟",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/064_未濟.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/064_未濟.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/064_未濟.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_012.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_012.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷12",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 223,
+      "char_count": 221,
+      "line_count": 25,
+      "preview": "䷿(坎下/離上)未濟亨虞翻曰否二之五也柔得中天地交故亨濟成也六爻皆錯故稱未濟也小狐汔濟虞翻曰否艮為小狐汔幾也濟濟渡狐濟幾度而濡其尾未出中也濡其尾无攸利虞翻曰艮為尾狐獸之長尾者也尾謂二在坎水中故"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰未濟亨柔得中也",
+      "start_char": 223,
+      "end_char": 501,
+      "char_count": 276,
+      "line_count": 29,
+      "preview": "彖曰未濟亨柔得中也荀爽曰柔上居五與陽合同故亨也小狐汔濟未出中也虞翻曰謂二未變在坎中也○干寳曰狐野獸之妖者以喻禄父中謂二也困而猶處中故也此以記紂雖亡國禄父猶得封矣濡其尾无攸利不續終也虞翻曰否隂消"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰火在水上未濟",
+      "start_char": 501,
+      "end_char": 657,
+      "char_count": 154,
+      "line_count": 17,
+      "preview": "象曰火在水上未濟侯果曰火性炎上水性潤下雖復同體功不相成所以未濟也故君子愼辯物宜居之以道令其功用相得則物咸濟矣君子以慎辯物居方虞翻曰君子否乾也艮為慎辨辯别也物謂乾陽物也坤隂也艮為居坤為方乾别五以"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六濡其尾吝",
+      "start_char": 657,
+      "end_char": 752,
+      "char_count": 93,
+      "line_count": 11,
+      "preview": "初六濡其尾吝虞翻曰應在四故濡其尾失位故吝象曰濡其尾亦不知極也案四在五後故稱尾極中也謂四居坎中以濡其尾是不知極也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二曳其輪貞吉",
+      "start_char": 752,
+      "end_char": 907,
+      "char_count": 153,
+      "line_count": 15,
+      "preview": "九二曳其輪貞吉姚信曰坎為曳為輪兩隂夾陽輪之象也二應於五而隔於四止而據初故曳其輪處中而行故曰貞吉○干寳曰坎為輪離為牛牛曳輪上以承五命猶東蕃之諸侯共攻三監以康周道故曰貞吉也象曰九二貞吉中以行正也虞"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三未濟征凶利涉大川",
+      "start_char": 907,
+      "end_char": 1081,
+      "char_count": 172,
+      "line_count": 17,
+      "preview": "六三未濟征凶利涉大川荀爽曰未濟者未成也女在外男在内婚姻未成征上從四則凶利下從坎故利涉大川矣象曰未濟征凶位不當也干寳曰吉凶者言乎其失得也禄父反叛管蔡與亂兵連三年誅及骨肉故曰未濟征凶平剋四國以濟大"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四貞吉悔亡",
+      "start_char": 1081,
+      "end_char": 1228,
+      "char_count": 145,
+      "line_count": 17,
+      "preview": "九四貞吉悔亡虞翻曰動正得位故吉而悔亡矣震用伐鬼方三年有賞于大國虞翻曰變之震體師坤為鬼方故震用伐鬼方坤為年為大邦陽稱賞四在坤中體旣濟離三故三年有賞于大國象曰貞吉悔亡志行也案坎為志震為行四坎變震故"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五貞吉无悔",
+      "start_char": 1228,
+      "end_char": 1413,
+      "char_count": 183,
+      "line_count": 21,
+      "preview": "六五貞吉无悔虞翻曰之正則吉故貞吉无悔君子之光有孚吉虞翻曰動之乾離為光故君子之光也孚謂二二變應已得有之故有孚吉坎稱孚也○干寳曰以六居五周公攝政之象也故曰貞吉无悔制禮作樂復子明辟天下乃眀其道乃信其"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九有孚于飲酒无咎濡其首有孚失是",
+      "start_char": 1413,
+      "end_char": 1608,
+      "char_count": 195,
+      "line_count": 29,
+      "preview": "上九有孚于飲酒无咎濡其首有孚失是虞翻曰坎為孚謂四也上之三介四故有孚飲酒流頤中故有孚于飲酒終變之正故无咎乾為首五動首在酒中失位故濡其首矣孚信是正也六位失政故有孚失是謂若殷紂沈湎于酒以失天下也象曰"
+    }
+  ]
+}

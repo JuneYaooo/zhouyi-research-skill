@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 23,
+  "name": "剝",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/023_剝.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/023_剝.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/023_剝.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_005.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_005.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷05",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 83,
+      "char_count": 81,
+      "line_count": 7,
+      "preview": "䷖(坤下/艮上)剝不利有攸往虞翻曰隂消乾也與夬旁通以柔變剛小人道長子弑其父臣弑其君故不利有攸往也"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰剥剥也",
+      "start_char": 83,
+      "end_char": 331,
+      "char_count": 246,
+      "line_count": 29,
+      "preview": "彖曰剥剥也盧氏曰此本乾卦羣隂剥陽故曰為剥也柔變剛也荀爽曰謂隂外變五五者至尊為隂所變故曰剥也不利有攸往小人長也鄭𤣥曰隂氣侵陽上至於五萬物零落故謂之剥也五隂一陽小人極盛君子不可有所之故不利有攸往也"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山附於地剥",
+      "start_char": 331,
+      "end_char": 462,
+      "char_count": 129,
+      "line_count": 15,
+      "preview": "象曰山附於地剥陸績曰艮為山坤為地山附於地謂髙附於卑貴附於賤君不能制臣也上以厚下安宅虞翻曰上君也宅居也山高絶於地今附地者眀被剥矣屬地時也君當厚錫於下賢當卑降於愚然後得安其居"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六剥牀以足蔑貞凶",
+      "start_char": 462,
+      "end_char": 618,
+      "char_count": 154,
+      "line_count": 15,
+      "preview": "初六剥牀以足蔑貞凶虞翻曰此卦坤變乾也動初成巽巽木為牀復震在下為足故剥牀以足蔑无貞正也失位无應故蔑貞凶震在隂下象曰以滅下也象曰剥牀以足以滅下也虞翻曰蔑滅也坤所以載物牀所以安人在下故稱足先從下剥漸"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二剥牀以辯蔑貞凶",
+      "start_char": 618,
+      "end_char": 782,
+      "char_count": 162,
+      "line_count": 17,
+      "preview": "六二剥牀以辯蔑貞凶虞翻曰指間稱辯剥剥二成艮艮為指二在指間故剥牀以辯无應在剥故蔑貞凶也象曰剥牀以辯未有與也鄭𤣥曰足上稱辯謂近膝之下屈則相近申則相遠故謂之辯辯分也○崔憬曰今以牀言之則辯當在第足之間"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三剥之无咎象曰剥之无咎失上下也",
+      "start_char": 782,
+      "end_char": 858,
+      "char_count": 74,
+      "line_count": 7,
+      "preview": "六三剥之无咎象曰剥之无咎失上下也荀爽曰衆皆剥陽三獨應上无剥害意是以无咎故曰失上下也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四剥牀以膚凶",
+      "start_char": 858,
+      "end_char": 1046,
+      "char_count": 186,
+      "line_count": 19,
+      "preview": "六四剥牀以膚凶虞翻曰辯上稱膚艮為膚以隂變陽至四乾毁故剥牀以膚臣弑君子弑父故凶矣○王肅曰在下而安人者牀也在上而處牀者人也坤以象牀艮以象人牀剥盡以及人身為敗滋深害莫甚焉故曰剥牀以膚凶也象曰剥牀以膚"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五貫魚以宫人寵无不利",
+      "start_char": 1046,
+      "end_char": 1306,
+      "char_count": 258,
+      "line_count": 25,
+      "preview": "六五貫魚以宫人寵无不利虞翻曰剥消觀五巽為魚為繩艮手持繩貫巽故貫魚也艮為宮室人謂乾五以隂代陽五貫乾為寵人隂得麗之故以宮人寵動得正成觀故无不利也○何妥曰夫剥之為卦下比五隂駢頭相次似貫魚也魚為隂物以"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九碩果不食君子得輿小人剥廬",
+      "start_char": 1306,
+      "end_char": 1541,
+      "char_count": 235,
+      "line_count": 23,
+      "preview": "上九碩果不食君子得輿小人剥廬虞翻曰艮為碩果謂三已復位有頤象頤中无物故不食也夬乾為君子為德坤為車為民乾在坤故以德為車小人謂坤艮為廬上變滅艮坤隂迷亂故小人剥廬也象曰君子得輿民所載也小人剥廬終不可用"
+    }
+  ]
+}

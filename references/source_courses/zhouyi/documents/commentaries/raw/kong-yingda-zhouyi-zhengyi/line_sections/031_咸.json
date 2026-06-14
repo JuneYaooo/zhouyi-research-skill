@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 31,
+  "name": "咸",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/031_咸.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/031_咸.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/031_咸.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_022.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_022.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/31咸",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 531,
+      "char_count": 529,
+      "line_count": 27,
+      "preview": "䷞(艮下/兌上)咸亨利貞取女吉音義(咸如字彖云感也兌宫三世/卦取七具反本亦作娶音同)疏(正義曰先儒以易之舊題分自此以上三十卦爲上經/巳下三十四卦爲下經序卦至此又别起端首先儒皆)(以上經明天道下"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰咸感也柔上而剛下二氣感應以相與注是以亨",
+      "start_char": 531,
+      "end_char": 1194,
+      "char_count": 661,
+      "line_count": 37,
+      "preview": "彖曰咸感也柔上而剛下二氣感應以相與注是以亨也止而說注故利貞也男下女注取女吉也是以亨利貞取女吉也天地感而萬物化生注二氣相與乃化生也聖人感人心而天下和平觀其所感而天地萬物之情可見矣注天地萬物之情見"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山上有澤咸君子以虛受人注以虛受人物乃感",
+      "start_char": 1194,
+      "end_char": 1304,
+      "char_count": 108,
+      "line_count": 5,
+      "preview": "象曰山上有澤咸君子以虛受人注以虛受人物乃感應疏(正義曰山上有澤咸澤性下流能潤於下山體上/承能受其潤以山感澤所以爲咸君子以虚受人)(者君子法此咸卦下山上澤故能空虛其懷不自/有實受納於物无所棄遺以"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六咸其拇注處咸之初爲感之始所感在末故有志",
+      "start_char": 1304,
+      "end_char": 1614,
+      "char_count": 308,
+      "line_count": 15,
+      "preview": "初六咸其拇注處咸之初爲感之始所感在末故有志而巳如其本實未至傷靜象曰咸其拇志在外也注四屬外卦音義(拇茂后反馬鄭薛云足大指也/子夏作&KR2129;荀作母云陰位之尊)疏(正義曰/咸其拇)(者拇是足"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二咸其腓凶居吉注咸道轉進離拇升腓腓體動躁",
+      "start_char": 1614,
+      "end_char": 1950,
+      "char_count": 334,
+      "line_count": 19,
+      "preview": "六二咸其腓凶居吉注咸道轉進離拇升腓腓體動躁者也感物以躁凶之道也由躁故凶居則吉矣處不乘剛故可以居而獲吉象曰雖凶居吉順不害也注陰而爲居順之道也不躁而居順不害也音義(腓房非反鄭/云膊賜也膊)(音市臠"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三咸其股執其隨往吝注股之爲物隨足者也進不",
+      "start_char": 1950,
+      "end_char": 2233,
+      "char_count": 281,
+      "line_count": 17,
+      "preview": "九三咸其股執其隨往吝注股之爲物隨足者也進不能制動退不能靜處所感在股志在隨人者也志在隨人所執亦以賤矣用斯以往吝其宜也象曰咸其股亦不處也志在隨人所執下也音義(股音/古)疏(正義曰咸其/股執其隨往)"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四貞吉悔亡憧憧往來朋從爾思注處上卦之初應",
+      "start_char": 2233,
+      "end_char": 2716,
+      "char_count": 481,
+      "line_count": 29,
+      "preview": "九四貞吉悔亡憧憧往來朋從爾思注處上卦之初應下卦之始居體之中在股之上二體始相交感以通其志心神始感者也凡物始感而不以之於正則至於害故必貞然後乃吉吉然後乃得亡其悔也始在於感未盡感極不能至於无思以得其"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五咸其脢无悔注脢者心之上口之下進不能大感",
+      "start_char": 2716,
+      "end_char": 3065,
+      "char_count": 347,
+      "line_count": 17,
+      "preview": "九五咸其脢无悔注脢者心之上口之下進不能大感退亦不爲无志其志淺末故无悔而巳象曰咸其脢志末也音義(脢武杯反又音每心之上口之下也鄭云背/脊肉也說文同王肅又音灰廣雅云胂謂之)(脢胂音/以人反)疏(正義"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六咸其輔頰舌注咸道轉末故在口舌言語而巳象",
+      "start_char": 3065,
+      "end_char": 3366,
+      "char_count": 301,
+      "line_count": 17,
+      "preview": "上六咸其輔頰舌注咸道轉末故在口舌言語而巳象曰咸其輔頰舌滕口說也注輔頰舌者所以爲語之具也咸其輔頰舌則滕口說也憧憧往來猶未光大況在滕口薄可知也音義(輔如字馬云上頷也虞作䩉云耳/目之間頰兼叶反盂作俠"
+    }
+  ]
+}

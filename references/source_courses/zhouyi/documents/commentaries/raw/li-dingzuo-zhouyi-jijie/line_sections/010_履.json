@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 10,
+  "name": "履",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/010_履.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/010_履.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/010_履.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_003.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_003.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷03",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 109,
+      "char_count": 107,
+      "line_count": 9,
+      "preview": "䷉(兊下/乾上)履虎尾不咥人亨虞翻曰謂變訟初為兊也與謙旁通以坤履乾以柔履剛謙坤為虎艮為尾乾為人乾兊乘謙震足蹈艮故履虎尾兌悦而應虎口與上絶故不咥人剛當位故通俗儒皆以兊為虎乾履兌非也兊剛鹵非柔也"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰履柔履剛也",
+      "start_char": 109,
+      "end_char": 487,
+      "char_count": 376,
+      "line_count": 39,
+      "preview": "彖曰履柔履剛也虞翻曰坤柔乾剛謙坤籍乾故柔履剛○荀爽曰謂三履二也二五无應故无元以乾履兊故有通六三履二非和正故云利貞也説而應乎乾虞翻曰説兌也眀兌不履乾故言應也○九家易曰動來為兌而應上故曰説而應乎乾"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰上天下澤履君子以辯上下定民志",
+      "start_char": 487,
+      "end_char": 557,
+      "char_count": 68,
+      "line_count": 7,
+      "preview": "象曰上天下澤履君子以辯上下定民志虞翻曰君子謂乾辯别也乾天為上兌澤為下謙坤為民坎為志謙時坤在乾上變而為履故辯上下定民志也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九素履往无咎",
+      "start_char": 557,
+      "end_char": 697,
+      "char_count": 138,
+      "line_count": 13,
+      "preview": "初九素履往无咎虞翻曰應在巽為白故素履四失位變往得正故往无咎初已得正使四獨變在外稱往象曰獨行願也象曰素履之往獨行願也荀爽曰初九者潛位隱而未見行而未成素履者謂布衣之士未得居位獨行禮義不失其正故无咎"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二履道坦坦幽人貞吉",
+      "start_char": 697,
+      "end_char": 823,
+      "char_count": 124,
+      "line_count": 13,
+      "preview": "九二履道坦坦幽人貞吉虞翻曰二失位變成震為道為大塗故履道坦坦訟時二在坎獄中故稱幽人之正得位震出兊悅幽人喜笑故貞吉也象曰幽人貞吉中不自亂也虞翻曰雖幽訟獄中終辯得正故不自亂"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三眇能視跛能履",
+      "start_char": 823,
+      "end_char": 1272,
+      "char_count": 447,
+      "line_count": 47,
+      "preview": "六三眇能視跛能履虞翻曰離目不正兌為小故眇而視視上應也訟坎為曵變震時為足足曵故跛而履俗儒多以兌刑為跛兌折震足為刑人見刑斷足者非為跛也履虎尾咥人凶虞翻曰艮為尾在兌下故履虎尾位在虎口中故咥人凶旣跛又"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四履虎尾愬愬終吉",
+      "start_char": 1272,
+      "end_char": 1402,
+      "char_count": 128,
+      "line_count": 13,
+      "preview": "九四履虎尾愬愬終吉虞翻曰體與下絶四多懼故愬愬變體坎得位承五應初故終吉象曰志行也象曰愬愬終吉志行也侯果曰愬愬恐懼也履乎兌主履虎尾也逼近至尊故恐懼以其恐懼故終吉也執乎樞密故志行也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五夬履貞厲",
+      "start_char": 1402,
+      "end_char": 1535,
+      "char_count": 131,
+      "line_count": 13,
+      "preview": "九五夬履貞厲虞翻曰謂三上已變體夬象故夬履四變五在坎中也為上所乘故貞厲象曰位正當也象曰夬履貞厲位正當也干寳曰夬決也居中履正為履貴主萬方所履一決於前恐決失正恒懼危厲故曰夬履貞厲位正當也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九視履考祥其旋元吉",
+      "start_char": 1535,
+      "end_char": 1691,
+      "char_count": 156,
+      "line_count": 29,
+      "preview": "上九視履考祥其旋元吉虞翻曰應在三三先視上故上亦視三故曰視履考祥矣考稽祥善也乾為積善故考祥三上易位故其旋元吉象曰大有慶也象曰元吉在上大有慶也盧氏曰王者履禮於上則萬方有慶於下周易集解卷三"
+    }
+  ]
+}

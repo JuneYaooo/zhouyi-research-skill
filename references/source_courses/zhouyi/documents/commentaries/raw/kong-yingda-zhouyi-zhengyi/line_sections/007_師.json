@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 7,
+  "name": "師",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/007_師.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/007_師.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/007_師.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_016.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_016.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/07師",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 256,
+      "char_count": 254,
+      "line_count": 15,
+      "preview": "䷆(坎下/坤上)師貞丈人吉无咎丈人嚴莊之稱也爲師之正丈人乃吉也興役動衆无功罪也故吉乃无咎也音義(師彖/云衆)(也馬云二千五百人爲師坎宫歸魂卦貞丈人/絶句丈人鄭云能以法度長於人稱尺證反)疏(正義"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰師衆也貞正也能以衆正可以王矣剛中而應行",
+      "start_char": 256,
+      "end_char": 633,
+      "char_count": 375,
+      "line_count": 19,
+      "preview": "彖曰師衆也貞正也能以衆正可以王矣剛中而應行險而順以此毒天下而民從之吉又何咎矣注毒猶役也音義(王如字物歸往也徐又往/況反毒徒篤反馬云治也)疏(正義曰師衆也貞/正也能以衆正可)(以王矣者此釋師卦之"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰地中有水師君子以容民畜衆音義(畜敕六反聚/也王肅許六)",
+      "start_char": 633,
+      "end_char": 853,
+      "char_count": 218,
+      "line_count": 11,
+      "preview": "象曰地中有水師君子以容民畜衆音義(畜敕六反聚/也王肅許六)(反養/也)疏(正義曰君子以容民畜衆者言君子法此師卦/容納其民畜養其衆若爲人除害使衆得寧此)(則容民畜衆也又爲師之主雖尚威嚴當赦其小過"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六師出以律否臧凶注爲師之始齊師者也齊衆以",
+      "start_char": 853,
+      "end_char": 1381,
+      "char_count": 526,
+      "line_count": 27,
+      "preview": "初六師出以律否臧凶注爲師之始齊師者也齊衆以律失律則散故師出以律律不可失失律而臧何異於否失令有功法所不赦故師出不以律否臧皆凶象曰師出以律失律凶也音義(否音鄙惡也注同馬鄭王/肅方有反臧作郎反善也)"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二在師中吉无咎王三錫命注以剛居中而應於上",
+      "start_char": 1381,
+      "end_char": 1822,
+      "char_count": 439,
+      "line_count": 25,
+      "preview": "九二在師中吉无咎王三錫命注以剛居中而應於上在師而得其中者也承上之寵爲師之主任大役重无功則凶故吉乃无咎也行師得吉莫善懐邦邦懐衆服錫莫重焉故乃得成命象曰在師中吉承天寵也王三錫命懐萬邦也音義(錫星歴"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三師或輿尸凶注以隂處陽以柔乘剛進則无應退",
+      "start_char": 1822,
+      "end_char": 1959,
+      "char_count": 135,
+      "line_count": 7,
+      "preview": "六三師或輿尸凶注以隂處陽以柔乘剛進則无應退无所守以此用師宜𫉬輿尸之凶象曰師或輿尸大无功也疏(正義曰以陰處陽以柔乘剛進无所應退无所/守以此用師或有輿尸之凶象曰大无功也者)(釋輿尸之義以其輿尸則大"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四師左次无咎注得位而无應无應不可以行得位",
+      "start_char": 1959,
+      "end_char": 2182,
+      "char_count": 221,
+      "line_count": 13,
+      "preview": "六四師左次无咎注得位而无應无應不可以行得位則可以處故左次之而无咎也行師之法欲右背高故左次之象曰左次无咎未失常也注雖不能有𫉬足以不失其常也音義(背音/佩)疏(正義曰六四得位而无應无/應不可以行得"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五田有禽利執言无咎長子帥師弟子輿尸貞凶注",
+      "start_char": 2182,
+      "end_char": 2708,
+      "char_count": 524,
+      "line_count": 29,
+      "preview": "六五田有禽利執言无咎長子帥師弟子輿尸貞凶注處師之時柔得尊位陰不先唱柔不犯物犯而後應往必得直故田有禽也物先犯已故可以執言而无咎也柔非軍帥陰非剛武故不躬行必以授也授不得正則衆不從故長子帥師可也弟子"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六大君有命開國承家小人勿用注處師之極師之",
+      "start_char": 2708,
+      "end_char": 2911,
+      "char_count": 203,
+      "line_count": 11,
+      "preview": "上六大君有命開國承家小人勿用注處師之極師之終也大君之命不失功也開國承家以寧邦也小人勿用非其道也象曰大君有命以正功也小人勿用必亂邦也疏(正義曰大君有命者上六處師之極是師之終/竞也大君謂天子也言天"
+    }
+  ]
+}

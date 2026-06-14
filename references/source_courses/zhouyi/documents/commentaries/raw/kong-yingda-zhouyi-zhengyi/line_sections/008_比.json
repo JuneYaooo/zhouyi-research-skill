@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 8,
+  "name": "比",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/008_比.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/008_比.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/008_比.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_016.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_016.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/08比",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 276,
+      "char_count": 274,
+      "line_count": 15,
+      "preview": "䷇(坤下/坎上)比吉原筮元永貞无咎不寧方來後夫凶音義(比毗志/反卦内)(並同彖云輔也序卦云比也子夏𫝊云地得水而/柔水得地而流故曰比徐又補履反坤宫歸魂卦)疏(正/義)(曰比吉者謂能相親比而得其吉"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰比吉也比輔也下順從也原筮元永貞无咎以剛",
+      "start_char": 276,
+      "end_char": 394,
+      "char_count": 116,
+      "line_count": 9,
+      "preview": "彖曰比吉也比輔也下順從也原筮元永貞无咎以剛中也注處比之時將原筮以求无咎其唯元永貞乎夫羣黨相比而不以元永貞則凶邪之道也若不遇其主則雖永貞而猶未足免於咎也使永貞而无咎者其唯"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五乎不寧方來上下應也注上下无陽以分其民五",
+      "start_char": 394,
+      "end_char": 1116,
+      "char_count": 720,
+      "line_count": 39,
+      "preview": "九五乎不寧方來上下應也注上下无陽以分其民五獨處尊莫不歸之上下應之旣親且安安則不安者託焉故不寧方所以來上下應故也夫无者求有有者不求所與危者求安安者不求所保火有其炎寒者附之故已茍安焉則不寧之方皆來"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰地上有水比先王以建萬國親諸侯注萬國以比",
+      "start_char": 1116,
+      "end_char": 1261,
+      "char_count": 143,
+      "line_count": 7,
+      "preview": "象曰地上有水比先王以建萬國親諸侯注萬國以比建諸侯以比親疏(正義曰建萬國親諸侯非諸侯以下/之所爲故特云先王也建萬國謂割)(土而封建之親諸侯謂爵賞恩澤而親友之萬國據其/境域故曰建也諸侯謂其君身故云"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六有孚比之无咎有孚盈缶終來有它吉注處比之",
+      "start_char": 1261,
+      "end_char": 1692,
+      "char_count": 429,
+      "line_count": 27,
+      "preview": "初六有孚比之无咎有孚盈缶終來有它吉注處比之始爲比之首者也夫以不信爲比之首則禍莫大焉故必有孚盈缶然後乃得免比之咎故曰有孚比之无咎也處比之首應不在一心无私吝則莫不比之著信立誠盈溢乎質素之器則物終來"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二比之自内貞吉注處比之時居中得位而繋應在",
+      "start_char": 1692,
+      "end_char": 1864,
+      "char_count": 170,
+      "line_count": 11,
+      "preview": "六二比之自内貞吉注處比之時居中得位而繋應在五不能來它故得其自内貞吉而已象曰比之自内不自失也疏(正義曰比之自内貞吉者居中得位係應在/五不能使他悉來唯親比之道自在其内獨)(與五應但貞吉而已不如初六"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三比之匪人注四自外比二爲五應近不相得遠則",
+      "start_char": 1864,
+      "end_char": 2004,
+      "char_count": 138,
+      "line_count": 9,
+      "preview": "六三比之匪人注四自外比二爲五應近不相得遠則无應所與比者皆非已親故曰比之匪人象曰比之匪人不亦傷乎音義(匪非鬼反馬云非也/王肅本作匪人凶)疏(正義曰比之/匪人不亦傷)(乎者言六三所比皆非已親之人四"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四外比之貞吉注外比於五履得其位比不失賢處",
+      "start_char": 2004,
+      "end_char": 3311,
+      "char_count": 1305,
+      "line_count": 71,
+      "preview": "六四外比之貞吉注外比於五履得其位比不失賢處不失位故貞吉也象曰外比於賢以從上也疏(正義曰/六四上)(比於五欲外比也居得其位比不失賢所以貞吉凡下/體爲内上體爲外六四比五故云外比也象曰外比於)(賢以"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六比之无首凶注无首後也處卦之終是後夫也親",
+      "start_char": 3311,
+      "end_char": 3485,
+      "char_count": 174,
+      "line_count": 11,
+      "preview": "上六比之无首凶注无首後也處卦之終是後夫也親道已成无所與終爲時所棄宜其凶也象曰比之无首无所終也疏(正義曰无首凶者謂无能爲頭首他人皆/比已獨在後是親比於人无能爲頭首也)(他人皆比親道已成已獨在後衆"
+    }
+  ]
+}

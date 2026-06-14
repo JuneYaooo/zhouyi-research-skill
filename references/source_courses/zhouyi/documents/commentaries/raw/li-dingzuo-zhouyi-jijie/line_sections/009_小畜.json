@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 9,
+  "name": "小畜",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/009_小畜.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/009_小畜.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/009_小畜.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_003.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_003.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷03",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 155,
+      "char_count": 153,
+      "line_count": 17,
+      "preview": "䷈(乾下/巽上)小畜亨侯果曰四為畜主體又稱小唯九三被畜下剛皆通是以小畜亨也密雲不雨自我西郊崔憬曰雲如不雨積我西邑之郊施澤未通以眀小畜之義○案雲雨者隂之氣也今小畜五陽而一隂旣㣲少纔作宻雲故未能為"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰小畜柔得位而上下應之曰小畜",
+      "start_char": 155,
+      "end_char": 479,
+      "char_count": 322,
+      "line_count": 35,
+      "preview": "彖曰小畜柔得位而上下應之曰小畜王弼曰謂六四也成卦之義在此一爻者也體无二隂以分其應旣得其位而上下應之三不能陵小畜之義健而巽剛中而志行乃亨虞翻曰需上變為巽與豫旁通豫四之坤初為復復小陽潛所畜者少故曰"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰風行天上小畜",
+      "start_char": 479,
+      "end_char": 602,
+      "char_count": 121,
+      "line_count": 13,
+      "preview": "象曰風行天上小畜九家易曰風者天之命令也今行天上則是令未下行畜而未下小畜之義君子以懿文德虞翻曰君子謂乾懿美也逸坤為文乾為德離為眀初至四體夬為書契乾離照坤故懿文德也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九復自道何其咎吉象曰復自道其義吉也",
+      "start_char": 602,
+      "end_char": 660,
+      "char_count": 56,
+      "line_count": 5,
+      "preview": "初九復自道何其咎吉象曰復自道其義吉也虞翻曰謂從逸四之初成復卦故復自道出入无疾朋來无咎何其咎吉乾稱道也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二牽復吉",
+      "start_char": 660,
+      "end_char": 756,
+      "char_count": 94,
+      "line_count": 11,
+      "preview": "九二牽復吉崔憬曰四柔得位羣剛所應二以中和牽復自守不失於行也象曰牽復在中亦不自失也虞翻曰變應五故不自失與比二同義也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三輿説輻",
+      "start_char": 756,
+      "end_char": 997,
+      "char_count": 239,
+      "line_count": 25,
+      "preview": "九三輿説輻虞翻曰逸坤為車為輻至三成乾坤象不見故車説輻馬君及俗儒皆以乾為車非也夫妻反目虞翻曰逸震為夫為反巽為妻離為目今夫妻共在四離火動上目象不正巽多白眼夫妻反目妻當在内夫當在外今妻乘夫而出在外象"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四有孚血去惕出无咎",
+      "start_char": 997,
+      "end_char": 1131,
+      "char_count": 132,
+      "line_count": 13,
+      "preview": "六四有孚血去惕出无咎虞翻曰孚謂五逸坎為血為惕惕憂也震為出變成小畜坎象不見故血去惕出得位成五故无咎也象曰有孚惕出上合志也荀爽曰血以喻隂四隂臣象有信順五惕疾也四當去初疾出從五故曰上合志也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五有孚攣如富以其鄰",
+      "start_char": 1131,
+      "end_char": 1316,
+      "char_count": 183,
+      "line_count": 19,
+      "preview": "九五有孚攣如富以其鄰虞翻曰孚五謂二也攣引也巽為繩逸艮為手二失位五欲其變故曰攣如以及也五貴稱富鄰謂三兊西震東稱鄰三變承二故富以其鄰象曰不獨富二變為旣濟與東西鄰同義象曰有孚攣如不獨富也九家易曰有信"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九旣雨旣處尚德載婦貞厲",
+      "start_char": 1316,
+      "end_char": 1637,
+      "char_count": 321,
+      "line_count": 33,
+      "preview": "上九旣雨旣處尚德載婦貞厲虞翻曰旣已也應在三坎水零為雨巽為處謂二已變三體坎雨故旣雨旣處坎雲復天坎為車載積在坎上故上得積載巽為婦坎成巽壞故婦貞厲月幾望君子征凶虞翻曰幾近也坎月離日上已正需時成坎與離"
+    }
+  ]
+}

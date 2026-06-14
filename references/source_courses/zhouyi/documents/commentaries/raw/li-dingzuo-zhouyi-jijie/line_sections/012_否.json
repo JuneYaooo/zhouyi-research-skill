@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 12,
+  "name": "否",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/012_否.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/012_否.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/012_否.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_004.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_004.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷04",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 130,
+      "char_count": 128,
+      "line_count": 11,
+      "preview": "䷋(坤下/乾上)否之匪人不利君子貞大往小來虞翻曰隂消乾又反泰也謂三比坤滅乾以臣弑其君子弑其父故曰匪人隂來滅陽君子道消故不利君子貞隂信陽詘故大往小來則是天地不交而萬物不通與比三同義也"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰否之匪人不利君子貞",
+      "start_char": 130,
+      "end_char": 419,
+      "char_count": 287,
+      "line_count": 33,
+      "preview": "彖曰否之匪人不利君子貞崔憬曰否不通也於不通之時小人道長故云匪人君子道消故不利君子貞也大往小來蜀才曰此本乾卦大往陽往而消小來隂來而息也則是天地不交而萬物不通也何妥曰此眀天道否也上下不交而天下无邦"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天地不交否",
+      "start_char": 419,
+      "end_char": 672,
+      "char_count": 251,
+      "line_count": 23,
+      "preview": "象曰天地不交否宋衷曰天地不交猶君臣不接天氣上升而不下降地氣沈下又不上升二氣特隔故云否也君子以儉德辟難不可榮以禄虞翻曰君子謂乾坤為營乾為禄難謂坤為弑君故以儉德辟難巽為入伏乾為遠艮為山體遯象謂辟難"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六拔茅茹以其彚貞吉亨",
+      "start_char": 672,
+      "end_char": 820,
+      "char_count": 146,
+      "line_count": 15,
+      "preview": "初六拔茅茹以其彚貞吉亨荀爽曰拔茅茹取其相連彚者類也合體同包謂坤三爻同類相遭欲在下也貞者正也謂正居其所則吉也象曰拔茅貞吉志在君也九家易曰隂志在下欲承君也○案初六巽爻巽為草木陽爻為木隂爻為草初六隂"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二包承小人吉大人否亨",
+      "start_char": 820,
+      "end_char": 984,
+      "char_count": 162,
+      "line_count": 17,
+      "preview": "六二包承小人吉大人否亨荀爽曰二與四同功為四所包故曰包承也小人二也謂一爻獨居間象相承得繋於陽故吉也大人謂五乾坤分體天地否隔故曰大人否也二五相應否義得通故曰否亨矣象曰大人否亨不亂羣也虞翻曰否不也物"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三包羞象曰包羞位不當也",
+      "start_char": 984,
+      "end_char": 1041,
+      "char_count": 55,
+      "line_count": 5,
+      "preview": "六三包羞象曰包羞位不當也荀爽曰卦性為否其義否隔今以不正與陽相承為四所包違義失正而可羞者以位不當故也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四有命无咎疇離祉",
+      "start_char": 1041,
+      "end_char": 1187,
+      "char_count": 144,
+      "line_count": 15,
+      "preview": "九四有命无咎疇離祉九家易曰巽為命謂受五之命以據三隂故无咎无命而據則有咎也疇者類也謂四應初據三與二同功故隂類皆離祉也離附祉福也隂皆附之故曰有福謂下三隂離受五四之福也象曰有命无咎志行也荀爽曰謂志行"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五休否大人吉",
+      "start_char": 1187,
+      "end_char": 1632,
+      "char_count": 443,
+      "line_count": 45,
+      "preview": "九五休否大人吉九家易曰否者消卦隂欲消陽故五處和居正以否絶之乾坤異體升降殊隔卑不犯尊故大人吉也其亡其亡荀爽曰隂欲消陽由四及五故曰其亡其亡謂坤性順從不能消乾使亡繋于包桑荀爽曰包者乾坤相包也桑者上𤣥"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九傾否先否後喜",
+      "start_char": 1632,
+      "end_char": 1792,
+      "char_count": 160,
+      "line_count": 17,
+      "preview": "上九傾否先否後喜侯果曰傾為覆也否窮則傾矣傾猶否故先否也傾畢則通故後喜也象曰否終則傾何可長也虞翻曰否終必傾盈不可久故先否下反於初成益體震民説无疆故後喜以隂剝陽故不可久也序卦曰物不可以終否故受之以"
+    }
+  ]
+}

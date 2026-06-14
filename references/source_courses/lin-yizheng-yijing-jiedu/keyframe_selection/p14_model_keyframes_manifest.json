@@ -1,0 +1,269 @@
+{
+  "lesson": "p14",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 97,
+  "selected_count": 11,
+  "selected_dir": "keyframes_model_selected/p14",
+  "selected": [
+    {
+      "frame": "frame_0018.jpg",
+      "timestamp": "17:00",
+      "reason": "讲者开始进行实质性板书，出现“人”、“文”、“春”、“仁”等基础概念",
+      "keywords": [
+        "人文",
+        "春",
+        "仁"
+      ],
+      "selected_path": "keyframes_model_selected/p14/frame_0018.jpg"
+    },
+    {
+      "frame": "frame_0025.jpg",
+      "timestamp": "24:00",
+      "reason": "板书内容扩展，明确画出三才“天、地、人”架构及包含“极”字的圆圈",
+      "keywords": [
+        "天地人",
+        "三才",
+        "太极"
+      ],
+      "selected_path": "keyframes_model_selected/p14/frame_0025.jpg"
+    },
+    {
+      "frame": "frame_0028.jpg",
+      "timestamp": "27:00",
+      "reason": "左侧黑板出现《系辞传》重要命题“生生之谓易”的清晰板书",
+      "keywords": [
+        "生生之谓易",
+        "系辞传"
+      ],
+      "selected_path": "keyframes_model_selected/p14/frame_0028.jpg"
+    },
+    {
+      "frame": "frame_0032.jpg",
+      "timestamp": "31:00",
+      "reason": "板书逻辑进一步完善，通过箭头将“生生之谓易”、“易”、“神”等概念建立结构性联系",
+      "keywords": [
+        "生生之谓易",
+        "易",
+        "神",
+        "概念结构"
+      ],
+      "selected_path": "keyframes_model_selected/p14/frame_0032.jpg"
+    },
+    {
+      "frame": "frame_0043.jpg",
+      "timestamp": "42:00",
+      "reason": "展示了高度完整的全景板书，系统整合了“生生之谓易”、三才架构与“元亨利贞”、“春夏秋冬”的对应关系",
+      "keywords": [
+        "元亨利贞",
+        "春夏秋冬",
+        "天地人",
+        "系统架构"
+      ],
+      "selected_path": "keyframes_model_selected/p14/frame_0043.jpg"
+    },
+    {
+      "frame": "frame_0048.jpg",
+      "timestamp": "47:00",
+      "reason": "黑板最右侧新增了疑似太极图或卦气图的圆形图示，提供了新的视觉证据",
+      "keywords": [
+        "圆形图示",
+        "太极",
+        "卦气"
+      ],
+      "selected_path": "keyframes_model_selected/p14/frame_0048.jpg"
+    },
+    {
+      "frame": "frame_0051.jpg",
+      "timestamp": "50:00",
+      "reason": "展现全景板书，包含乾元、正体等核心概念，讲者未遮挡",
+      "keywords": [
+        "乾元",
+        "正体",
+        "全景板书"
+      ],
+      "selected_path": "keyframes_model_selected/p14/frame_0051.jpg"
+    },
+    {
+      "frame": "frame_0067.jpg",
+      "timestamp": "66:00",
+      "reason": "镜头右移，展现太极、两仪、四象、八卦的宇宙生成论板书",
+      "keywords": [
+        "太极",
+        "两仪",
+        "四象",
+        "八卦"
+      ],
+      "selected_path": "keyframes_model_selected/p14/frame_0067.jpg"
+    },
+    {
+      "frame": "frame_0077.jpg",
+      "timestamp": "76:00",
+      "reason": "讲者在左侧板书‘正体’下方新增圆形图示并进行讲解",
+      "keywords": [
+        "板书新增",
+        "图示",
+        "正体"
+      ],
+      "selected_path": "keyframes_model_selected/p14/frame_0077.jpg"
+    },
+    {
+      "frame": "frame_0092.jpg",
+      "timestamp": "91:00",
+      "reason": "镜头拉近左侧板书，清晰展示‘明大’、‘正体’及新增图示的细节",
+      "keywords": [
+        "明大",
+        "正体",
+        "局部特写"
+      ],
+      "selected_path": "keyframes_model_selected/p14/frame_0092.jpg"
+    },
+    {
+      "frame": "frame_0097.jpg",
+      "timestamp": "96:00",
+      "reason": "展示了太极图和相关的板书，内容丰富，是《易经》课程的核心概念图示。",
+      "keywords": [
+        "太极图",
+        "元",
+        "亨",
+        "利",
+        "贞"
+      ],
+      "selected_path": "keyframes_model_selected/p14/frame_0097.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0018.jpg",
+          "timestamp": "17:00",
+          "reason": "讲者开始进行实质性板书，出现“人”、“文”、“春”、“仁”等基础概念",
+          "keywords": [
+            "人文",
+            "春",
+            "仁"
+          ]
+        },
+        {
+          "frame": "frame_0025.jpg",
+          "timestamp": "24:00",
+          "reason": "板书内容扩展，明确画出三才“天、地、人”架构及包含“极”字的圆圈",
+          "keywords": [
+            "天地人",
+            "三才",
+            "太极"
+          ]
+        },
+        {
+          "frame": "frame_0028.jpg",
+          "timestamp": "27:00",
+          "reason": "左侧黑板出现《系辞传》重要命题“生生之谓易”的清晰板书",
+          "keywords": [
+            "生生之谓易",
+            "系辞传"
+          ]
+        },
+        {
+          "frame": "frame_0032.jpg",
+          "timestamp": "31:00",
+          "reason": "板书逻辑进一步完善，通过箭头将“生生之谓易”、“易”、“神”等概念建立结构性联系",
+          "keywords": [
+            "生生之谓易",
+            "易",
+            "神",
+            "概念结构"
+          ]
+        },
+        {
+          "frame": "frame_0043.jpg",
+          "timestamp": "42:00",
+          "reason": "展示了高度完整的全景板书，系统整合了“生生之谓易”、三才架构与“元亨利贞”、“春夏秋冬”的对应关系",
+          "keywords": [
+            "元亨利贞",
+            "春夏秋冬",
+            "天地人",
+            "系统架构"
+          ]
+        },
+        {
+          "frame": "frame_0048.jpg",
+          "timestamp": "47:00",
+          "reason": "黑板最右侧新增了疑似太极图或卦气图的圆形图示，提供了新的视觉证据",
+          "keywords": [
+            "圆形图示",
+            "太极",
+            "卦气"
+          ]
+        }
+      ],
+      "dropped_summary": "大量未入选帧为无有效板书的纯讲者镜头，或与已选关键帧相比板书无实质变化、仅讲者姿态不同的冗余画面。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0051.jpg",
+          "timestamp": "50:00",
+          "reason": "展现全景板书，包含乾元、正体等核心概念，讲者未遮挡",
+          "keywords": [
+            "乾元",
+            "正体",
+            "全景板书"
+          ]
+        },
+        {
+          "frame": "frame_0067.jpg",
+          "timestamp": "66:00",
+          "reason": "镜头右移，展现太极、两仪、四象、八卦的宇宙生成论板书",
+          "keywords": [
+            "太极",
+            "两仪",
+            "四象",
+            "八卦"
+          ]
+        },
+        {
+          "frame": "frame_0077.jpg",
+          "timestamp": "76:00",
+          "reason": "讲者在左侧板书‘正体’下方新增圆形图示并进行讲解",
+          "keywords": [
+            "板书新增",
+            "图示",
+            "正体"
+          ]
+        },
+        {
+          "frame": "frame_0092.jpg",
+          "timestamp": "91:00",
+          "reason": "镜头拉近左侧板书，清晰展示‘明大’、‘正体’及新增图示的细节",
+          "keywords": [
+            "明大",
+            "正体",
+            "局部特写"
+          ]
+        }
+      ],
+      "dropped_summary": "大部分帧为讲者在固定板书前讲解的画面，内容高度重复，无明显板书新增或视角切换。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0097.jpg",
+          "timestamp": "96:00",
+          "reason": "展示了太极图和相关的板书，内容丰富，是《易经》课程的核心概念图示。",
+          "keywords": [
+            "太极图",
+            "元",
+            "亨",
+            "利",
+            "贞"
+          ]
+        }
+      ],
+      "dropped_summary": "无",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "97 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

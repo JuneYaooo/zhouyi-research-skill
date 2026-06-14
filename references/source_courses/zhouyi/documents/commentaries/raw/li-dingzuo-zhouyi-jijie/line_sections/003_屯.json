@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 3,
+  "name": "屯",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/003_屯.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/003_屯.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/003_屯.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_002.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_002.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷02",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 135,
+      "char_count": 133,
+      "line_count": 15,
+      "preview": "䷂(震下/坎上)屯元亨利貞虞翻曰坎二之初剛柔交震故元亨之初得正故利貞矣勿用有攸往利建侯虞翻曰之外稱往初震得正起之欲應動而失位故勿用有攸往震為侯初剛難拔故利以建侯老子曰善建者不拔也"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰屯剛柔始交而難生",
+      "start_char": 135,
+      "end_char": 626,
+      "char_count": 489,
+      "line_count": 51,
+      "preview": "彖曰屯剛柔始交而難生虞翻曰乾剛坤柔坎二交初故始交確乎難拔故難生也○崔憬曰十二月陽始浸長而交於隂故曰剛柔始交萬物萌牙生於地中有寒冰之難故言難生於人事則是運季業初之際也動乎險中大亨貞荀爽曰物難在始"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雲雷屯",
+      "start_char": 626,
+      "end_char": 779,
+      "char_count": 151,
+      "line_count": 15,
+      "preview": "象曰雲雷屯九家易曰雷雨者興養萬物今言屯者十二月雷伏藏地中未得動出雖有雲雨非時長育故言屯也君子以經綸荀爽曰屯難之代萬事失正經者常也綸者理也君子以經綸不失常道也○姚信曰經緯也時在屯難是天地經綸之日"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九盤桓利居貞利建侯",
+      "start_char": 779,
+      "end_char": 939,
+      "char_count": 158,
+      "line_count": 19,
+      "preview": "初九盤桓利居貞利建侯虞翻曰震起艮止動乎險中故盤桓得正得民故利居貞謂君子居其室愼密而不出也象曰雖盤桓志行正也荀爽曰盤桓者動而退也謂陽從二動而退居初雖盤桓得其正也以貴下賤大得民也荀爽曰陽貴而隂賤陽"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二屯如邅如",
+      "start_char": 939,
+      "end_char": 1303,
+      "char_count": 362,
+      "line_count": 39,
+      "preview": "六二屯如邅如荀爽曰陽動而止故屯如也隂乘於陽故邅如也乘馬班如虞翻曰屯邅盤桓謂初也震為馬作足二乘初故乘馬班躓也馬不進故班如矣匪宼婚媾女子貞不字十年乃字虞翻曰匪非也宼謂五坎為宼盜應在坎故匪宼隂陽得正"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三卽鹿无虞惟入于林中",
+      "start_char": 1303,
+      "end_char": 1613,
+      "char_count": 308,
+      "line_count": 33,
+      "preview": "六三卽鹿无虞惟入于林中虞翻曰卽就也虞謂虞人掌禽獸者艮為山山足稱鹿鹿林也三變體坎坎為藂木山下故稱林中坤為兕虎震為麋鹿又為驚走艮為狐狼三變禽走入于林中故曰卽鹿无虞惟入于林中矣君子幾不如舍往吝虞翻曰"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四乘馬班如",
+      "start_char": 1613,
+      "end_char": 1767,
+      "char_count": 152,
+      "line_count": 17,
+      "preview": "六四乘馬班如虞翻曰乘三也謂三已變坎為馬故曰乘馬馬在險中故班如也或説乘初初為建侯安得乗之也求婚媾往吉无不利崔憬曰屯難之時勿用攸往初雖作應班如不進旣比於五五來求婚男求女往吉无不利象曰求而往眀也虞翻"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五屯其膏",
+      "start_char": 1767,
+      "end_char": 1927,
+      "char_count": 158,
+      "line_count": 19,
+      "preview": "九五屯其膏虞翻曰坎雨稱膏詩云隂雨膏之是其義也小貞吉大貞凶崔憬曰得屯難之宜有膏澤之惠謂與四為婚媾施雖未光小貞之道也故吉至於遠求嘉偶以行大正赴二之應冒難攸往固宜且凶故曰大貞正也貞凶也象曰屯其膏施未"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六乘馬班如",
+      "start_char": 1927,
+      "end_char": 2214,
+      "char_count": 287,
+      "line_count": 31,
+      "preview": "上六乘馬班如虞翻曰乘五也坎為馬震為行艮為止馬行而止故班如也泣血漣如九家易曰上六乘陽故班如也下二四爻雖亦乘陽皆更得承五憂解難除今上无所復承憂難不解故泣血漣如也體坎為血伏離為目互艮為手掩目流血泣之"
+    }
+  ]
+}

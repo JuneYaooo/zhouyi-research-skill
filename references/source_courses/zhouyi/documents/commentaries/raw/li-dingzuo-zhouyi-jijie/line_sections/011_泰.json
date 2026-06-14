@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 11,
+  "name": "泰",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/011_泰.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/011_泰.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/011_泰.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_004.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_004.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷04",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 81,
+      "char_count": 79,
+      "line_count": 7,
+      "preview": "䷊(乾下/坤上)泰小往大來吉亨虞翻曰陽息坤反否也坤隂詘外為小往乾陽信内稱大來天地交萬物通故吉亨"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰泰小往大來吉亨",
+      "start_char": 81,
+      "end_char": 492,
+      "char_count": 409,
+      "line_count": 43,
+      "preview": "彖曰泰小往大來吉亨蜀才曰此本坤卦小謂隂也大謂陽也天氣下地氣上隂陽交萬物通故吉亨則是天地交而萬物通也何妥曰此眀天道泰也夫泰之為道本以通生萬物若天氣上騰地氣下降各自閉塞不能相交則萬物無由得生眀萬物"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天地交泰",
+      "start_char": 492,
+      "end_char": 758,
+      "char_count": 264,
+      "line_count": 27,
+      "preview": "象曰天地交泰荀爽曰坤氣上升以成天道乾氣下降以成地道天地二氣若時不交則為閉塞今旣相交乃通泰后以財成天地之道虞翻曰后君也隂升乾位坤女主故稱后坤富稱財守位以人聚人以財故曰成天地之道輔相天地之宜以左右"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九拔茅茹以其彚征吉",
+      "start_char": 758,
+      "end_char": 936,
+      "char_count": 176,
+      "line_count": 19,
+      "preview": "初九拔茅茹以其彚征吉王弼曰茅之為物拔其根而相牽引也茹相牽引之貌也三陽同志俱志在外初為類首已舉則從若茅茹也上順而應不為違距進皆得志故以其類征吉也象曰拔茅貞吉志在外也虞翻曰否泰反其類否巽為茅茹茅根"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二包荒",
+      "start_char": 936,
+      "end_char": 1225,
+      "char_count": 287,
+      "line_count": 31,
+      "preview": "九二包荒翟𤣥曰荒虛也二五相應五虛无陽二上包之用馮河不遐遺荀爽曰河出於乾行於地中陽性欲升隂性欲承馮河而上不用舟航自地升天道雖遼遠三體俱上不能止之故曰不遐遺朋亡得尚于中行荀爽曰中謂五坤謂朋朋亡而下"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三无平不陂无往不復",
+      "start_char": 1225,
+      "end_char": 1474,
+      "char_count": 247,
+      "line_count": 25,
+      "preview": "九三无平不陂无往不復虞翻曰陂傾謂否上也平謂三天地分故平天成地平謂危者使傾往謂消外復謂息内從三至上體復象終日乾乾反復道故无平不陂无往不復也艱貞无咎勿恤其孚于食有福虞翻曰艱險貞正恤憂孚信也二之五得"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四翩翩不富以其鄰",
+      "start_char": 1474,
+      "end_char": 1730,
+      "char_count": 254,
+      "line_count": 31,
+      "preview": "六四翩翩不富以其鄰虞翻曰二五變時四體離飛故翩翩坤虛无陽故不富兌西震東故稱其鄰三隂乘陽不得之應象曰皆失實也不戒以孚虞翻曰謂坤邑人不戒故使二升五信來孚邑故不戒以孚二上體坎中正象曰中心願也與比邑人不"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五帝乙歸妹以祉元吉",
+      "start_char": 1730,
+      "end_char": 1946,
+      "char_count": 214,
+      "line_count": 21,
+      "preview": "六五帝乙歸妹以祉元吉九家易曰五者帝位震象稱乙是為帝乙六五以隂處尊位帝者之姊妹五在震後眀其為妹也五應於二當下嫁二婦人謂嫁曰歸故言帝乙歸妹謂下居二以中和相承故元吉也○虞翻曰震為帝坤為乙帝乙紂父歸嫁"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六城復于隍",
+      "start_char": 1946,
+      "end_char": 2284,
+      "char_count": 338,
+      "line_count": 35,
+      "preview": "上六城復于隍虞翻曰否艮為城故稱城坤為積土隍城下溝無水稱隍有水稱池今泰反否乾壞為土艮城不見而體復象故城復于隍也勿用師自邑告命貞吝虞翻曰謂二動時體師隂皆乘陽行不順故勿用師坤為自邑震為言兊為口否巽為"
+    }
+  ]
+}

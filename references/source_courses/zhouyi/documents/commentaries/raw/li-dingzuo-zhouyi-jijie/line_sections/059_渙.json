@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 59,
+  "name": "渙",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/059_渙.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/059_渙.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/059_渙.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_012.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_012.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷12",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 144,
+      "char_count": 142,
+      "line_count": 17,
+      "preview": "䷺(坎下/巽上)渙亨虞翻曰否四之二成坎震天地交故亨也王假有廟虞翻曰乾為王假至也否體觀艮為宗廟乾四之坤二故王假有廟王乃在中也利涉大川利貞虞翻曰坎為大川渙舟檝象故涉大川乘木有功二失正變應五故利居貞"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰渙亨剛來而不窮柔得位乎外而上同",
+      "start_char": 144,
+      "end_char": 330,
+      "char_count": 184,
+      "line_count": 19,
+      "preview": "彖曰渙亨剛來而不窮柔得位乎外而上同盧氏曰此本否卦乾之九四來居坤中剛來成坎水流而不窮也坤之六二上升乾四柔得位乎外上承貴王與上同也王假有廟王乃在中也荀爽曰謂陽來居二在坤之中為立廟假大也言受命之王居"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰風行水上渙先王以享于帝立廟",
+      "start_char": 330,
+      "end_char": 522,
+      "char_count": 190,
+      "line_count": 17,
+      "preview": "象曰風行水上渙先王以享于帝立廟虞翻曰謂受命之王收集散民上享天帝下立宗廟也隂上至四承五為享帝陽下至二為立廟也離日上為宗廟而謂天帝宗廟之神所配食者王者所奉故繼於上至於宗廟其實在地地者隂中之陽有似廟"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六用拯馬壯吉",
+      "start_char": 522,
+      "end_char": 608,
+      "char_count": 84,
+      "line_count": 11,
+      "preview": "初六用拯馬壯吉虞翻曰坎為馬初失正動體大壯得位故拯馬壯吉悔亡之矣象曰初六之吉順也虞翻曰承二故順也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二渙奔其机悔亡",
+      "start_char": 608,
+      "end_char": 728,
+      "char_count": 118,
+      "line_count": 13,
+      "preview": "九二渙奔其机悔亡虞翻曰震為奔坎為棘為矯輮震為足輮來有足艮肱據之憑机之象也渙宗廟中故設机二二失位變得正故渙奔其机悔亡也象曰渙奔其机得願也虞翻曰動而得位故得願也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三渙其躬无悔",
+      "start_char": 728,
+      "end_char": 807,
+      "char_count": 77,
+      "line_count": 9,
+      "preview": "六三渙其躬无悔荀爽曰體中曰躬謂渙三使承上為志在外故无悔象曰渙其躬志在外也王弼曰渙之為義内險而外安者也散躬志外不固所守與剛合志故得无咎"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四渙其羣元吉",
+      "start_char": 807,
+      "end_char": 1031,
+      "char_count": 222,
+      "line_count": 25,
+      "preview": "六四渙其羣元吉虞翻曰謂二已變成坤坤三爻稱羣得位順五故元吉也渙有丘匪夷所思虞翻曰位半艮山故稱丘匪非也夷謂震四應在初三變坎為思故匪夷所思也○盧氏曰自二居四離其羣侶渙其羣也得位承尊故元吉也互體有艮艮"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五渙汗其大號",
+      "start_char": 1031,
+      "end_char": 1208,
+      "char_count": 175,
+      "line_count": 21,
+      "preview": "九五渙汗其大號九家易曰謂五建二為諸侯使下君國故宣布號令百姓被澤若汗之出身不還反也此本否卦體乾為首來下處二成坎水汗之象也陽稱大故曰渙汗其大號也渙王居无咎荀爽曰布其德敎王居其所故无咎矣象曰王居无咎"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九渙其血去逖出无咎",
+      "start_char": 1208,
+      "end_char": 1359,
+      "char_count": 151,
+      "line_count": 17,
+      "preview": "上九渙其血去逖出无咎虞翻曰應在三坎為血為逖逖憂也二變為觀坎象不見故其血去逖出无咎象曰渙其血遠害也虞翻曰乾為遠坤為害體遯上故遠害也序卦曰物不可以終離故受之以節崔憬曰離散之道不可終行當宜節止之故言"
+    }
+  ]
+}

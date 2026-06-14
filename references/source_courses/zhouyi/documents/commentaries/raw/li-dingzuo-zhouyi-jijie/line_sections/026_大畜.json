@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 26,
+  "name": "大畜",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/026_大畜.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/026_大畜.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/026_大畜.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_006.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_006.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷06",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 143,
+      "char_count": 141,
+      "line_count": 15,
+      "preview": "䷙(乾下/艮上)大畜利貞虞翻曰大壯初之上其德剛上也與萃旁通二五失位故利貞此萃五之復二成臨臨者大也至上有頤養之象故名大畜也不家食吉利涉大川虞翻曰二稱家謂二五易位成家人家人體噬嗑食故利涉大川應乎天"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰大畜剛健篤實輝光日新",
+      "start_char": 143,
+      "end_char": 429,
+      "char_count": 284,
+      "line_count": 35,
+      "preview": "彖曰大畜剛健篤實輝光日新虞翻曰剛健謂乾篤實謂艮二已之五利涉大川互體離坎離為日故輝光日新也其德剛上而尚賢蜀才曰此本大壯卦案剛自初升為主於外剛陽居上尊尚賢也能止健大正也虞翻曰健乾止艮也二五易位故大"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天在山中大畜",
+      "start_char": 429,
+      "end_char": 573,
+      "char_count": 142,
+      "line_count": 15,
+      "preview": "象曰天在山中大畜向秀曰止莫若山大莫若天天在山中大畜之象天為大器山則極止能止大器故名大畜也君子以多識前言往行以畜其德虞翻曰君子謂乾乾為言震為行坎為志識乾知大始震在乾前故識前言往行有頤養象故以畜其"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九有厲利己",
+      "start_char": 573,
+      "end_char": 665,
+      "char_count": 90,
+      "line_count": 11,
+      "preview": "初九有厲利己王弼曰四乃畜己未可犯也進則災危有厲則止故利己象曰有厲利己不犯災也虞翻曰謂二變正四體坎故稱災也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二輿説輹",
+      "start_char": 665,
+      "end_char": 769,
+      "char_count": 102,
+      "line_count": 13,
+      "preview": "九二輿説輹虞翻曰萃坤為車為輹坤消乾成故車説腹腹或作輹也象曰輿説輹中无尤也盧氏曰乾為輿案輹車之鉤心夾軸之物處失其正上應於五五居畜盛止不我升故且説輹停留待時而進退得正故无尤也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三良馬逐利艱貞日閑輿衛",
+      "start_char": 769,
+      "end_char": 936,
+      "char_count": 165,
+      "line_count": 17,
+      "preview": "九三良馬逐利艱貞日閑輿衛虞翻曰乾為良馬震為驚走故稱逐也謂二已變三在坎中故利艱貞吉離為日二至五體師象坎為閑習坤為車輿乾人在上震為驚衛講武閑兵故曰日閑輿衛也利有攸往象曰利有攸往上合志也虞翻曰謂上應"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四童牛之牿元吉",
+      "start_char": 936,
+      "end_char": 1202,
+      "char_count": 264,
+      "line_count": 25,
+      "preview": "六四童牛之牿元吉虞翻曰艮為童五已之正萃坤為牛牿謂以木楅其角大畜畜物之家惡其觸害艮為手為小木巽為繩繩縛小木横著牛角故曰童牛之牿得位承五故元吉而喜喜謂五也象曰六四元吉有喜也侯果曰坤為輿故有牛矣牿楅"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五豶豕之牙吉",
+      "start_char": 1202,
+      "end_char": 1433,
+      "char_count": 229,
+      "line_count": 23,
+      "preview": "六五豶豕之牙吉虞翻曰二變時坎為豕劇豕稱豶令不害物三至上體頤象五變之剛巽為白震為出剛曰從頤中出牙之象也動而得位豶豕之牙吉象曰六五之吉有慶也虞翻曰五變得正故有慶也○崔憬曰説文豶劇豕今俗猶呼劇豬是也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九何天之衢亨",
+      "start_char": 1433,
+      "end_char": 1626,
+      "char_count": 193,
+      "line_count": 21,
+      "preview": "上九何天之衢亨虞翻曰何當也衢四交道乾為天震艮為道以震交艮故何天之衢亨上變坎為亨也○王弼曰處畜之極畜極則亨何辭也猶云何畜乃天之衢亨道大行也象曰何天之衢道大行也虞翻曰謂上據二隂乾為天道震為行故道大"
+    }
+  ]
+}

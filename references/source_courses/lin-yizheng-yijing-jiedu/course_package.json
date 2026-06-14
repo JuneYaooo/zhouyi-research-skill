@@ -1,0 +1,1307 @@
+{
+  "schema_version": "0.1",
+  "manifest": {
+    "course_name": "林義正《易經》解讀",
+    "generated_at": "2026-06-12T10:31:01",
+    "distillation_markdown": "course_distillation_linyizheng_extractive.md",
+    "distillation_json": "course_distillation_2026-06-09.json"
+  },
+  "lessons": [
+    {
+      "id": "lesson-001",
+      "title": "《易經》成書史（一）",
+      "duration_minutes": 75.8,
+      "summary": "所谓的中国的文化，这个中国的意思不是政治意义的啊，因为中国这个词啊，在这在当代啊，这一个中国这个词啊实在是很很模糊啊，这个意义非常模糊。 你今天的思考动不动，所有想象的任何一句话，说任何一句话，接受一句话跟别人沟通都是在这个就像鲸鱼活在那个鱼缸的水，这个水就是一个文化。 那就是说，如果纯粹只救符号的系统，那易经里面第一个卦卦象象这个部分，这个是挂瓷的部分，词就是语言呢。 所以要同意同意的时候呢，那孔允达的那个周易这个里面就要讲周易呀，周易为什么称了周啊比较哲学性的周就是周片，普遍用哲学作univeal。 所以这样的话，周易就是后代传下来的这个周易这本书是指周朝传下来而已。",
+      "topics": [
+        "卦",
+        "象",
+        "周易",
+        "文化",
+        "占",
+        "孔子",
+        "理性",
+        "坤",
+        "人文",
+        "对不对"
+      ],
+      "source": "transcripts/p01_audio_transcript.json"
+    },
+    {
+      "id": "lesson-002",
+      "title": "《易經》成書史（二）",
+      "duration_minutes": 79.9,
+      "summary": "那在易经里面发这个八卦的符号里面的最基本的就是阳爻，就是阴爻。 这个这个形象那个那个挂的那个三画卦的图像就是像一个碗这样子。 坤卦是断的三个段，呃，这个地方有有有一个正反的关系。 再来说正再来说顺，再来说离，再来是坤，再来是对，按照这个顺序的哦，所以这个这个顺序你要把它记得这个这个这个是后天八卦图，后天八卦图就是符合我们在这个应用上的这个后天八卦的是应用的。 这个读是这样读的哦，就是他他把八卦配合这个数字的时候，前一对二离三正四顺五砍六更七坤8。",
+      "topics": [
+        "卦",
+        "象",
+        "坤",
+        "文化",
+        "爻",
+        "孔子",
+        "周易",
+        "乾",
+        "人文",
+        "占"
+      ],
+      "source": "transcripts/p02_audio_transcript.json"
+    },
+    {
+      "id": "lesson-003",
+      "title": "《易經》成書史（三）",
+      "duration_minutes": 145.1,
+      "summary": "好，我们用数字是这样写，把那符号转化成这样，所有人说这个八卦六二卦基本上是这这个这个很早就有，就就是从数字卦，就是这个里面每一个爻基本上是一个数字。 国家大事有疑问的时候，就要找人来占卜啊，呃这个补就归捕诗就是用数字啊，透过诗的周就是通过周易的这个角度啊，通过义这个角度来来来决矣。 好，这个我们可以慢慢了解，就是以诗来沾卦就决定在数啊，依照数章来得到这个卦象。 换句话说透过这个数，然后转化成这个卦象啊，那后透过这个卦象哎，这里面呈现出某种的道理。 那么周易是以前卦为首，我们现在读的这个周易是是以前卦为首。",
+      "topics": [
+        "卦",
+        "象",
+        "爻",
+        "占",
+        "周易",
+        "坤",
+        "孔子",
+        "乾",
+        "理性",
+        "文化"
+      ],
+      "source": "transcripts/p03_audio_transcript.json"
+    },
+    {
+      "id": "lesson-004",
+      "title": "《易經》的結構與術語",
+      "duration_minutes": 83.7,
+      "summary": "所以加起来一共有386，瑶池只有384，但是有用酒用六就做这这个词就前卦有用酒这个词坤卦有用六这个词。 第一个是钱，第二个是怪，再来是大摇大壮小蓄虚卦啊，这一路到最后波卦坤卦。 卦象的次序也是表达词这个顺序是按照后天土的顺序来的。 那坤卦呃，当时因卦了，可是顺卦离卦对卦，哎，这是因卦。 这个顺序呢就按照文龙八卦的，乾坎更正顺离坤对这个顺序。",
+      "topics": [
+        "卦",
+        "象",
+        "理性",
+        "坤",
+        "爻",
+        "乾",
+        "周易",
+        "中正",
+        "文言",
+        "人文"
+      ],
+      "source": "transcripts/p04_audio_transcript.json"
+    },
+    {
+      "id": "lesson-005",
+      "title": "易經的筮占（一）",
+      "duration_minutes": 95.7,
+      "summary": "所以你最早引花往那方面，假设说你现在很小一出生的时候，就放音乐很给你听，对不对？ 对为则则水坤则利则山学则三第三天则山小个离者贵面最后一个卦继续看看啊，要背强。 如果今天这个张示张示这个东西也很丰富，不是说要张卦的话，张卦的话呢，这个5分钟就会了。 😊最开始的时候这个上戏词上传第十章哦，你如果有书本的话，你就打打开戏词上传第十章。 那么如果是完全是一本占卜书的话，那就占卜就是一切。",
+      "topics": [
+        "卦",
+        "占",
+        "象",
+        "理性",
+        "爻",
+        "坤",
+        "对不对",
+        "乾",
+        "朱熹",
+        "换句话说"
+      ],
+      "source": "transcripts/p05_audio_transcript.json"
+    },
+    {
+      "id": "lesson-006",
+      "title": "易經的筮占（二）",
+      "duration_minutes": 86.4,
+      "summary": "比如说这个地方你你三变成一爻，三遍就成一摇，所以一共要十8遍才完成一个卦。 所以你要决定一个爻，一一个卦有6爻，每一爻要经过三遍才能够成就。 这里久，所以要看六爻皆不变，以本卦卦石断吉凶，六爻皆不变啊，六爻皆不变都是通通都是777的。 好，以下第五五爻变之卦中不变的那一爻齿断吉休，六爻皆变，那就只看用九用六，对不对？ 比如说取向说啊这个一个卦你就根据这个卦的卦象，你比如说钱卦里面呃粘到一个钱卦哦，那你这个钱卦的话呃。",
+      "topics": [
+        "卦",
+        "象",
+        "爻",
+        "占",
+        "坤",
+        "乾",
+        "孔子",
+        "周易",
+        "对不对",
+        "理性"
+      ],
+      "source": "transcripts/p06_audio_transcript.json"
+    },
+    {
+      "id": "lesson-007",
+      "title": "易經的筮占（三）",
+      "duration_minutes": 80.7,
+      "summary": "你如果本身有敬业力量，当然你就不必你有什么问题，你可以透过你的理性。 所以通过占卜其实是让我们直接有这个有限的个人能够通达到宇宙的真机，然后重新调整自己，为自己找到一条路。 然后得到成就一个卦，这个卦叫方一致，这个一就是儿，一跟儿是互用之词。 方而且这个字啊这个乙跟儿是通的六小之意亦一共六爻。 圣人透过沾卦有卦的呈现的意义，用来洗心，用来洗心。",
+      "topics": [
+        "象",
+        "卦",
+        "孔子",
+        "理性",
+        "占",
+        "爻",
+        "坤",
+        "周易",
+        "人文",
+        "文化"
+      ],
+      "source": "transcripts/p07_audio_transcript.json"
+    },
+    {
+      "id": "lesson-008",
+      "title": "《易經》的詮釋（一）",
+      "duration_minutes": 97.7,
+      "summary": "最真实啊，就瞎子摸象啊摸到大腿，摸到啊呃这个肚子，摸到耳朵，那各各自有各自的表述，对不对？ 他他只是生生不息啊，他极的运作的时候，他一下以前卦表示一下一转就变成坤卦表示，一下用尊卦，一下蒙卦记记卦未记卦。 是为古人举行大响之计的时候，曾诗曾经从事一次占卜活动，遇到这个卦就是。 本来是占卜的意思啊，结果在这里面的真的解释就会变成四肢干也。 啊，强调中正，儒们的道德警示当然，强调信信也强调死的意思。",
+      "topics": [
+        "象",
+        "卦",
+        "孔子",
+        "人文",
+        "理性",
+        "占",
+        "坤",
+        "周易",
+        "文化",
+        "文言"
+      ],
+      "source": "transcripts/p08_audio_transcript.json"
+    },
+    {
+      "id": "lesson-009",
+      "title": "《易經》的詮釋（二）",
+      "duration_minutes": 93.3,
+      "summary": "所以孔子说，君子上达，小人下达上达达什么，小人达达达是什么意思？ 孔子是述而不做嘛，那么述而不做，里面就是对传统文化的继承。 那么传统文化的在孔子那个时代，传统文化最重要经典是什么？ 世人知知道，是焉，以言则上其止，以动者上其变，以志气者上其象，以补是者上其善，对不对？ 韦博的说法就是要工具理性，还有意图理性意图就是心智的问题啊，这个都列比一下，就是说同样一个名词，他继续在分别的时候，那么这条孔子的这个说法，对史关的这个部分，他只达到某种技术理性，通达到术。",
+      "topics": [
+        "象",
+        "卦",
+        "孔子",
+        "理性",
+        "坤",
+        "文化",
+        "爻",
+        "周易",
+        "占",
+        "对不对"
+      ],
+      "source": "transcripts/p09_audio_transcript.json"
+    },
+    {
+      "id": "lesson-010",
+      "title": "《易經》的詮釋（三）",
+      "duration_minutes": 96.7,
+      "summary": "这个总结在这里，就是说你这个说卦说的意思是解说或者是推论啊，这个古代这个说其实就是禅法禅花就是其实是哎就某一种象来看呃，近如何远如何，其实原理是一样的。 那这个是呃金春东先生，他是这样讲，我觉得这个说法很好啊，再来一个，他运用这个判断里面，他运用了阴阳啊，刚柔啦啊，健顺啊，实行往复中实啊，消息啊，上下内外感应中症等等干来解释卦象跟卦齿之间的关系。 刚刚我们一上课的时候就说明这个卦象跟卦齿之间有没有必然关联呢？ 那么讲天地之道，这个词出现的地方那个钱卦坤卦啊，这个闲卦够卦风卦古卦横卦这个里面的团转的就是要讲讲明这个天地。 大象传里面很简单，大象传啊，你把大象传抄下来，你哎天行剑机自己不详不行，这个是前卦。",
+      "topics": [
+        "象",
+        "卦",
+        "理性",
+        "坤",
+        "爻",
+        "孔子",
+        "乾",
+        "中正",
+        "文化",
+        "对不对"
+      ],
+      "source": "transcripts/p10_audio_transcript.json"
+    },
+    {
+      "id": "lesson-011",
+      "title": "乾坤卦解（一）",
+      "duration_minutes": 95.6,
+      "summary": "有四个意思有开始的意思，有圆的意思呃圆这形象学的解释。 啊，就周易的就周易前卦第一个卦的开始，我们要要先天卦，有后天卦，有各种不同的卦，对不对？ 那么周朝这个周易呢把它摆在最前面，这个首过首出的一个卦就是代表的那个周朝的那个易。 所以这个周朝的文化，周朝的这个礼乐的精神就是代表人类精神，代表人类这说文化理性。 那么现群龙这群拢每一条龙就六龙啊啊六啊，那就代表这个每每一个位基于每一位任何一个十里面所展现出来的每一条羊爻都都是现群拢无手这无手的是么意思？",
+      "topics": [
+        "卦",
+        "孔子",
+        "象",
+        "爻",
+        "文化",
+        "周易",
+        "占",
+        "坤",
+        "乾",
+        "文言"
+      ],
+      "source": "transcripts/p11_audio_transcript.json"
+    },
+    {
+      "id": "lesson-012",
+      "title": "乾坤卦解（二）",
+      "duration_minutes": 94.6,
+      "summary": "啊，通通都在乾坤两卦里面表达表现出来，尤其是乾卦。 😡周周文王以来的这个所谓的周易啊，周朝有周易，这个周易的特别强调的这个是象。 所以现在人的所以西方的理性的观点，就变成说这是一个实然的问题，怎么会把它变成是一个修得的问题，就是一个规范的问题，或者说是应然的问题。 但能不能够完全达到，那那要不断的努力啊，所以这个大象传里面其实是告诉我中国哲学一个读古代的书啊啊不管是读人的书或者大自然的无知之书，基本上是站在一种取法。 所以古代呃在中文的与会里面，善跟美孔子的时候就已经慢慢有分开。",
+      "topics": [
+        "象",
+        "卦",
+        "坤",
+        "文言",
+        "理性",
+        "文化",
+        "孔子",
+        "乾",
+        "周易",
+        "爻"
+      ],
+      "source": "transcripts/p12_audio_transcript.json"
+    },
+    {
+      "id": "lesson-013",
+      "title": "乾坤卦解（三）",
+      "duration_minutes": 101.9,
+      "summary": "那么今天呢我们就再继续呢把这个乾坤两卦，因为乾卦蕴含了太多太多的东西了，我们需要好好把它讲一讲。 那乾坤两卦可以说是整个卦的一个整个六十四卦最具有代表性的这个核心嘛啊。 12345阳位阳又基于阳位就是正位，又即是外卦之中，所以忌中起正就是中正之位。 ，这个坤卦，既然是坤卦跟乾卦啊，钱卦就是纯粹就就阳难，六爻都是阳。 屁嘛，所以袁亨利屁嘛袁亨都一样，因为钱袁亨利坤你袁亨利，可是差别点就在钱卦是真。",
+      "topics": [
+        "卦",
+        "坤",
+        "象",
+        "爻",
+        "乾",
+        "文言",
+        "理性",
+        "孔子",
+        "占",
+        "中正"
+      ],
+      "source": "transcripts/p13_audio_transcript.json"
+    },
+    {
+      "id": "lesson-014",
+      "title": "綜述《易經》要義",
+      "duration_minutes": 96.5,
+      "summary": "这是己的问题，这个你的内心是不是这个可以说是外是是内内外均得到一个一易经所讲的中正的时候。 嗯，当然你如果还当动物园的新寿司，当然你要好好教育这些大象啊，然后啊对不对啊，这是特殊的弯路也可以叫啊。 钱卦如此，坤卦如此，真卦蒙卦到寂今未计，无不如此。 总归而言，透过乾坤两卦来代表他的最基本的原理，比较细部的就要再细看六十二卦。 所以从这里角度来看，一当做为一个中国文化的本年的时候呢，儒家强调元衡力真。",
+      "topics": [
+        "象",
+        "卦",
+        "文化",
+        "坤",
+        "乾",
+        "占",
+        "人文",
+        "孔子",
+        "中正",
+        "理性"
+      ],
+      "source": "transcripts/p14_audio_transcript.json"
+    }
+  ],
+  "concepts": [],
+  "topics": [],
+  "cases": [],
+  "methods": [],
+  "learning_checks": [],
+  "quotes": [],
+  "evidence": [
+    {
+      "type": "transcript",
+      "path": "transcripts/p01_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "transcript",
+      "path": "transcripts/p02_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "transcript",
+      "path": "transcripts/p03_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "transcript",
+      "path": "transcripts/p04_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "transcript",
+      "path": "transcripts/p05_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "transcript",
+      "path": "transcripts/p06_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "transcript",
+      "path": "transcripts/p07_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "transcript",
+      "path": "transcripts/p08_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "transcript",
+      "path": "transcripts/p09_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "transcript",
+      "path": "transcripts/p10_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "transcript",
+      "path": "transcripts/p11_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "transcript",
+      "path": "transcripts/p12_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "transcript",
+      "path": "transcripts/p13_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "transcript",
+      "path": "transcripts/p14_audio_transcript.json",
+      "granularity": "file"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p01_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p02_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p03_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p04_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p05_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p06_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p07_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p08_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p09_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p10_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p11_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p12_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p13_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_manifest",
+      "path": "keyframe_selection/p14_model_keyframes_manifest.json",
+      "granularity": "media"
+    },
+    {
+      "type": "model_keyframe_summary",
+      "path": "keyframe_selection/model_keyframe_summary.md",
+      "granularity": "course"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p01/frame_0026.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p01/frame_0035.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p01/frame_0043.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p01/frame_0048.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p01/frame_0053.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p01/frame_0058.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p01/frame_0063.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p01/frame_0065.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p01/frame_0069.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p01/frame_0073.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p02/frame_0014.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p02/frame_0020.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p02/frame_0021.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p02/frame_0023.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p02/frame_0028.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p02/frame_0036.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p02/frame_0042.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p02/frame_0043.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p02/frame_0049.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p02/frame_0075.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p02/frame_0078.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0011.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0023.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0039.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0041.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0047.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0057.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0063.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0069.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0078.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0084.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0095.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0116.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0128.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0139.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0144.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p03/frame_0145.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p04/frame_0006.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p04/frame_0014.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p04/frame_0024.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p04/frame_0036.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p04/frame_0048.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p04/frame_0064.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p04/frame_0070.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p04/frame_0077.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p04/frame_0081.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p04/frame_0083.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p05/frame_0001.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p05/frame_0015.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p05/frame_0025.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p05/frame_0032.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p05/frame_0037.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p05/frame_0042.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p05/frame_0047.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p05/frame_0056.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p05/frame_0066.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p05/frame_0073.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p05/frame_0079.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p05/frame_0090.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p06/frame_0021.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p06/frame_0027.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p06/frame_0028.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p06/frame_0034.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p06/frame_0042.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p06/frame_0048.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p06/frame_0050.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p06/frame_0053.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p06/frame_0060.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p06/frame_0064.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p06/frame_0072.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p06/frame_0079.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p06/frame_0084.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p07/frame_0018.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p07/frame_0027.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p07/frame_0035.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p07/frame_0038.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p07/frame_0043.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p07/frame_0047.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p07/frame_0056.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p07/frame_0072.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p07/frame_0076.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0004.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0010.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0028.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0038.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0048.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0049.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0058.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0069.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0074.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0084.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0088.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0095.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0097.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p08/frame_0098.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p09/frame_0012.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p09/frame_0022.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p09/frame_0031.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p09/frame_0035.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p09/frame_0043.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p09/frame_0048.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p09/frame_0055.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p09/frame_0066.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p09/frame_0072.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p09/frame_0078.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p09/frame_0084.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p09/frame_0089.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p09/frame_0093.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p10/frame_0003.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p10/frame_0008.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p10/frame_0014.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p10/frame_0020.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p10/frame_0027.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p10/frame_0033.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p10/frame_0038.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p10/frame_0043.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p10/frame_0050.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p10/frame_0064.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p10/frame_0072.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p10/frame_0096.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p10/frame_0097.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p11/frame_0012.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p11/frame_0016.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p11/frame_0024.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p11/frame_0031.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p11/frame_0041.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p11/frame_0046.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p11/frame_0048.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p11/frame_0051.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p11/frame_0094.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p12/frame_0008.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p12/frame_0013.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p12/frame_0021.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p12/frame_0025.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p12/frame_0032.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p12/frame_0048.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p12/frame_0059.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p12/frame_0068.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p12/frame_0076.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p12/frame_0085.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p12/frame_0091.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p12/frame_0094.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p13/frame_0028.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p13/frame_0032.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p13/frame_0038.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p13/frame_0044.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p13/frame_0048.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p13/frame_0051.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p13/frame_0066.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p13/frame_0071.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p13/frame_0078.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p13/frame_0090.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p13/frame_0095.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p13/frame_0097.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p13/frame_0098.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p14/frame_0018.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p14/frame_0025.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p14/frame_0028.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p14/frame_0032.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p14/frame_0043.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p14/frame_0048.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p14/frame_0051.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p14/frame_0067.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p14/frame_0077.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p14/frame_0092.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "model_selected_keyframe",
+      "path": "keyframes_model_selected/p14/frame_0097.jpg",
+      "granularity": "frame"
+    },
+    {
+      "type": "distillation",
+      "path": "course_distillation_2026-06-09.json",
+      "granularity": "file"
+    },
+    {
+      "type": "distillation",
+      "path": "course_distillation_2026-06-09.md",
+      "granularity": "file"
+    },
+    {
+      "type": "distillation",
+      "path": "course_distillation_linyizheng_extractive.md",
+      "granularity": "file"
+    },
+    {
+      "type": "distillation",
+      "path": "course_distillation_seed.md",
+      "granularity": "file"
+    },
+    {
+      "type": "document_ocr",
+      "path": "documents/material_download_attempts.md",
+      "granularity": "file"
+    }
+  ],
+  "study_paths": [],
+  "boundaries": [],
+  "quality": {
+    "counts": {
+      "lessons": 14,
+      "concepts": 0,
+      "topics": 0,
+      "methods": 0,
+      "quotes": 0,
+      "evidence": 200,
+      "study_paths": 0,
+      "boundaries": 0
+    },
+    "missing_recommended_fields": [
+      "concepts",
+      "topics",
+      "methods",
+      "quotes",
+      "study_paths"
+    ],
+    "status": "usable"
+  }
+}

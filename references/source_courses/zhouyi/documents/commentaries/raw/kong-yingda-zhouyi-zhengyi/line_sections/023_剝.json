@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 23,
+  "name": "剝",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/023_剝.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/023_剝.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/023_剝.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_020.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_020.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/23剝",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 84,
+      "char_count": 82,
+      "line_count": 5,
+      "preview": "䷖(坤下/艮上)剝不利有攸往音義(剝邦角反彖云剝剝也馬云落/也説文云裂也乾宮五世卦)疏(正義曰剝者剝落也今隂長變剛剛陽剝/落故稱剝也小人既長故不利有攸往也)"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰剝剝也柔變剛也不利有攸往小人長也順而止",
+      "start_char": 84,
+      "end_char": 637,
+      "char_count": 551,
+      "line_count": 29,
+      "preview": "彖曰剝剝也柔變剛也不利有攸往小人長也順而止之觀象也君子尚消息盈虚天行也注坤順而艮止也所以順而止之不敢以剛止者以觀其形象也强亢激拂觸忤以隕身身既傾焉功又不就非君子之所尚也音義(長之丈反下注皆同激"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山附于地剝上以厚下安宅注厚下者牀不見剝",
+      "start_char": 637,
+      "end_char": 799,
+      "char_count": 160,
+      "line_count": 9,
+      "preview": "象曰山附于地剝上以厚下安宅注厚下者牀不見剝也安宅者物不失處也厚下安宅治剝之道也音義(處/昌)(呂反又/昌預反)疏(正義曰山附於地剝者山本髙峻今附於地/即是剝落之象故云山附於地剝也上以厚)(下安"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六剝牀以足蔑貞凶注牀者人之所以安也剝牀以",
+      "start_char": 799,
+      "end_char": 1038,
+      "char_count": 237,
+      "line_count": 13,
+      "preview": "初六剝牀以足蔑貞凶注牀者人之所以安也剝牀以足猶云剝牀之足也蔑猶削也剝牀之足滅下之道也下道始滅剛隕柔長則正削而凶來也象曰剝牀以足以滅下也音義(蔑莫結反猶削也楚俗有削蔑之言馬/云無也鄭云輕慢荀作滅"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二剝牀以辨蔑貞凶注蔑猶甚極之辭也辨者足之",
+      "start_char": 1038,
+      "end_char": 1467,
+      "char_count": 427,
+      "line_count": 23,
+      "preview": "六二剝牀以辨蔑貞凶注蔑猶甚極之辭也辨者足之上也剝道浸長故剝其辨也稍近於牀轉欲滅物之所處長柔而削正以斯為徳物所棄也象曰剝牀以辨未有與也音義(辨徐音辦具之辦足上也馬鄭同黄云牀/簀也薛虞膝下也鄭符勉"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三剝之无咎注與上為應羣隂剝陽我獨協焉雖處",
+      "start_char": 1467,
+      "end_char": 1614,
+      "char_count": 145,
+      "line_count": 9,
+      "preview": "六三剝之无咎注與上為應羣隂剝陽我獨協焉雖處於剝可以无咎象曰剝之无咎失上下也注三上下各有二隂而三獨應於陽則失上下也疏(正義曰六三與/上九為應雖在)(剝陽之時獨能與陽相應雖失位處剝而无咎也象曰/失"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四剝牀以膚凶注初二剝牀民所以安未剝其身也",
+      "start_char": 1614,
+      "end_char": 1792,
+      "char_count": 176,
+      "line_count": 11,
+      "preview": "六四剝牀以膚凶注初二剝牀民所以安未剝其身也至四剝道浸長牀既剝盡以及人身小人遂盛物將失身豈唯削正靡所不凶象曰剝牀以膚切近災也音義(膚方于反京作簠謂祭器切近/如字徐巨靳反鄭云切急也)疏(正義曰剝牀"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五貫魚以宮人寵无不利注處剝之時居尊得位為",
+      "start_char": 1792,
+      "end_char": 2042,
+      "char_count": 248,
+      "line_count": 15,
+      "preview": "六五貫魚以宮人寵无不利注處剝之時居尊得位為剝之主者也剝之為害小人得寵以消君子者也若能施寵小人似宮人而已不害於正則所寵雖衆終无尤也貫魚謂此衆陰也駢頭相次似貫魚也象曰以宮人寵終无尤也音義(貫古亂反"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九碩果不食君子得輿小人剝廬注處卦之終獨全",
+      "start_char": 2042,
+      "end_char": 2335,
+      "char_count": 293,
+      "line_count": 17,
+      "preview": "上九碩果不食君子得輿小人剝廬注處卦之終獨全不落故果至于碩而不見食也君子居之則為民覆蔭小人用之則剝下所庇也象曰君子得輿民所載也小人剝廬終不可用也音義(得京董作徳輿音餘董作/車廬力居反䕃於鴆反)疏"
+    }
+  ]
+}

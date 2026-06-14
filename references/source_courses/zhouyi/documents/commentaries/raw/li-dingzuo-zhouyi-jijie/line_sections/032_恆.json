@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 32,
+  "name": "恆",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/032_恆.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/032_恆.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/032_恆.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_007.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_007.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷07",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 211,
+      "char_count": 209,
+      "line_count": 21,
+      "preview": "䷟(巽下/震上)恒亨无咎利貞虞翻曰恒久也與益旁通乾初之坤四剛柔皆應故通无咎利貞矣○鄭𤣥曰恒久也巽為風震為雷雷風相須而養物猶長女承長男夫婦同心而成家久長之道也夫婦以嘉㑹禮通故无咎其能和順幹事所行"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰恒久也剛上而柔下",
+      "start_char": 211,
+      "end_char": 774,
+      "char_count": 561,
+      "line_count": 67,
+      "preview": "彖曰恒久也剛上而柔下王弼曰剛尊柔卑得其序也雷風相與巽而動蜀才曰此本泰卦案六四降初初九升四是剛上而柔下也分乾與坤雷也分坤與乾風也是雷風相與巽而動也剛柔皆應恒九家易曰初四二五雖不正而剛柔皆應故通无"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雷風恒",
+      "start_char": 774,
+      "end_char": 896,
+      "char_count": 120,
+      "line_count": 13,
+      "preview": "象曰雷風恒宋衷曰雷以動之風以散之二者常相薄而為萬物用故君子象之以立身守節而不易道也君子以立不易方虞翻曰君子謂乾三也乾為易為立坤為方乾初之坤四三正不動故立不易方也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六浚恒貞凶无攸利",
+      "start_char": 896,
+      "end_char": 1045,
+      "char_count": 147,
+      "line_count": 15,
+      "preview": "初六浚恒貞凶无攸利侯果曰浚深恒久也初本六四自四居初始求深厚之位者也位旣非正求乃涉邪以此為正凶之道也故曰浚恒貞凶无攸利矣象曰浚恒之凶始求深也虞翻曰浚深也初下稱浚故曰浚恒乾初為淵故深矣失位變之正乾"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二悔亡",
+      "start_char": 1045,
+      "end_char": 1139,
+      "char_count": 92,
+      "line_count": 11,
+      "preview": "九二悔亡虞翻曰失位悔也動而得正處中多譽故悔亡也象曰九二悔亡能久中也荀爽曰乾為久也能久行中和以陽據隂故曰能久中也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三不恒其德或承之羞貞吝",
+      "start_char": 1139,
+      "end_char": 1304,
+      "char_count": 163,
+      "line_count": 17,
+      "preview": "九三不恒其德或承之羞貞吝荀爽曰與初同象欲據初隔二與五為兌欲悦之隔四意无所定故不恒其德與上相應欲往承之為隂所乘故或承之羞也貞吝者謂正乘其所不與隂通也无居自容故貞吝矣象曰不恒其德无所容也九家易曰言"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四田无禽象曰久非其位安得禽也",
+      "start_char": 1304,
+      "end_char": 1382,
+      "char_count": 76,
+      "line_count": 7,
+      "preview": "九四田无禽象曰久非其位安得禽也虞翻曰田為二二地上稱田无禽為五也九四失位利也上之五已變承之故曰田无禽言二五皆非其位故象曰久非其位安得禽也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五恒其德貞婦人吉夫子凶",
+      "start_char": 1382,
+      "end_char": 1571,
+      "char_count": 187,
+      "line_count": 21,
+      "preview": "六五恒其德貞婦人吉夫子凶虞翻曰動正成乾故恒其德婦人謂初巽為婦終變成益震四復初婦得歸陽從一而終故貞婦人吉也震乾之子而為巽夫故曰夫子終變成益震四從巽死於坤中故夫子凶也象曰婦人貞吉從一而終也虞翻曰一"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六震恒凶象曰震恒在上大无功也",
+      "start_char": 1571,
+      "end_char": 1701,
+      "char_count": 130,
+      "line_count": 13,
+      "preview": "上六震恒凶象曰震恒在上大无功也虞翻曰在震上故震恒五動乘陽故凶終在益上五遠應故无功也序卦曰物不可以久居其所故受之以遯韓康伯曰夫婦之道以恒為貴而物之所居不可以恒宜與世升降有時而遯者也"
+    }
+  ]
+}

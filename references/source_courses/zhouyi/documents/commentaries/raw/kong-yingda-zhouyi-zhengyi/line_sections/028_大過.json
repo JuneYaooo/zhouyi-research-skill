@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 28,
+  "name": "大過",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/028_大過.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/028_大過.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/028_大過.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_020.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_020.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/28大過",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 292,
+      "char_count": 290,
+      "line_count": 15,
+      "preview": "䷛(巽下/兌上)大過注音相過之過棟橈利有攸往亨音義(過徐古卧/反罪過也)(超過也王肅音戈震宮遊魂卦相過之過並/古卧反棟徐丁貢反橈乃教反曲折也下同)疏(正義曰/過謂過)(越之過非經過之過此衰難之"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰大過大者過也注大者乃能過也棟橈本末弱也",
+      "start_char": 292,
+      "end_char": 720,
+      "char_count": 426,
+      "line_count": 25,
+      "preview": "彖曰大過大者過也注大者乃能過也棟橈本末弱也注初為本而上為末也剛過而中注謂二也居陰過也處二中也拯弱興衰不失其中也巽而說行注巽而說行以此救難難乃濟也利有攸往乃亨注危而弗持則将安用故往乃亨大過之時大"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤滅木大過君子以獨立不懼遯世无悶注此所",
+      "start_char": 720,
+      "end_char": 986,
+      "char_count": 264,
+      "line_count": 13,
+      "preview": "象曰澤滅木大過君子以獨立不懼遯世无悶注此所以為大過非凡所及也音義(遯本又作遁/同徒遜反)疏(正義曰澤/滅木者澤)(體處下木體處上澤无滅木之理今云澤滅木者乃是/澤之甚極而至滅木是極大過越之義其大"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六藉用白茅无咎注以柔處下過而可以无咎其唯",
+      "start_char": 986,
+      "end_char": 1129,
+      "char_count": 141,
+      "line_count": 7,
+      "preview": "初六藉用白茅无咎注以柔處下過而可以无咎其唯慎乎象曰藉用白茅柔在下也音義(藉在夜反下同馬/云在下曰藉慎辰)(震/反)疏(正義曰藉用白茅者以柔處下心能謹慎薦藉扵/物用潔白之茅言以潔素之道奉事扵上也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二枯楊生稊老夫得其女妻无不利注稊者楊之秀",
+      "start_char": 1129,
+      "end_char": 2023,
+      "char_count": 892,
+      "line_count": 47,
+      "preview": "九二枯楊生稊老夫得其女妻无不利注稊者楊之秀也以陽處陰能過其本而救其弱者也上无其應心无特吝處過以此無衰不濟也故能令枯楊更生稊老夫更得少妻拯弱興衰莫盛斯爻故无不利也老過則枯少過則稚以老分少則稚者長"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三棟橈凶注居大過之時處下體之極不能救危拯",
+      "start_char": 2023,
+      "end_char": 2203,
+      "char_count": 178,
+      "line_count": 11,
+      "preview": "九三棟橈凶注居大過之時處下體之極不能救危拯弱以隆其棟而以陽處陽自守所居又應於上係心在一宜其淹溺而凶衰也象曰棟橈之凶不可以有輔也音義(溺乃/厯反)疏(正義曰棟橈凶者居大過之時處下體之/極以陽居陽"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四棟隆吉有它吝注體属上體以陽處陰能拯其弱",
+      "start_char": 2203,
+      "end_char": 2523,
+      "char_count": 318,
+      "line_count": 17,
+      "preview": "九四棟隆吉有它吝注體属上體以陽處陰能拯其弱不為下所橈者也故棟隆吉也而應在初用心不𢎞故有他吝也象曰棟隆之吉不橈乎下也疏(正義曰棟隆/吉者體居上)(體以陽處陰能拯救其弱不為下所橈故得棟隆起而/𫉬吉"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五枯楊生華老婦得其士夫无咎无譽注處得尊位",
+      "start_char": 2523,
+      "end_char": 3106,
+      "char_count": 581,
+      "line_count": 31,
+      "preview": "九五枯楊生華老婦得其士夫无咎无譽注處得尊位而以陽處陽未能拯危處得尊位亦未有橈故能生華不能生稊能得夫不能得妻處棟橈之世而為无咎无譽何可長哉故生華不可久士夫誠可醜也象曰枯楊生華何可久也老婦士夫亦可"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六過渉滅頂凶无咎注處大過之極過之甚也渉難",
+      "start_char": 3106,
+      "end_char": 3361,
+      "char_count": 255,
+      "line_count": 15,
+      "preview": "上六過渉滅頂凶无咎注處大過之極過之甚也渉難過甚故至於滅頂凶志在救時故不可咎也象曰過渉之凶不可咎也注雖凶无咎不害義也音義(頂徐都/冷反)疏(正義曰過渉滅頂凶者處大過之極是過越之甚也以/此渉危難乃"
+    }
+  ]
+}

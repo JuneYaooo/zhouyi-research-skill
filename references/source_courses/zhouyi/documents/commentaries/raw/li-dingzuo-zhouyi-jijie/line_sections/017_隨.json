@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 17,
+  "name": "隨",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/017_隨.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/017_隨.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/017_隨.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_005.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_005.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷05",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 168,
+      "char_count": 166,
+      "line_count": 13,
+      "preview": "䷐(震下/兑上)隨元亨利貞无咎虞翻曰否上之初剛來下柔初上得正故元亨利貞无咎○鄭𤣥曰震動也兌悦也内動之以德外悦之以言則天下之人咸慕其行而隨從之故謂隨也旣見隨從能長之以善通其嘉禮和之以義幹之以正則"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰隨剛來而下柔動而説隨",
+      "start_char": 168,
+      "end_char": 408,
+      "char_count": 238,
+      "line_count": 25,
+      "preview": "彖曰隨剛來而下柔動而説隨虞翻曰否乾上來之坤初故剛來而下柔動震悦兑也大亨貞无咎荀爽曰隨者震之歸䰟震歸從巽故大通動爻得正故利貞陽降隂升嫌於有咎動而得正故无咎而天下隨時虞翻曰乾為天坤為下震春兌秋三四"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤中有雷隨",
+      "start_char": 408,
+      "end_char": 617,
+      "char_count": 207,
+      "line_count": 21,
+      "preview": "象曰澤中有雷隨九家易曰兑澤震雷八月之時雷藏於澤則天下隨時之象也君子以嚮晦入宴息翟𤣥曰晦者㝠也雷者陽氣春夏用事今在澤中秋冬時也故君子象之日出視事其將晦㝠退入宴寢而休息也○侯果曰坤為晦乾之上九來入"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九官有渝貞吉出門交有功",
+      "start_char": 617,
+      "end_char": 815,
+      "char_count": 196,
+      "line_count": 19,
+      "preview": "初九官有渝貞吉出門交有功九家易曰渝變也謂陽來居初德正為震震為子得土之位故曰官也隂陽出門相與交通隂往之上亦不失正故曰貞吉而交有功象曰官有渝從正吉也出門交有功不失也鄭𤣥曰震為大塗又為日門當春分隂陽"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二係小子失丈夫",
+      "start_char": 815,
+      "end_char": 963,
+      "char_count": 146,
+      "line_count": 15,
+      "preview": "六二係小子失丈夫虞翻曰應在巽巽為繩故稱係小子謂五兌為少故曰小子丈夫謂四體大過老夫故稱大夫承四隔三故失丈夫三至上有大過象故與老婦士夫同義體咸象夫死大過故每有欲嫁之義也象曰係小子弗兼與也虞翻曰己係"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三係丈夫失小子隨有求得利居貞",
+      "start_char": 963,
+      "end_char": 1168,
+      "char_count": 203,
+      "line_count": 19,
+      "preview": "六三係丈夫失小子隨有求得利居貞虞翻曰隨家隂隨陽三之上无應上係於四失初小子故係丈夫失小子艮為居為求謂求之正得位遠應利上承四故利居貞矣象曰係丈夫志舍下也王弼曰雖體下卦二已據初將何所附故捨初係四志在"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四隨有獲貞凶有孚在道以眀何咎",
+      "start_char": 1168,
+      "end_char": 1332,
+      "char_count": 162,
+      "line_count": 17,
+      "preview": "九四隨有獲貞凶有孚在道以眀何咎虞翻曰謂獲三也失位相據在大過死象故貞凶象曰其義凶矣孚謂五初震為道三已之正四變應初得位在離故有孚在道以眀何咎象曰眀功也象曰隨有獲其義凶也虞翻曰死在大過故凶也有孚在道"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五孚于嘉吉",
+      "start_char": 1332,
+      "end_char": 1393,
+      "char_count": 59,
+      "line_count": 7,
+      "preview": "九五孚于嘉吉虞翻曰坎為孚陽稱嘉位五正故吉也象曰孚于嘉吉位正中也虞翻曰凡五言中正中正皆陽得其正以此為例矣"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六拘係之乃從維之",
+      "start_char": 1393,
+      "end_char": 1656,
+      "char_count": 263,
+      "line_count": 29,
+      "preview": "上六拘係之乃從維之虞翻曰應在艮艮手為拘巽為繩兩係稱維故拘係之乃從維之在隨之上而無所隨故維之象曰上窮是其義也王用亨于西山虞翻曰否乾為王謂五也有觀象故亨兌為西艮為山故王用亨於西山也象曰拘係之上窮也"
+    }
+  ]
+}

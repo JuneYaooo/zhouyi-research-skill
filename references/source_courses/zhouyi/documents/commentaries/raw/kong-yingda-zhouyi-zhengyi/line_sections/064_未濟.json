@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 64,
+  "name": "未濟",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/064_未濟.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/064_未濟.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/064_未濟.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_030.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_030.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/64未濟",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 240,
+      "char_count": 238,
+      "line_count": 13,
+      "preview": "䷿(坎下/離上)未濟亨小狐汔濟濡其尾无攸利音義(未濟離宫三世/卦狐徐音胡汔)(許訖反說文云水/涸也鄭云㡬也)疏(正義曰未濟亨者未濟者未能濟/渡之名也未濟之時小才居位不)(能建功立德拔難濟險若能"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰未濟亨柔得中也注以柔處中不違剛也能納剛",
+      "start_char": 240,
+      "end_char": 636,
+      "char_count": 394,
+      "line_count": 25,
+      "preview": "彖曰未濟亨柔得中也注以柔處中不違剛也能納剛健故得亨也小狐汔濟未出中也注小狐不能渉大川須汔然後乃能濟處未濟之時必剛健拔難然後乃能濟汔乃能濟未能出險之中濡其尾无攸利不續終也注小狐雖能渡而无餘力將濟"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰火在水上未濟君子以慎辨物居方注辨物居方",
+      "start_char": 636,
+      "end_char": 791,
+      "char_count": 153,
+      "line_count": 9,
+      "preview": "象曰火在水上未濟君子以慎辨物居方注辨物居方令物各當其所也音義(令力/呈反)疏(正義曰火在水上未濟/者火在水上不成烹飪)(未能濟物故曰火在水上未濟君子以慎辨物居方者/君子見未濟之時剛柔失正故用慎"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六濡其尾吝注處未濟之初最居險下不可以濟者",
+      "start_char": 791,
+      "end_char": 1147,
+      "char_count": 354,
+      "line_count": 21,
+      "preview": "初六濡其尾吝注處未濟之初最居險下不可以濟者也而欲之其應進則溺身未濟之始始於既濟之上六也濡其首猶不反至於濡其尾不知紀極者也然以隂處下非為進亢遂其志者也困則能反故不曰凶事在己量而必困乃反頑亦甚矣故"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二曵其輪貞吉注體剛履中而應於五五體隂柔應",
+      "start_char": 1147,
+      "end_char": 1441,
+      "char_count": 292,
+      "line_count": 17,
+      "preview": "九二曵其輪貞吉注體剛履中而應於五五體隂柔應與而不自任者也居未濟之時處險難之中體剛中之質而見任與拯救危難經綸屯蹇者也用健拯難循難在正而不違中故曵其輪貞吉也象曰九二貞吉中以行正也注位雖不正中以行正"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三未濟征凶利渉大川注以隂之質失位居險不能",
+      "start_char": 1441,
+      "end_char": 1690,
+      "char_count": 247,
+      "line_count": 15,
+      "preview": "六三未濟征凶利渉大川注以隂之質失位居險不能自濟者也以不正之身力不能自濟而求進焉喪其身也故曰征凶也二能拯難而已比之棄已委二載二而行溺可得乎何憂未濟故曰利渉大川象曰未濟征凶位不當也音義(喪息浪反己"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四貞吉悔亡震用伐鬼方三年有賞于大國注處未",
+      "start_char": 1690,
+      "end_char": 2071,
+      "char_count": 379,
+      "line_count": 23,
+      "preview": "九四貞吉悔亡震用伐鬼方三年有賞于大國注處未濟之時而出險難之上居文明之初體乎剛質以近至尊雖履非其位志在乎正則吉而悔亡矣其志得行靡禁其威故曰震用伐鬼方也伐鬼方者興衰之征也故每至興衰而取義焉處文明之"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五貞吉无悔君子之光有孚吉注以柔居尊處文明",
+      "start_char": 2071,
+      "end_char": 2410,
+      "char_count": 337,
+      "line_count": 21,
+      "preview": "六五貞吉无悔君子之光有孚吉注以柔居尊處文明之盛為未濟之主故必正然後乃吉吉乃得无悔也夫以柔順文明之質居於尊位付與於能而不自役使武以文御剛以柔斯誠君子之光也付物以能而不疑也物則竭力功斯克矣故曰有孚"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九有孚于飲酒无咎濡其首有孚失是注未濟之極",
+      "start_char": 2410,
+      "end_char": 2830,
+      "char_count": 420,
+      "line_count": 51,
+      "preview": "上九有孚于飲酒无咎濡其首有孚失是注未濟之極則反於既濟既濟之道所任者當也所任者當則可信之无疑而已逸焉故曰有孚于飲酒无咎也以其能信於物故得逸豫而不憂於事之廢茍不憂於事之廢而耽於樂之甚則至于失節矣由"
+    }
+  ]
+}

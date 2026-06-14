@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 14,
+  "name": "大有",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/014_大有.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/014_大有.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/014_大有.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_004.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_004.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷04",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 187,
+      "char_count": 185,
+      "line_count": 17,
+      "preview": "䷍(乾下/離上)大有元亨虞翻曰與比旁通柔得尊位大中應天而時行故元亨也○姚規曰互體有兊兊為澤位在秋也乾則施生澤則流潤離則長茂秋則成收大富有也大有則元亨矣○鄭𤣥曰六五體離處乾之上猶大臣有聖眀之德代"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰大有柔得尊位大中而上下應之曰大有",
+      "start_char": 187,
+      "end_char": 356,
+      "char_count": 167,
+      "line_count": 15,
+      "preview": "彖曰大有柔得尊位大中而上下應之曰大有王弼曰處尊以柔居中以大體無二隂以隂而分其應上下應之靡所不納大有之義也其德剛健而文明應乎天而時行是以元亨虞翻曰謂五以日應乾而行於天也時謂四時也大有亨比初動成震"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰火在天上大有",
+      "start_char": 356,
+      "end_char": 484,
+      "char_count": 126,
+      "line_count": 13,
+      "preview": "象曰火在天上大有荀爽曰謂夏火王在天萬物並生故曰大有也君子以遏惡揚善順天休命虞翻曰遏絶揚舉也乾為揚善坤為遏惡為順以乾滅坤體夬揚于王庭故遏惡揚善乾為天休二變時巽為命故順天休命"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九无交害匪咎艱則無咎",
+      "start_char": 484,
+      "end_char": 601,
+      "char_count": 115,
+      "line_count": 13,
+      "preview": "初九无交害匪咎艱則無咎虞翻曰害謂四四離火為惡人故无交害初動震為交比坤為害匪非也艱難謂陽動比初成屯屯難也變得位艱則无咎象曰大有初九无交害也虞翻曰害謂四"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二大車以載有攸往无咎",
+      "start_char": 601,
+      "end_char": 736,
+      "char_count": 133,
+      "line_count": 13,
+      "preview": "九二大車以載有攸往无咎虞翻曰比坤為大車乾來積上故大車以載往謂之五二失位變得正應五故有攸往无咎矣象曰大車以載積中不敗也虞翻曰乾為大車故曰大車以載體剛履中可以任重有應於五故所積皆中而不敗也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三公用亨于天子小人弗克",
+      "start_char": 736,
+      "end_char": 826,
+      "char_count": 88,
+      "line_count": 11,
+      "preview": "九三公用亨于天子小人弗克虞翻曰天子謂五三公位也小人謂四二變得位體鼎象故公用亨于天子四折鼎足覆公餗故小人不克也象曰公用亨于天子小人害也虞翻曰小人謂四也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四匪其彭无咎",
+      "start_char": 826,
+      "end_char": 1000,
+      "char_count": 172,
+      "line_count": 17,
+      "preview": "九四匪其彭无咎虞翻曰匪非也其位尫足尫體行不正四失位折震足故尫變而得正故无咎尫或作彭作旁聲字之誤象曰匪其彭无咎明辯晢也虞翻曰晢之離故眀辯晢也四在乾則尫在坤為鼠在震噬胏得金矢在巽折鼎足在坎為鬼方在"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五厥孚交如威如吉",
+      "start_char": 1000,
+      "end_char": 1166,
+      "char_count": 164,
+      "line_count": 17,
+      "preview": "六五厥孚交如威如吉虞翻曰孚信也發而孚二故交如乾稱威發得位故威如吉象曰厥孚交如信以發志也威如之吉易而无備也侯果曰其體文眀其德中順信發乎志以覃於物物懷其德以信應君君物交信厥孚交如也為卦之主有威不用"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九自天祐之吉无不利",
+      "start_char": 1166,
+      "end_char": 1470,
+      "char_count": 304,
+      "line_count": 31,
+      "preview": "上九自天祐之吉无不利虞翻曰謂乾也祐助也大有通比坤為自乾為天兊為祐故自天祐之比坤為順乾為信天之所助者順人之所助者信履信思順又以尚賢故自天祐之吉无不利○王弼曰餘爻皆乘剛已獨乘柔順也五為信德而已履焉"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 31,
+  "name": "咸",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/031_咸.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/031_咸.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/031_咸.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_007.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_007.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷07",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 172,
+      "char_count": 170,
+      "line_count": 15,
+      "preview": "䷞(艮下/兌上)咸亨利貞取女吉虞翻曰咸感也坤三之上成女乾上之三成男乾坤氣交以相與止而説男下女故通利貞取女吉○鄭𤣥曰咸感也艮為山兌為澤山氣下澤氣上二氣通而相應以生萬物故曰咸也其於人也嘉㑹禮通和順"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰咸感也柔上而剛下二氣感應以相與",
+      "start_char": 172,
+      "end_char": 503,
+      "char_count": 329,
+      "line_count": 33,
+      "preview": "彖曰咸感也柔上而剛下二氣感應以相與蜀才曰此本否卦案六三升上上九降三是柔上而剛下二氣交感以相與也止而説男下女是以亨利貞取女吉也王肅曰山澤以氣通男女以禮感男而下女初婚之所以為禮也通義正取女之所以為"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山上有澤咸",
+      "start_char": 503,
+      "end_char": 611,
+      "char_count": 106,
+      "line_count": 11,
+      "preview": "象曰山上有澤咸崔憬曰山高而降澤下而升山澤通氣咸之象也君子以虛受人虞翻曰君子謂否乾乾為人坤為虚謂坤虚三受上故以虛受人艮山在地下為謙在澤下為虚"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六咸其拇象曰咸其拇志在外也",
+      "start_char": 611,
+      "end_char": 666,
+      "char_count": 53,
+      "line_count": 5,
+      "preview": "初六咸其拇象曰咸其拇志在外也虞翻曰拇足大指也艮為指坤為拇故咸其拇失位遠應之四得正故志在外謂四也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六四咸其腓凶居吉象曰雖凶居吉順不害也",
+      "start_char": 666,
+      "end_char": 745,
+      "char_count": 77,
+      "line_count": 7,
+      "preview": "六四咸其腓凶居吉象曰雖凶居吉順不害也崔憬曰腓脚膊次於拇上二之象也得位居中於五有應若感應相與失艮止之禮故凶居而承比於三順止而隨於當禮故吉也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三咸其股執其隨往吝",
+      "start_char": 745,
+      "end_char": 978,
+      "char_count": 231,
+      "line_count": 21,
+      "preview": "九三咸其股執其隨往吝崔憬曰股䏶而次於腓上三之象也剛而得中雖欲感上以居艮極止而不前二隨於己志在所隨故執其隨下比二也而遂感上則失其正義故往吝窮也象曰咸其股亦不處也志在隨人所執下也虞翻曰巽為股謂二也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四貞吉悔亡憧憧往來朋從爾思",
+      "start_char": 978,
+      "end_char": 1167,
+      "char_count": 187,
+      "line_count": 21,
+      "preview": "九四貞吉悔亡憧憧往來朋從爾思虞翻曰失位悔也應初動得正故貞吉而悔亡矣憧憧懷思慮也之内為來之外為往欲感上隔五感初隔三故憧憧往來矣兌為朋少女也艮初變之四坎心為思故曰朋從爾思也象曰貞吉悔亡未感害也虞翻"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五咸其脢无悔",
+      "start_char": 1167,
+      "end_char": 1279,
+      "char_count": 110,
+      "line_count": 13,
+      "preview": "九五咸其脢无悔虞翻曰脢夾脊肉也謂四已變坎為脊故咸其脢得正故无悔象曰咸其脢志末也案末猶上也四感於初三隨其二五比於上故咸其脢志末者謂五志感於上也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六咸其輔頰舌",
+      "start_char": 1279,
+      "end_char": 1401,
+      "char_count": 122,
+      "line_count": 13,
+      "preview": "上六咸其輔頰舌虞翻曰耳目之間稱輔頰四變為目坎為耳兌為口舌故曰咸其輔頰舌象曰咸其輔頰舌媵口説也虞翻曰媵送也不得之三山澤通氣故媵口説也序卦曰夫婦之道不可不久也故受之以恒恒者久也鄭𤣥曰言夫婦當有終身"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 18,
+  "name": "蠱",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/018_蠱.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/018_蠱.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/018_蠱.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_005.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_005.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷05",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 365,
+      "char_count": 363,
+      "line_count": 35,
+      "preview": "䷑(巽下/艮上)蠱元亨虞翻曰泰初之上而與隨旁通剛上柔下乾坤交故元亨也○伏曼容曰蠱惑亂也萬事從惑而起故以蠱為事也案尚書大傳云乃命五史以書五帝之蠱事然為訓者正以太古之時无為无事也今言蠱者是卦之惑亂"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰蠱剛上而柔下巽而止蠱",
+      "start_char": 365,
+      "end_char": 704,
+      "char_count": 337,
+      "line_count": 35,
+      "preview": "彖曰蠱剛上而柔下巽而止蠱虞翻曰泰初之上故剛上坤上之初故柔下上艮下巽故巽而止蠱也蠱元亨而天下治也荀爽曰蠱者巽也巽歸合震故元亨也蠱者事也備物致用故天下治也利涉大川往有事也九家易曰陽往據隂隂來乘陽故"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山下有風蠱",
+      "start_char": 704,
+      "end_char": 820,
+      "char_count": 114,
+      "line_count": 13,
+      "preview": "象曰山下有風蠱何妥曰山者高而靜風者宣而疾有似君處上而安靜臣在下而行令也君子以振民育德虞翻曰君子謂泰乾也坤為民初上撫坤故振民乾稱德體大畜須養故以育德也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六幹父之蠱有子考无咎厲終吉",
+      "start_char": 820,
+      "end_char": 979,
+      "char_count": 157,
+      "line_count": 17,
+      "preview": "初六幹父之蠱有子考无咎厲終吉虞翻曰幹正蠱事也泰乾為父坤為事故幹父之蠱初上易位艮為子父死大過稱考故有子考變而得正故无咎厲終吉也○案位陽令首父之事也爻隂柔順子之質也象曰幹父之蠱意承考也王弼曰幹事之"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二幹母之蠱不可貞象曰幹母之蠱得中道也",
+      "start_char": 979,
+      "end_char": 1050,
+      "char_count": 69,
+      "line_count": 7,
+      "preview": "九二幹母之蠱不可貞象曰幹母之蠱得中道也虞翻曰應在五泰坤為母故幹母之蠱失位故不可貞變而得正故貞而得中道也○案位隂居内母之象"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三幹父之蠱小有悔无大咎象曰幹父之蠱終无咎",
+      "start_char": 1050,
+      "end_char": 1152,
+      "char_count": 100,
+      "line_count": 11,
+      "preview": "九三幹父之蠱小有悔无大咎象曰幹父之蠱終无咎也王弼曰以剛幹事而无其應故有悔也履得其位以正幹父雖小有悔終无大咎矣○案爻位俱陽父之事"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四裕父之蠱往見吝",
+      "start_char": 1152,
+      "end_char": 1254,
+      "char_count": 100,
+      "line_count": 11,
+      "preview": "六四裕父之蠱往見吝虞翻曰裕不能爭也孔子曰父有爭子則身不陷於不義四隂體大過本末弱故裕父之蠱兌為見變而失正故往見吝象曰往未得是其義也象曰裕父之蠱往未得也虞翻曰往失位折鼎足故未得"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五幹父之蠱用譽",
+      "start_char": 1254,
+      "end_char": 1366,
+      "char_count": 110,
+      "line_count": 11,
+      "preview": "六五幹父之蠱用譽荀爽曰體和應中承陽有實用斯幹事榮譽之道也象曰幹父用譽承以德也虞翻曰譽謂二也二五失位變而得正故用譽變二使承五故承以德二乾爻故稱德矣"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九不事王侯",
+      "start_char": 1366,
+      "end_char": 1589,
+      "char_count": 223,
+      "line_count": 27,
+      "preview": "上九不事王侯虞翻曰泰乾為王坤為事應在於三震為侯坤象不見故不事王侯髙尚其事虞翻曰謂五已變巽為高艮陽升在坤上故高尚其事象曰不事王侯志可則也荀爽曰年老事終不當其位體艮為止故不事王侯據上臨下重隂累實故"
+    }
+  ]
+}

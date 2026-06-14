@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 25,
+  "name": "無妄",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/025_無妄.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/025_無妄.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/025_無妄.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_006.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_006.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷06",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 160,
+      "char_count": 158,
+      "line_count": 17,
+      "preview": "䷘(震下/乾上)无妄何妥曰乾上震下天威下行物皆絜齊不敢虚妄也元亨利貞遯上之初此所謂四陽二隂非大壯則遯來也剛來交初體乾故元亨三四失位故利貞也其匪正有眚不利有攸往虞翻曰非正謂上也四已之正上動成坎故"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰无妄剛自外來而為主於内",
+      "start_char": 160,
+      "end_char": 468,
+      "char_count": 306,
+      "line_count": 35,
+      "preview": "彖曰无妄剛自外來而為主於内蜀才曰此本遯卦案剛自上降為主於初故動而健剛中而應也於是乎邪妄之道消大通以正矣无妄大亨乃天道恒命也動而健剛中而應大亨以正天之命也其匪正有眚不利有攸往虞翻曰動震也健大亨謂"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天下雷行物與无妄",
+      "start_char": 468,
+      "end_char": 806,
+      "char_count": 336,
+      "line_count": 31,
+      "preview": "象曰天下雷行物與无妄九家易曰天下雷行陽氣普徧無物不與故曰物與也物受之以生无有災妄故曰物與无妄也○虞翻曰與謂舉妄亡也謂雷以動之震為反生萬物出震无妄者也故曰物與无妄序卦曰復則不妄矣故受之以无妄而京"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九无妄往吉",
+      "start_char": 806,
+      "end_char": 909,
+      "char_count": 101,
+      "line_count": 11,
+      "preview": "初九无妄往吉虞翻曰謂應四也四失位故命變之正四變得位承五應初故往吉矣在外稱往矣象曰无妄之往得志也虞翻曰四變應初夫妻體正故徃得志矣"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二不耕穫不菑畬則利有攸往",
+      "start_char": 909,
+      "end_char": 1064,
+      "char_count": 153,
+      "line_count": 15,
+      "preview": "六二不耕穫不菑畬則利有攸往虞翻曰有益耕象无坤田故不耨震為禾稼艮為手禾在手中故稱穫田在初一歲曰菑在二三歲曰畬初爻非坤故不菑而畬也得位應五利四變之益則坤體成有耒耨之利故利有攸往往應五也象曰不耕穫未"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三无妄之災或繋之牛行人之得邑人之災象曰行",
+      "start_char": 1064,
+      "end_char": 1229,
+      "char_count": 163,
+      "line_count": 15,
+      "preview": "六三无妄之災或繋之牛行人之得邑人之災象曰行人得牛邑人災也虞翻曰上動體坎故稱災也四動之正坤為牛艮為鼻為止巽為桑為繩繋牛鼻而止桑下故或繋之牛也乾為行人坤為邑人乾四據三故行人之得三係於四故邑人之災或"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四可貞无咎",
+      "start_char": 1229,
+      "end_char": 1284,
+      "char_count": 53,
+      "line_count": 7,
+      "preview": "九四可貞无咎虞翻曰動則正故可貞承五應初故无咎也象曰可貞无咎固有之也虞翻曰動隂承陽故固有之也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五无妄之疾勿藥有喜",
+      "start_char": 1284,
+      "end_char": 1465,
+      "char_count": 179,
+      "line_count": 17,
+      "preview": "九五无妄之疾勿藥有喜虞翻曰四已之正上動體坎坎為疾病故曰无妄之疾也巽為木艮為石故稱藥矣坎為多眚藥不可試故勿藥有喜康子饋藥丘未達故不嘗此之謂也象曰无妄之藥不可試也侯果曰位正居尊為无妄貴主百姓有過在"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九无妄行有眚无攸利",
+      "start_char": 1465,
+      "end_char": 1628,
+      "char_count": 163,
+      "line_count": 19,
+      "preview": "上九无妄行有眚无攸利虞翻曰動而成坎故行有眚乘剛逆命故无攸利天命不祐行矣哉象曰无妄之行窮之災也崔憬曰居无妄之中有妄者也妄而應三上下非正窮而反妄故為災也序卦曰有无妄然後可畜也故受之以大畜崔憬曰有誠"
+    }
+  ]
+}

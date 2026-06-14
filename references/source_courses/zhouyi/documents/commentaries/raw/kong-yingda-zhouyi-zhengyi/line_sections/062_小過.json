@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 62,
+  "name": "小過",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/062_小過.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/062_小過.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/062_小過.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_030.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_030.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/62小過",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 617,
+      "char_count": 615,
+      "line_count": 31,
+      "preview": "䷽(艮下/震上)小過亨利貞可小事不可大事飛鳥遺之音不宜上宜下大吉注飛鳥遺其音聲哀以求處上愈无所適下則得安愈上則愈窮莫若飛鳥也音義(過古卧反義與大/過同王肅云音戈)(兌宫逰魂卦遺如字上時掌反注同"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰小過小者過而亨也注小者謂凡諸小事也過於",
+      "start_char": 617,
+      "end_char": 1201,
+      "char_count": 582,
+      "line_count": 35,
+      "preview": "彖曰小過小者過而亨也注小者謂凡諸小事也過於小事而通者也過以利貞與時行也注過而得以利貞應時宜也施過於恭儉利貞者也柔得中是以小事吉也剛失位而不中是以不可大事也注成大事者必在剛也柔而浸大剝之道也有飛"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山上有雷小過君子以行過乎恭喪過乎哀用過",
+      "start_char": 1201,
+      "end_char": 1325,
+      "char_count": 122,
+      "line_count": 7,
+      "preview": "象曰山上有雷小過君子以行過乎恭喪過乎哀用過乎儉音義(行下/孟反)疏(正義曰雷之所出本出於地今出山/上過其本所故曰小過小人過差失)(在慢易奢侈故君子矯之以行/過乎恭喪遏乎哀用過乎儉也)"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六飛鳥以凶注小過上逆下順初應在上卦進而之",
+      "start_char": 1325,
+      "end_char": 1459,
+      "char_count": 132,
+      "line_count": 7,
+      "preview": "初六飛鳥以凶注小過上逆下順初應在上卦進而之逆无所錯足飛鳥之凶也象曰飛鳥以凶不可如何也音義(錯本又作措又/作厝同七路反)疏(正義曰小過之義上逆下順而/初應在上卦進而之逆同於飛)(鳥无所錯足故曰飛"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二過其祖遇其妣不及其君遇其臣无咎注過而得",
+      "start_char": 1459,
+      "end_char": 1736,
+      "char_count": 275,
+      "line_count": 17,
+      "preview": "六二過其祖遇其妣不及其君遇其臣无咎注過而得之謂之遇在小過而當位過而得之之謂也祖始也謂初也妣者居内履中而正者也過初而履二位故曰過其祖而遇其妣過而不至於僭盡於臣位而已故曰不及其君遇其臣无咎象曰不及"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三弗過防之從或戕之凶注小過之時大者不立故",
+      "start_char": 1736,
+      "end_char": 2062,
+      "char_count": 324,
+      "line_count": 19,
+      "preview": "九三弗過防之從或戕之凶注小過之時大者不立故令小者得過也居下體之上以陽當位而不能先過防之至令小者或過而復應而從焉其從之也則戕之凶至矣故曰弗過防之從或戕之凶也象曰從或戕之凶如何也音義(戕徐在良反注"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四无咎弗過遇之往厲必戒勿用永貞注雖體陽爻",
+      "start_char": 2062,
+      "end_char": 2637,
+      "char_count": 573,
+      "line_count": 35,
+      "preview": "九四无咎弗過遇之往厲必戒勿用永貞注雖體陽爻而不居其位不為責主故得无咎也失位在下不能過者也以其不能過故得合於免咎之宜故曰弗過遇之夫晏安鴆毒不可懐也處於小過不寧之時而以陽居隂不能有所為者也以此自守"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五密雲不雨自我西郊公弋取彼在穴注小過小者",
+      "start_char": 2637,
+      "end_char": 3351,
+      "char_count": 712,
+      "line_count": 43,
+      "preview": "六五密雲不雨自我西郊公弋取彼在穴注小過小者過於大也六得五位隂之盛也故密雲不雨至于西郊也夫雨者隂在於上而陽薄之而不得通則蒸而為雨今艮止於下而不交焉故不雨也是故小畜尚往而亨則不雨也小過陽不上交亦不"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六弗遇過之飛鳥離之凶是謂災眚注小人之過遂",
+      "start_char": 3351,
+      "end_char": 3609,
+      "char_count": 258,
+      "line_count": 15,
+      "preview": "上六弗遇過之飛鳥離之凶是謂災眚注小人之過遂至上極過而不知限至於亢也過至於亢将何所遇飛而不已将何所託災自己致復何言哉象曰弗遇過之已亢也音義(遇玉付反本多誤/故詳之眚生領反)疏(正義曰上六處小過/"
+    }
+  ]
+}

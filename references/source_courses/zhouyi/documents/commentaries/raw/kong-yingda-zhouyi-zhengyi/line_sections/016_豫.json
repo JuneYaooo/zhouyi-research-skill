@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 16,
+  "name": "豫",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/016_豫.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/016_豫.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/016_豫.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_018.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_018.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/16豫",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 240,
+      "char_count": 238,
+      "line_count": 13,
+      "preview": "䷏(坤下/震上)豫利建侯行師音義(豫餘慮反悦豫也備豫也/馬云豫樂震宫一世卦)疏(正義/曰謂)(之豫者取逸豫之義以和順而動動不違衆衆皆説豫/故謂之豫也動而衆説故可利建侯也以順而動不加)(无罪故可"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰豫剛應而志行順以動豫豫順以動故天地如之",
+      "start_char": 240,
+      "end_char": 1626,
+      "char_count": 1384,
+      "line_count": 65,
+      "preview": "彖曰豫剛應而志行順以動豫豫順以動故天地如之而况建侯行師乎天地以順動故日月不過而四時不忒聖人以順動則刑罰清而民服豫之時義大矣哉音義(忒他得反鄭云/差也京作貸)疏(正義曰豫剛應而志行順以動豫/者剛"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雷出地奮豫先王以作樂崇徳殷薦之上帝以配",
+      "start_char": 1626,
+      "end_char": 1948,
+      "char_count": 320,
+      "line_count": 15,
+      "preview": "象曰雷出地奮豫先王以作樂崇徳殷薦之上帝以配祖考音義(奮方問反殷於勤反馬云盛也説文云作樂/之盛稱殷京作隱薦將電反本又作&KR1002;同或)(作廌獸/名耳非)疏(正義曰案諸卦之象或云雲上于天或云"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六鳴豫凶注處豫之初而特得志於上樂過則淫志",
+      "start_char": 1948,
+      "end_char": 2098,
+      "char_count": 148,
+      "line_count": 9,
+      "preview": "初六鳴豫凶注處豫之初而特得志於上樂過則淫志窮則凶豫何可鳴象曰初六鳴豫志窮凶也疏(正義曰/鳴豫者)(處豫之初而獨得應於四逸豫之甚是聲鳴于豫但逸/樂之極過則淫荒獨得於樂所以凶也象曰志窮凶者)(釋鳴"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二介于石不終日貞吉注處豫之時得位履中安夫",
+      "start_char": 2098,
+      "end_char": 2406,
+      "char_count": 306,
+      "line_count": 19,
+      "preview": "六二介于石不終日貞吉注處豫之時得位履中安夫貞正不求茍豫者也順不茍從豫不違中是以上交不諂下交不瀆明禍福之所生故不茍説辯必然之理故不改其操介如石焉不終日明矣象曰不終日貞吉以中正也音義(介音界纎介古"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三盱豫悔遲有悔注居下體之極處兩卦之際履非",
+      "start_char": 2406,
+      "end_char": 2769,
+      "char_count": 361,
+      "line_count": 19,
+      "preview": "六三盱豫悔遲有悔注居下體之極處兩卦之際履非其位承動豫之主若其睢盱而豫悔亦生焉遲而不從豫之所疾位非所據而以從豫進退離悔宜其然矣象曰盱豫有悔位不當也音義(盱香于反睢盱也向云睢/盱小人喜悦之貌王肅云"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四由豫大有得勿疑朋盍簪注處豫之時居動之始",
+      "start_char": 2769,
+      "end_char": 3107,
+      "char_count": 336,
+      "line_count": 19,
+      "preview": "九四由豫大有得勿疑朋盍簪注處豫之時居動之始獨體陽爻衆隂所從莫不由之以得其豫故曰由豫大有得也夫不信於物物亦疑焉故勿疑則朋合疾也盍合也簪疾也象曰由豫大有得志大行也音義(由從也/鄭云用)(也馬作猶云"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五貞疾恒不死注四以剛動為豫之主專權執制非",
+      "start_char": 3107,
+      "end_char": 3329,
+      "char_count": 220,
+      "line_count": 13,
+      "preview": "六五貞疾恒不死注四以剛動為豫之主專權執制非巳所乘故不敢與四爭權而又居中處尊未可得亡是以必常至于貞疾恒不死而已象曰六五貞疾乘剛也恒不死中未亡也疏(正義曰貞疾恒不死者四以剛動/為豫之主專權執制非巳"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六㝠豫成有渝无咎注處動豫之極極豫盡樂故至",
+      "start_char": 3329,
+      "end_char": 3499,
+      "char_count": 170,
+      "line_count": 9,
+      "preview": "上六㝠豫成有渝无咎注處動豫之極極豫盡樂故至于冥豫成也過豫不已何可長乎故必渝變然後无咎象曰冥豫在上何可長也音義(冥覓經反馬云冥昧耽/於樂也王廙云深也又)(亡定反鄭讀為鳴渝羊/朱反盡津忍反樂音洛)"
+    }
+  ]
+}

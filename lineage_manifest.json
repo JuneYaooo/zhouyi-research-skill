@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1",
+  "course_name": "周易研究 Skill",
+  "skill_name": "zhouyi-research-skill",
+  "roles": [
+    "mentor"
+  ],
+  "modes": [
+    "mentor"
+  ],
+  "scope": "zhouyi-research",
+  "evidence_strategy": "standard",
+  "progress_strategy": "tracked",
+  "generated_at": "2026-06-09T23:54:52",
+  "generated_by": {
+    "id": "lineage-skill",
+    "repository": "https://github.com/JuneYaooo/lineage-skill",
+    "script": "scripts/build_course_skill.py"
+  },
+  "provenance": {
+    "watermark": "lineage-skill:course-skill-builder:v0.1",
+    "watermark_visibility": "manifest-only",
+    "note": "This runtime Skill was exported from lineage-skill and pruned for source-grounded Zhouyi research use."
+  },
+  "reference_status": {
+    "zhouyi_research_map.md": "added",
+    "course_package.json": "copied",
+    "course_digest.md": "copied",
+    "full_transcript.md": "stubbed",
+    "concept_glossary.md": "stubbed",
+    "quote_index.md": "stubbed",
+    "study_paths.md": "stubbed",
+    "lesson_index.json": "stubbed",
+    "evidence_map.json": "generated",
+    "mentor_playbook.md": "stubbed",
+    "mentor_sessions.md": "stubbed",
+    "learner_progress.json": "stubbed"
+  }
+}

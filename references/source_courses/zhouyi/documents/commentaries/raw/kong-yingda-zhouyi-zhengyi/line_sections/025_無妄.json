@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 25,
+  "name": "無妄",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/025_無妄.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/025_無妄.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/025_無妄.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_020.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_020.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/25無妄",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 200,
+      "char_count": 198,
+      "line_count": 11,
+      "preview": "䷘(震下/乾上)无妄元亨利貞其匪正有眚不利有攸往音義(妄亡亮/反无妄)(无虚妄也説文云妄亂也馬鄭王肅皆/云妄猶望謂无所希望也巽宮四世卦)疏(正義曰无妄/者以剛為内)(主動而能健以此臨下物皆无敢"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰无妄剛自外來而為主于内注謂震也動而健注",
+      "start_char": 200,
+      "end_char": 939,
+      "char_count": 737,
+      "line_count": 45,
+      "preview": "彖曰无妄剛自外來而為主于内注謂震也動而健注震動而乾健也剛中而應注謂五也大亨以正天之命也注剛自外來而為主於内動而愈健剛中而應威剛方正私欲不行何可以妄使有妄之道滅无妄之道成非大亨利貞而何剛自外來而"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天下雷行物與无妄注與辭也猶皆也天下雷行",
+      "start_char": 939,
+      "end_char": 1311,
+      "char_count": 370,
+      "line_count": 21,
+      "preview": "象曰天下雷行物與无妄注與辭也猶皆也天下雷行物皆不可以妄也先王以茂對時育萬物注茂盛也物皆不敢妄然後萬物乃得各全其性對時育物莫盛於斯也音義(茂盛也馬云茂/勉也對配也)疏(正義曰天下雷行者雷是/威恐"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九无妄往吉注體剛處下以貴下賤行不犯妄故往",
+      "start_char": 1311,
+      "end_char": 1400,
+      "char_count": 87,
+      "line_count": 5,
+      "preview": "初九无妄往吉注體剛處下以貴下賤行不犯妄故往得其志象曰无妄之往得志也音義(下賤之下/遐嫁反)疏(正義/曰无)(妄往吉者體剛居下以貴下賤所行/教化不為妄動故往吉而得志也)"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二不耕穫不菑畬則利有攸往注不耕而穫不菑而",
+      "start_char": 1400,
+      "end_char": 1745,
+      "char_count": 343,
+      "line_count": 17,
+      "preview": "六二不耕穫不菑畬則利有攸往注不耕而穫不菑而畬代終已成而不造也不擅其美乃盡臣道故利有攸往象曰不耕穫未富也音義(穫黄郭反或依注作不耕/而穫非下句亦然菑側其)(反馬云田一嵗也董云反草也畬音餘馬云田三"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三无妄之災或繋之牛行人之得邑人之災注以陰",
+      "start_char": 1745,
+      "end_char": 2142,
+      "char_count": 395,
+      "line_count": 23,
+      "preview": "六三无妄之災或繋之牛行人之得邑人之災注以陰居陽行違謙順是无妄之所以為災也牛者稼穡之資也二以不耕而穫利有攸往而三為不順之行故或繋之牛是有司之所以為獲彼人之所以為災也故曰行人之得邑人之災也象曰行人"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四可貞无咎注處无妄之時以陽居陰以剛乗柔履",
+      "start_char": 2142,
+      "end_char": 2327,
+      "char_count": 183,
+      "line_count": 11,
+      "preview": "九四可貞无咎注處无妄之時以陽居陰以剛乗柔履於謙順比近至尊故可以任正固有所守而无咎也象曰可貞无咎固有之也音義(比毗志反近/附近之近)疏(正義曰可/貞无咎者)(以陽居陰以剛乗柔履於謙順上近至尊可以"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五无妄之疾勿藥有喜注居得尊位為无妄之主者",
+      "start_char": 2327,
+      "end_char": 2852,
+      "char_count": 523,
+      "line_count": 29,
+      "preview": "九五无妄之疾勿藥有喜注居得尊位為无妄之主者也下皆无妄害非所致而取藥焉疾之甚也非妄之災勿治自復非妄而藥之則凶故曰勿藥有喜象曰无妄之藥不可試也注藥攻有妄者也而反攻无妄故不可試也音義(試試驗一/云用"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九无妄行有眚无攸利注處不可妄之極唯宜静保",
+      "start_char": 2852,
+      "end_char": 2951,
+      "char_count": 99,
+      "line_count": 7,
+      "preview": "上九无妄行有眚无攸利注處不可妄之極唯宜静保其身而已故不可以行也象曰无妄之行窮之災也疏(正義曰處不可妄之極唯宜静保其身若動行必有災/眚无所利也位處窮極動則致災故象云无妄之行窮)(之災/也)"
+    }
+  ]
+}

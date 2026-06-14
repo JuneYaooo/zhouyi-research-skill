@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 15,
+  "name": "謙",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/015_謙.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/015_謙.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/015_謙.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_004.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_004.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷04",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 181,
+      "char_count": 179,
+      "line_count": 19,
+      "preview": "䷎(艮下/坤上)謙亨虞翻曰乾上九來之坤與履旁通天道下濟故亨○彭城蔡景君説剝上來之三君子有終虞翻曰君子為三艮終萬物故君子有終○鄭𤣥曰艮為山坤為地山體高今在地下其於人道高能下下謙之象亨者嘉㑹之禮以"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰謙亨",
+      "start_char": 181,
+      "end_char": 792,
+      "char_count": 609,
+      "line_count": 71,
+      "preview": "彖曰謙亨九家易曰艮山坤地山至高地至卑以至高下至卑故曰謙也謙者兊世艮與兊合故亨天道下濟而光明荀爽曰乾來之坤故下濟隂去為離陽來成坎日月之象故光眀也地道卑而上行侯果曰此本剥卦乾之上九來居坤三是天道下"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰地中有山謙",
+      "start_char": 792,
+      "end_char": 998,
+      "char_count": 204,
+      "line_count": 19,
+      "preview": "象曰地中有山謙劉表曰地中有山以高下下故曰謙謙之為道降已升人山本地上今居地中亦降體之義故為謙象也君子以裒多益寡稱物平施虞翻曰君子謂三裒取也艮為多坤為寡乾為物為施坎為平謙乾盈益謙故以裒多益寡稱物平"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六謙謙君子用涉大川吉",
+      "start_char": 998,
+      "end_char": 1122,
+      "char_count": 122,
+      "line_count": 13,
+      "preview": "初六謙謙君子用涉大川吉荀爽曰初最在下為謙二隂承陽亦為謙故曰謙謙也二隂一陽相與成體故曰君子也九三體坎故用涉大川吉也象曰謙謙君子卑以自牧也九家易曰承陽卑謙以陽自牧養也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二鳴謙貞吉",
+      "start_char": 1122,
+      "end_char": 1228,
+      "char_count": 104,
+      "line_count": 13,
+      "preview": "六二鳴謙貞吉姚信曰三體震為善鳴二親承之故曰鳴謙得正處中故貞吉象曰鳴謙貞吉中心得也崔憬曰言中正心與謙相得○虞翻曰中正謂二坎為心也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三勞謙君子有終吉",
+      "start_char": 1228,
+      "end_char": 1349,
+      "char_count": 119,
+      "line_count": 13,
+      "preview": "九三勞謙君子有終吉荀爽曰體坎為勞終下二隂君子有終故吉也象曰勞謙君子萬民服也荀爽曰陽當居五自卑下衆降居下體君有下國之意也衆隂皆欲撝陽上居五位羣隂順陽故萬民服也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四无不利撝謙",
+      "start_char": 1349,
+      "end_char": 1424,
+      "char_count": 73,
+      "line_count": 9,
+      "preview": "六四无不利撝謙荀爽曰四得位處正家性為謙故无不利隂欲撝三使上居五故曰撝謙撝猶舉也象曰无不利撝謙不違則也九家易曰隂撝上陽不違法則"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五不富以其鄰",
+      "start_char": 1424,
+      "end_char": 1567,
+      "char_count": 141,
+      "line_count": 17,
+      "preview": "六五不富以其鄰荀爽曰鄰謂四與上也自四以上乘陽乘陽失實故皆不富五居中有體故總言之利用侵伐无不利荀爽曰謂陽利侵伐來上无敢不利之者象曰利用侵伐征不服也荀爽曰不服謂五也○案六五離爻離為戈兵侵伐之象也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六鳴謙利用行師征邑國",
+      "start_char": 1567,
+      "end_char": 1826,
+      "char_count": 259,
+      "line_count": 25,
+      "preview": "上六鳴謙利用行師征邑國虞翻曰應在震故曰鳴謙體師象震為行坤為邑國利五之正已得從征故利用行師征邑國象曰鳴謙志未得也可用行師征邑國也九家易曰隂陽相應故鳴善也雖應不承故志未得謂下九三可行師來上坤為邑國"
+    }
+  ]
+}

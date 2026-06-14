@@ -1,0 +1,299 @@
+{
+  "course": "lin-yizheng-yijing-jiedu",
+  "lessons": [
+    {
+      "lesson": "p01",
+      "title": "《易經》成書史 (一)",
+      "notes": "analysis/lesson_notes/p01_audio.md",
+      "transcript": "transcripts/p01_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p01_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p01",
+      "filtered_visual_analysis": "visual_analysis_filtered/p01_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p01",
+        "raw_frame_count": 38,
+        "kept_frame_count": 30,
+        "dropped_frame_count": 8
+      },
+      "model_keyframes": {
+        "lesson": "p01",
+        "candidate_count": 76,
+        "selected_count": 10,
+        "selected_dir": "keyframes_model_selected/p01"
+      }
+    },
+    {
+      "lesson": "p02",
+      "title": "《易經》成書史 (二)",
+      "notes": "analysis/lesson_notes/p02_audio.md",
+      "transcript": "transcripts/p02_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p02_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p02",
+      "filtered_visual_analysis": "visual_analysis_filtered/p02_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p02",
+        "raw_frame_count": 40,
+        "kept_frame_count": 35,
+        "dropped_frame_count": 5
+      },
+      "model_keyframes": {
+        "lesson": "p02",
+        "candidate_count": 80,
+        "selected_count": 11,
+        "selected_dir": "keyframes_model_selected/p02"
+      }
+    },
+    {
+      "lesson": "p03",
+      "title": "《易經》成書史 (三)",
+      "notes": "analysis/lesson_notes/p03_audio.md",
+      "transcript": "transcripts/p03_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p03_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p03",
+      "filtered_visual_analysis": "visual_analysis_filtered/p03_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p03",
+        "raw_frame_count": 73,
+        "kept_frame_count": 57,
+        "dropped_frame_count": 16
+      },
+      "model_keyframes": {
+        "lesson": "p03",
+        "candidate_count": 145,
+        "selected_count": 16,
+        "selected_dir": "keyframes_model_selected/p03"
+      }
+    },
+    {
+      "lesson": "p04",
+      "title": "《易經》的結構與術語",
+      "notes": "analysis/lesson_notes/p04_audio.md",
+      "transcript": "transcripts/p04_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p04_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p04",
+      "filtered_visual_analysis": "visual_analysis_filtered/p04_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p04",
+        "raw_frame_count": 42,
+        "kept_frame_count": 31,
+        "dropped_frame_count": 11
+      },
+      "model_keyframes": {
+        "lesson": "p04",
+        "candidate_count": 84,
+        "selected_count": 10,
+        "selected_dir": "keyframes_model_selected/p04"
+      }
+    },
+    {
+      "lesson": "p05",
+      "title": "易經的筮占 (一)",
+      "notes": "analysis/lesson_notes/p05_audio.md",
+      "transcript": "transcripts/p05_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p05_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p05",
+      "filtered_visual_analysis": "visual_analysis_filtered/p05_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p05",
+        "raw_frame_count": 48,
+        "kept_frame_count": 48,
+        "dropped_frame_count": 0
+      },
+      "model_keyframes": {
+        "lesson": "p05",
+        "candidate_count": 96,
+        "selected_count": 12,
+        "selected_dir": "keyframes_model_selected/p05"
+      }
+    },
+    {
+      "lesson": "p06",
+      "title": "易經的筮占 (二)",
+      "notes": "analysis/lesson_notes/p06_audio.md",
+      "transcript": "transcripts/p06_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p06_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p06",
+      "filtered_visual_analysis": "visual_analysis_filtered/p06_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p06",
+        "raw_frame_count": 43,
+        "kept_frame_count": 43,
+        "dropped_frame_count": 0
+      },
+      "model_keyframes": {
+        "lesson": "p06",
+        "candidate_count": 86,
+        "selected_count": 13,
+        "selected_dir": "keyframes_model_selected/p06"
+      }
+    },
+    {
+      "lesson": "p07",
+      "title": "易經的筮占 (三)",
+      "notes": "analysis/lesson_notes/p07_audio.md",
+      "transcript": "transcripts/p07_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p07_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p07",
+      "filtered_visual_analysis": "visual_analysis_filtered/p07_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p07",
+        "raw_frame_count": 40,
+        "kept_frame_count": 34,
+        "dropped_frame_count": 6
+      },
+      "model_keyframes": {
+        "lesson": "p07",
+        "candidate_count": 81,
+        "selected_count": 9,
+        "selected_dir": "keyframes_model_selected/p07"
+      }
+    },
+    {
+      "lesson": "p08",
+      "title": "《易經》的詮釋 (一)",
+      "notes": "analysis/lesson_notes/p08_audio.md",
+      "transcript": "transcripts/p08_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p08_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p08",
+      "filtered_visual_analysis": "visual_analysis_filtered/p08_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p08",
+        "raw_frame_count": 49,
+        "kept_frame_count": 48,
+        "dropped_frame_count": 1
+      },
+      "model_keyframes": {
+        "lesson": "p08",
+        "candidate_count": 98,
+        "selected_count": 14,
+        "selected_dir": "keyframes_model_selected/p08"
+      }
+    },
+    {
+      "lesson": "p09",
+      "title": "《易經》的詮釋 (二)",
+      "notes": "analysis/lesson_notes/p09_audio.md",
+      "transcript": "transcripts/p09_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p09_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p09",
+      "filtered_visual_analysis": "visual_analysis_filtered/p09_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p09",
+        "raw_frame_count": 47,
+        "kept_frame_count": 44,
+        "dropped_frame_count": 3
+      },
+      "model_keyframes": {
+        "lesson": "p09",
+        "candidate_count": 93,
+        "selected_count": 13,
+        "selected_dir": "keyframes_model_selected/p09"
+      }
+    },
+    {
+      "lesson": "p10",
+      "title": "《易經》的詮釋 (三)",
+      "notes": "analysis/lesson_notes/p10_audio.md",
+      "transcript": "transcripts/p10_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p10_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p10",
+      "filtered_visual_analysis": "visual_analysis_filtered/p10_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p10",
+        "raw_frame_count": 48,
+        "kept_frame_count": 48,
+        "dropped_frame_count": 0
+      },
+      "model_keyframes": {
+        "lesson": "p10",
+        "candidate_count": 97,
+        "selected_count": 13,
+        "selected_dir": "keyframes_model_selected/p10"
+      }
+    },
+    {
+      "lesson": "p11",
+      "title": "乾坤卦解 (一)",
+      "notes": "analysis/lesson_notes/p11_audio.md",
+      "transcript": "transcripts/p11_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p11_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p11",
+      "filtered_visual_analysis": "visual_analysis_filtered/p11_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p11",
+        "raw_frame_count": 48,
+        "kept_frame_count": 45,
+        "dropped_frame_count": 3
+      },
+      "model_keyframes": {
+        "lesson": "p11",
+        "candidate_count": 96,
+        "selected_count": 9,
+        "selected_dir": "keyframes_model_selected/p11"
+      }
+    },
+    {
+      "lesson": "p12",
+      "title": "乾坤卦解 (二)",
+      "notes": "analysis/lesson_notes/p12_audio.md",
+      "transcript": "transcripts/p12_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p12_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p12",
+      "filtered_visual_analysis": "visual_analysis_filtered/p12_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p12",
+        "raw_frame_count": 47,
+        "kept_frame_count": 46,
+        "dropped_frame_count": 1
+      },
+      "model_keyframes": {
+        "lesson": "p12",
+        "candidate_count": 95,
+        "selected_count": 12,
+        "selected_dir": "keyframes_model_selected/p12"
+      }
+    },
+    {
+      "lesson": "p13",
+      "title": "乾坤卦解 (三)",
+      "notes": "analysis/lesson_notes/p13_audio.md",
+      "transcript": "transcripts/p13_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p13_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p13",
+      "filtered_visual_analysis": "visual_analysis_filtered/p13_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p13",
+        "raw_frame_count": 51,
+        "kept_frame_count": 40,
+        "dropped_frame_count": 11
+      },
+      "model_keyframes": {
+        "lesson": "p13",
+        "candidate_count": 102,
+        "selected_count": 13,
+        "selected_dir": "keyframes_model_selected/p13"
+      }
+    },
+    {
+      "lesson": "p14",
+      "title": "綜述《易經》要義",
+      "notes": "analysis/lesson_notes/p14_audio.md",
+      "transcript": "transcripts/p14_audio_transcript.json",
+      "keyframe_manifest": "keyframe_selection/p14_model_keyframes_manifest.json",
+      "keyframe_dir": "keyframes_model_selected/p14",
+      "filtered_visual_analysis": "visual_analysis_filtered/p14_filtered_visual_analysis.md",
+      "filtered_frames": {
+        "lesson": "p14",
+        "raw_frame_count": 48,
+        "kept_frame_count": 45,
+        "dropped_frame_count": 3
+      },
+      "model_keyframes": {
+        "lesson": "p14",
+        "candidate_count": 97,
+        "selected_count": 11,
+        "selected_dir": "keyframes_model_selected/p14"
+      }
+    }
+  ]
+}

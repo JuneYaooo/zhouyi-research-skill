@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 63,
+  "name": "既濟",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/063_既濟.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/063_既濟.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/063_既濟.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_030.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_030.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/63既濟",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 224,
+      "char_count": 222,
+      "line_count": 11,
+      "preview": "䷾(離下/坎上)既濟亨小利貞初吉終亂音義(濟節既反下卦同鄭云/既已也盡也濟度也坎)(宫三世卦亨小絶句/以小連利貞者非)疏(正義曰既濟亨小利貞初吉終/亂者濟者濟渡之名既者皆盡)(之稱萬事皆濟故以"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "象曰既濟亨小者亨也注既濟者以皆濟為義者也小",
+      "start_char": 224,
+      "end_char": 694,
+      "char_count": 468,
+      "line_count": 29,
+      "preview": "象曰既濟亨小者亨也注既濟者以皆濟為義者也小者不遺乃為皆濟故舉小者以明既濟也利貞剛柔正而位當也注剛柔正而位當則邪不可以行矣故唯正乃利貞也初吉柔得中也終止則亂其道窮也注柔得中則小者亨也柔不得中則小"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰水在火上既濟君子以思患而豫防之注存不忘",
+      "start_char": 694,
+      "end_char": 788,
+      "char_count": 92,
+      "line_count": 5,
+      "preview": "象曰水在火上既濟君子以思患而豫防之注存不忘亡既濟不忘未濟也疏(正義曰水在火上炊爨之象飲/食以之而成性命以之而濟故)(曰水在火上既濟也但既濟之道初/吉終亂故君子思其後患而豫防之)"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九曵其輪濡其尾无咎注最處既濟之初始濟者也",
+      "start_char": 788,
+      "end_char": 998,
+      "char_count": 208,
+      "line_count": 13,
+      "preview": "初九曵其輪濡其尾无咎注最處既濟之初始濟者也始濟未渉於燥故輪曵而尾濡也雖未造易心无顧戀志棄難者也其於義也无所咎也象曰曵其輪義无咎也音義(曵以制反濡音儒注同燥西早反造七報/反易以䜴反難乃旦反卦末幷"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二婦喪其茀勿逐七日得注居中履正處文明之盛",
+      "start_char": 998,
+      "end_char": 1493,
+      "char_count": 493,
+      "line_count": 31,
+      "preview": "六二婦喪其茀勿逐七日得注居中履正處文明之盛而應乎五隂之光盛者也然居初三之間而近不相得上不承三下不比初夫以光盛之隂處於二陽之間近而不相得能无見侵乎故曰喪其茀也稱婦者以明自有夫而他人侵之也茀首飾也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三髙宗伐鬼方三年克之小人勿用注處既濟之時",
+      "start_char": 1493,
+      "end_char": 1813,
+      "char_count": 318,
+      "line_count": 17,
+      "preview": "九三髙宗伐鬼方三年克之小人勿用注處既濟之時居文明之終履得其位是居衰末而能濟者也故高宗伐鬼方三年乃克也君子處之故能興也小人居之遂喪邦也象曰三年克之憊也音義(鬼方蒼頡篇云鬼逺/也憊備拜反鄭云劣)("
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四繻有衣袽終日戒注繻宜曰濡衣袽所以塞舟漏",
+      "start_char": 1813,
+      "end_char": 2116,
+      "char_count": 301,
+      "line_count": 17,
+      "preview": "六四繻有衣袽終日戒注繻宜曰濡衣袽所以塞舟漏也履得其正而近不與三五相得夫有隙之棄舟而得濟者有衣袽也鄰於不親而得全者終日戒也象曰終日戒有所疑也音義(繻而朱反鄭王肅云音須子夏作/襦王廙同薛云古文作繻"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五東鄰殺牛不如西鄰之禴祭實受其福注牛祭之",
+      "start_char": 2116,
+      "end_char": 2623,
+      "char_count": 505,
+      "line_count": 29,
+      "preview": "九五東鄰殺牛不如西鄰之禴祭實受其福注牛祭之盛者禴祭之薄者居既濟之時而處尊位物皆濟矣将何為焉其所務者祭祀而已祭祀之盛莫盛修德故沼沚之毛蘋蘩之菜可羞於鬼神故黍稷非馨明德惟馨是以東鄰殺牛不如西鄰之禴"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六濡其首厲注處既濟之極既濟道窮則之於未濟",
+      "start_char": 2623,
+      "end_char": 2780,
+      "char_count": 157,
+      "line_count": 9,
+      "preview": "上六濡其首厲注處既濟之極既濟道窮則之於未濟之於未濟則首先犯焉過而不已則遇於難故濡其首也將沒不久危莫先焉象曰濡其首厲何可久也疏(正/義)(曰上六處既濟之極則反於未濟若反於未濟則首先/犯焉若進而不"
+    }
+  ]
+}

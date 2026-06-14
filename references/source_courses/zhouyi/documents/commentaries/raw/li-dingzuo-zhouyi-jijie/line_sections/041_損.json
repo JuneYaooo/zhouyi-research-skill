@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 41,
+  "name": "損",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/041_損.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/041_損.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/041_損.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_008.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_008.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷08",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 253,
+      "char_count": 251,
+      "line_count": 27,
+      "preview": "䷨(兌下/艮上)損鄭𤣥曰艮為山兌為澤互體坤坤為地山在地上澤在地下澤以自損增山之髙也猶諸侯損其國之富以貢獻於天子故謂之損矣有孚元吉无咎可貞利有攸往虞翻曰泰初之上損下益上以據二隂故有孚元吉无咎艮男"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰損損下益上其道上行",
+      "start_char": 253,
+      "end_char": 721,
+      "char_count": 466,
+      "line_count": 57,
+      "preview": "彖曰損損下益上其道上行蜀才曰此本泰卦案坤之上九下處乾三乾之九三上升坤六損下益上者也陽德上行故曰其道上行矣損而有孚荀爽曰謂損乾之三居上孚二隂也元吉无咎荀爽曰居上據隂故元吉无咎以未得位嫌於咎也可貞"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山下有澤損君子以懲忿窒欲",
+      "start_char": 721,
+      "end_char": 810,
+      "char_count": 87,
+      "line_count": 7,
+      "preview": "象曰山下有澤損君子以懲忿窒欲虞翻曰君子泰乾乾陽剛武為忿坤隂吝嗇為欲損乾之初成兌説故懲忿初上據坤艮為山故欲窒也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九祀事遄往无咎酌損之",
+      "start_char": 810,
+      "end_char": 919,
+      "char_count": 107,
+      "line_count": 11,
+      "preview": "初九祀事遄往无咎酌損之虞翻曰祀祭祀坤為事謂二也遄速酌取也二失正初利二速往合志於五得正无咎已得之應故遄往无咎酌損之故象曰上合志也祀舊作已也象曰祀事遄往尚合志也虞翻曰終成旣濟謂二上合志於五也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二利貞征凶弗損益之",
+      "start_char": 919,
+      "end_char": 1037,
+      "char_count": 116,
+      "line_count": 13,
+      "preview": "九二利貞征凶弗損益之虞翻曰失位當之正故利貞征行也震為征失正毁折故不征之五則凶二之五成益小損大益故弗損益之矣象曰九二利貞中以為志也虞翻曰動體離中故為志也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三三人行則損一人",
+      "start_char": 1037,
+      "end_char": 1212,
+      "char_count": 173,
+      "line_count": 19,
+      "preview": "六三三人行則損一人虞翻曰泰乾三爻為三人震為行故三人行損初之上故則損一人一人行則得其友虞翻曰一人謂泰初之上損剛益柔故一人行兌為友初之上據坤應兌故則得其友言致一也象曰一人行三則疑也虞翻曰坎為疑上益"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四損其疾使遄有喜无咎",
+      "start_char": 1212,
+      "end_char": 1385,
+      "char_count": 171,
+      "line_count": 17,
+      "preview": "六四損其疾使遄有喜无咎虞翻曰四謂二也四得位遠應初二疾上五已得承之謂二之五三上復坎為疾也陽在五稱喜故損其疾使遄有喜二上體觀得正承五故无咎矣象曰損其疾亦可喜也蜀才曰四當承上而有初應必上之所疑矣初四"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五或益之十朋之龜弗克違元吉",
+      "start_char": 1385,
+      "end_char": 1688,
+      "char_count": 301,
+      "line_count": 29,
+      "preview": "六五或益之十朋之龜弗克違元吉虞翻曰謂二五已變成益故或益之坤數十兊為朋三上失位三動離為龜十謂神靈攝寳文筮山澤水火之龜也故十朋之龜三上易位成旣濟故弗克違元吉矣象曰六五元吉自上祐也侯果曰内柔外剛龜之"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九弗損益之无咎貞吉",
+      "start_char": 1688,
+      "end_char": 2028,
+      "char_count": 340,
+      "line_count": 35,
+      "preview": "上九弗損益之无咎貞吉虞翻曰損上益三也上失正之三得位故弗損益之无咎貞吉動成旣濟故大得志利有攸往得臣无家虞翻曰謂三往之上故利有攸往二五已動成益坤為臣三變據坤成家人故曰得臣動而應三成旣濟則家人壞故曰"
+    }
+  ]
+}

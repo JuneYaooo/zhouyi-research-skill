@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 22,
+  "name": "賁",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/022_賁.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/022_賁.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/022_賁.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_018.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_018.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/22賁",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 181,
+      "char_count": 179,
+      "line_count": 11,
+      "preview": "䷕(離下/艮上)賁亨小利有攸徃音義(賁彼偽反徐甫寄反李軌府瓫/反傅氏云賁古斑字文章貌鄭)(云變也文飾之貌王肅符文反/云有文飾黄白色艮宫一世卦)疏(正義曰賁飾也以剛/柔二象交相文飾也)(賁亨者以"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰賁亨柔來而文剛故亨分剛上而文柔故小利有",
+      "start_char": 181,
+      "end_char": 1070,
+      "char_count": 887,
+      "line_count": 49,
+      "preview": "彖曰賁亨柔來而文剛故亨分剛上而文柔故小利有攸徃注剛柔不分文何由生故坤之上六來居二位柔來文剛之義也柔來文剛居位得中是以亨乾之九二分居上位分剛上而文柔之義也剛上文柔不得中位不若柔來文剛故小利有攸徃"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山下有火賁君子以明庶政无敢折獄注處賁之",
+      "start_char": 1070,
+      "end_char": 1240,
+      "char_count": 168,
+      "line_count": 9,
+      "preview": "象曰山下有火賁君子以明庶政无敢折獄注處賁之時止物以文明不可以威刑故君子以明庶政而无敢折獄音義(明蜀才本作命折之舌反注/同鄭云斷也斷音丁亂反)疏(正義曰山下/有火賁者欲)(見火上照山有光明文飾也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九賁其趾舍車而徒注在賁之始以剛處下居於无",
+      "start_char": 1240,
+      "end_char": 1460,
+      "char_count": 218,
+      "line_count": 13,
+      "preview": "初九賁其趾舍車而徒注在賁之始以剛處下居於无位棄於不義安夫徒步以從其志者也故飾其趾舍車而徒義弗乘之謂也象曰舍車而徒義弗乘也音義(趾/一)(本作止鄭云趾足舍音捨下及注同車音/居鄭張本作輿從漢時始有"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二賁其須注得其位而无應三亦无應俱无應而比",
+      "start_char": 1460,
+      "end_char": 1646,
+      "char_count": 184,
+      "line_count": 11,
+      "preview": "六二賁其須注得其位而无應三亦无應俱无應而比焉近而相得者也須之為物上附者也循其所履以附於上故曰賁其須也象曰賁其須與上興也音義(須如/字字)(從彡水邊作須非比毗志反下/同上附之上時掌循似遵反)疏("
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三賁如濡如永貞吉注處下體之極居得其位與二",
+      "start_char": 1646,
+      "end_char": 1847,
+      "char_count": 199,
+      "line_count": 13,
+      "preview": "九三賁如濡如永貞吉注處下體之極居得其位與二相比俱履其正和合相潤以成其文者也既得其飾又得其潤故曰賁如濡如也永保其貞物莫之陵故曰永貞吉也象曰永貞之吉終莫之陵也音義(濡如/臾反)疏(正義/曰賁)(如"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四賁如皤如白馬翰如匪宼婚媾注有應在初而閡",
+      "start_char": 1847,
+      "end_char": 2278,
+      "char_count": 429,
+      "line_count": 25,
+      "preview": "六四賁如皤如白馬翰如匪宼婚媾注有應在初而閡於三為已宼難二志相感不𫉬通亨欲靜則疑初之應欲進則懼三之難故或飾或素内懷疑懼也鮮絜其馬翰如以待雖履正位未敢累其志也三為剛猛未可輕犯匪寇乃婚終无尤也象曰六"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五賁于丘園束帛戔戔吝終吉注處得尊位為飾之",
+      "start_char": 2278,
+      "end_char": 2997,
+      "char_count": 717,
+      "line_count": 37,
+      "preview": "六五賁于丘園束帛戔戔吝終吉注處得尊位為飾之主飾之盛者也施飾於物其道害也施飾丘園盛莫大焉故賁于束帛丘園乃落賁于丘園帛乃戔戔用莫過儉泰而能約故必吝焉乃得終吉也象曰六五之吉有喜也音義(賁黄本作世束帛"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九白賁无咎注處飾之終飾終反素故任其質素不",
+      "start_char": 2997,
+      "end_char": 3168,
+      "char_count": 171,
+      "line_count": 23,
+      "preview": "上九白賁无咎注處飾之終飾終反素故任其質素不勞文飾而无咎也以白為飾而无患憂得志者也象曰白賁无咎上得志也疏(正義曰白賁无咎者處飾之終/飾終則反素故任其質素不勞)(文飾故曰白賁无咎也守志任真得其/本"
+    }
+  ]
+}

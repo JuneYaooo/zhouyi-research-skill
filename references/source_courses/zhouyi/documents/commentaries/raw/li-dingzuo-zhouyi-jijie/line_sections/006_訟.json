@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 6,
+  "name": "訟",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/006_訟.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/006_訟.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/006_訟.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_003.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_003.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷03",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 271,
+      "char_count": 269,
+      "line_count": 29,
+      "preview": "䷅(坎下/乾上)訟有孚干寳曰訟離之遊䰟也離為戈兵此天氣將刑殺聖人將用師之卦也訟不親也兆民未識天命不同之意○荀爽曰陽來居二而孚於初故曰訟有孚矣窒惕中吉虞翻曰遯三之二也孚謂二窒塞止也惕懼二也二失位"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰訟上剛下險險而健訟",
+      "start_char": 271,
+      "end_char": 818,
+      "char_count": 545,
+      "line_count": 53,
+      "preview": "彖曰訟上剛下險險而健訟盧氏曰險而健者恒好爭訟也訟有孚窒惕中吉剛來而得中也蜀才曰此本遯卦案二進居三三降居二是剛來而得中也終凶訟不可成也王肅曰以訟成功者終必凶也○王弼曰凢不和而訟无施而可涉難特甚焉"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天與水違行訟",
+      "start_char": 818,
+      "end_char": 959,
+      "char_count": 139,
+      "line_count": 15,
+      "preview": "象曰天與水違行訟荀爽曰天自西轉水自東流上下違行成訟之象也君子以作事謀始虞翻曰君子謂乾三來變坤為作事坎為謀乾知大始故以作事謀始○干寳曰省民之情以制作也武王故先觀兵孟津蓋以卜天下之心故曰作事謀始也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六不永所事小有言終吉",
+      "start_char": 959,
+      "end_char": 1115,
+      "char_count": 154,
+      "line_count": 15,
+      "preview": "初六不永所事小有言終吉虞翻曰永長也坤為事初失位而為訟始故不永所事也小有言謂初四易位成震言三食舊德震象半見故小有言初變得正故終吉也象曰不永所事訟不可長也雖小有言其辯明也盧氏曰初欲應四而二據之蹔爭"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二不克訟歸而逋",
+      "start_char": 1115,
+      "end_char": 1346,
+      "char_count": 229,
+      "line_count": 27,
+      "preview": "九二不克訟歸而逋虞翻曰謂與四訟坎為隱伏故逋乾位剛在上坎濡失正故不克也其邑人三百戸无眚虞翻曰眚災也坎為眚謂二變應五乾為百坤為戸三爻故三百戸坎化為坤故无眚象曰不克訟歸逋竄也荀爽曰三不克訟故逋而歸坤"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三食舊德貞厲終吉",
+      "start_char": 1346,
+      "end_char": 1580,
+      "char_count": 232,
+      "line_count": 25,
+      "preview": "六三食舊德貞厲終吉虞翻曰乾為舊德食謂初四二已變之正三動得位體噬嗑食四變食乾故食舊德三變在坎正危貞厲得位故終吉也或從王事无成虞翻曰乾為王二變否時坤為事故或從王事道无成而代有終故曰无成坤三同義也象"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四不克訟復卽命渝安貞吉",
+      "start_char": 1580,
+      "end_char": 1703,
+      "char_count": 121,
+      "line_count": 13,
+      "preview": "九四不克訟復卽命渝安貞吉虞翻曰失位故不克訟渝變也不克訟故復位變而成巽巽為命令故復卽命渝動而得位故安貞吉謂二已變坤安也象曰復卽命渝安貞吉不失也侯果曰初旣辯眀四訟妄也詔旣不克當反就前理變其詔命則安"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五訟元吉象曰訟元吉以中正也",
+      "start_char": 1703,
+      "end_char": 1810,
+      "char_count": 105,
+      "line_count": 9,
+      "preview": "九五訟元吉象曰訟元吉以中正也王肅曰以中正之德齊乖爭之俗元吉也○王弼曰處得尊訟之主用其中正以斷枉直中則不過正則不邪剛則无所溺公則无所偏故訟元吉"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九或錫之鞶帶",
+      "start_char": 1810,
+      "end_char": 2281,
+      "char_count": 471,
+      "line_count": 47,
+      "preview": "上九或錫之鞶帶虞翻曰錫謂王之錫命鞶帶大帶男子鞶革初四已易位三二之正巽為腰帶故鞶帶終朝三褫之虞翻曰位終乾上二變時坤為終離為日乾為甲日出甲上故稱朝應在三三變時艮為手故終朝三褫之使變應己則去其鞶帶體"
+    }
+  ]
+}

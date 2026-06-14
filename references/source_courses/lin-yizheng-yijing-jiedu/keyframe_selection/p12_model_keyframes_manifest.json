@@ -1,0 +1,266 @@
+{
+  "lesson": "p12",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 95,
+  "selected_count": 12,
+  "selected_dir": "keyframes_model_selected/p12",
+  "selected": [
+    {
+      "frame": "frame_0008.jpg",
+      "timestamp": "07:00",
+      "reason": "板书呈现了易学的基本概念架构，包括“易”的三义（变易、简易、不易）以及“理象数”三大要素。",
+      "keywords": [
+        "易",
+        "变易",
+        "理象数"
+      ],
+      "selected_path": "keyframes_model_selected/p12/frame_0008.jpg"
+    },
+    {
+      "frame": "frame_0013.jpg",
+      "timestamp": "12:00",
+      "reason": "在原有基础上增加了更详细的衍生概念，板书左侧第一板块关于易的定义与组成内容基本完整。",
+      "keywords": [
+        "理象数",
+        "造化",
+        "阴阳"
+      ],
+      "selected_path": "keyframes_model_selected/p12/frame_0013.jpg"
+    },
+    {
+      "frame": "frame_0021.jpg",
+      "timestamp": "20:00",
+      "reason": "开始绘制“天”与“人”关系的结构图，引入“命”与“性”等核心哲学概念，是新的重要知识点。",
+      "keywords": [
+        "天人关系",
+        "命",
+        "性"
+      ],
+      "selected_path": "keyframes_model_selected/p12/frame_0021.jpg"
+    },
+    {
+      "frame": "frame_0025.jpg",
+      "timestamp": "24:00",
+      "reason": "左侧“天-人-物”的哲学架构图板书完整清晰，展示了理、气、命、性、情等概念的层级与推演关系。",
+      "keywords": [
+        "天人物",
+        "理气",
+        "天命"
+      ],
+      "selected_path": "keyframes_model_selected/p12/frame_0025.jpg"
+    },
+    {
+      "frame": "frame_0032.jpg",
+      "timestamp": "31:00",
+      "reason": "板书右侧出现了易经核心概念“乾”卦的四德“元亨利贞”，并配以循环图示解释其周期对应关系，此阶段全板信息量最丰富。",
+      "keywords": [
+        "乾卦",
+        "元亨利贞",
+        "循环图"
+      ],
+      "selected_path": "keyframes_model_selected/p12/frame_0032.jpg"
+    },
+    {
+      "frame": "frame_0048.jpg",
+      "timestamp": "47:00",
+      "reason": "黑板清空后开启全新主题，讲者开始板书“时”与“位”，这是易经六爻解卦的两个最核心维度。",
+      "keywords": [
+        "时",
+        "位",
+        "解卦维度"
+      ],
+      "selected_path": "keyframes_model_selected/p12/frame_0048.jpg"
+    },
+    {
+      "frame": "frame_0059.jpg",
+      "timestamp": "58:00",
+      "reason": "板书呈现“时”、“位”、“守得住”等核心概念",
+      "keywords": [
+        "时",
+        "位",
+        "守得住"
+      ],
+      "selected_path": "keyframes_model_selected/p12/frame_0059.jpg"
+    },
+    {
+      "frame": "frame_0068.jpg",
+      "timestamp": "67:00",
+      "reason": "右侧开始绘制复杂的概念关系箭头图",
+      "keywords": [
+        "关系图",
+        "概念联系"
+      ],
+      "selected_path": "keyframes_model_selected/p12/frame_0068.jpg"
+    },
+    {
+      "frame": "frame_0076.jpg",
+      "timestamp": "75:00",
+      "reason": "左侧补充了“太极”、“两仪”、“四象”等宇宙观概念",
+      "keywords": [
+        "太极",
+        "两仪",
+        "四象"
+      ],
+      "selected_path": "keyframes_model_selected/p12/frame_0076.jpg"
+    },
+    {
+      "frame": "frame_0085.jpg",
+      "timestamp": "84:00",
+      "reason": "左上角补充了“乾健”概念",
+      "keywords": [
+        "乾健"
+      ],
+      "selected_path": "keyframes_model_selected/p12/frame_0085.jpg"
+    },
+    {
+      "frame": "frame_0091.jpg",
+      "timestamp": "90:00",
+      "reason": "左上角补充“失道凶”，右侧关系图进一步完善",
+      "keywords": [
+        "失道",
+        "凶"
+      ],
+      "selected_path": "keyframes_model_selected/p12/frame_0091.jpg"
+    },
+    {
+      "frame": "frame_0094.jpg",
+      "timestamp": "93:00",
+      "reason": "右侧绘制了完整的六爻卦画",
+      "keywords": [
+        "卦画",
+        "六爻"
+      ],
+      "selected_path": "keyframes_model_selected/p12/frame_0094.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0008.jpg",
+          "timestamp": "07:00",
+          "reason": "板书呈现了易学的基本概念架构，包括“易”的三义（变易、简易、不易）以及“理象数”三大要素。",
+          "keywords": [
+            "易",
+            "变易",
+            "理象数"
+          ]
+        },
+        {
+          "frame": "frame_0013.jpg",
+          "timestamp": "12:00",
+          "reason": "在原有基础上增加了更详细的衍生概念，板书左侧第一板块关于易的定义与组成内容基本完整。",
+          "keywords": [
+            "理象数",
+            "造化",
+            "阴阳"
+          ]
+        },
+        {
+          "frame": "frame_0021.jpg",
+          "timestamp": "20:00",
+          "reason": "开始绘制“天”与“人”关系的结构图，引入“命”与“性”等核心哲学概念，是新的重要知识点。",
+          "keywords": [
+            "天人关系",
+            "命",
+            "性"
+          ]
+        },
+        {
+          "frame": "frame_0025.jpg",
+          "timestamp": "24:00",
+          "reason": "左侧“天-人-物”的哲学架构图板书完整清晰，展示了理、气、命、性、情等概念的层级与推演关系。",
+          "keywords": [
+            "天人物",
+            "理气",
+            "天命"
+          ]
+        },
+        {
+          "frame": "frame_0032.jpg",
+          "timestamp": "31:00",
+          "reason": "板书右侧出现了易经核心概念“乾”卦的四德“元亨利贞”，并配以循环图示解释其周期对应关系，此阶段全板信息量最丰富。",
+          "keywords": [
+            "乾卦",
+            "元亨利贞",
+            "循环图"
+          ]
+        },
+        {
+          "frame": "frame_0048.jpg",
+          "timestamp": "47:00",
+          "reason": "黑板清空后开启全新主题，讲者开始板书“时”与“位”，这是易经六爻解卦的两个最核心维度。",
+          "keywords": [
+            "时",
+            "位",
+            "解卦维度"
+          ]
+        }
+      ],
+      "dropped_summary": "未选帧主要为板书过程中的未完成过渡态、讲者仅有动作/站位变化但板书内容无实质新增的重复画面，以及开场黑板空白的画面。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0059.jpg",
+          "timestamp": "58:00",
+          "reason": "板书呈现“时”、“位”、“守得住”等核心概念",
+          "keywords": [
+            "时",
+            "位",
+            "守得住"
+          ]
+        },
+        {
+          "frame": "frame_0068.jpg",
+          "timestamp": "67:00",
+          "reason": "右侧开始绘制复杂的概念关系箭头图",
+          "keywords": [
+            "关系图",
+            "概念联系"
+          ]
+        },
+        {
+          "frame": "frame_0076.jpg",
+          "timestamp": "75:00",
+          "reason": "左侧补充了“太极”、“两仪”、“四象”等宇宙观概念",
+          "keywords": [
+            "太极",
+            "两仪",
+            "四象"
+          ]
+        },
+        {
+          "frame": "frame_0085.jpg",
+          "timestamp": "84:00",
+          "reason": "左上角补充了“乾健”概念",
+          "keywords": [
+            "乾健"
+          ]
+        },
+        {
+          "frame": "frame_0091.jpg",
+          "timestamp": "90:00",
+          "reason": "左上角补充“失道凶”，右侧关系图进一步完善",
+          "keywords": [
+            "失道",
+            "凶"
+          ]
+        },
+        {
+          "frame": "frame_0094.jpg",
+          "timestamp": "93:00",
+          "reason": "右侧绘制了完整的六爻卦画",
+          "keywords": [
+            "卦画",
+            "六爻"
+          ]
+        }
+      ],
+      "dropped_summary": "剔除了板书无明显变化、讲者遮挡核心内容或与前后高度重复的过渡帧",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "95 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

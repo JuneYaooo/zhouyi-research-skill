@@ -1,0 +1,69 @@
+[
+  {
+    "id": "wang-bi-zhouyi-zhu",
+    "title": "周易注",
+    "authors": [
+      "王弼",
+      "韩康伯"
+    ],
+    "layer": "义理派注本",
+    "source_url": "https://zh.wikisource.org/wiki/周易註_(四庫全書本)",
+    "full_view_url": "https://zh.wikisource.org/wiki/周易註_(四庫全書本)/全覽",
+    "local_source_inventory": "documents/commentaries/commentary_source_inventory.md",
+    "planned_raw_dir": "documents/commentaries/raw/wang-bi-zhouyi-zhu",
+    "planned_distilled_file": "documents/commentaries/distilled/wang-bi-zhouyi-zhu.md",
+    "status": "all-69-chapters-raw-parsed-concept-indexed-001-064-refined-065-069-appendix-refined",
+    "priority": "P0"
+  },
+  {
+    "id": "zhu-xi-zhouyi-benyi",
+    "title": "原本周易本义",
+    "authors": [
+      "朱熹"
+    ],
+    "layer": "宋代理学注本",
+    "source_url": "https://zh.wikisource.org/wiki/原本周易本義_(四庫全書本)",
+    "local_source_inventory": "documents/commentaries/commentary_source_inventory.md",
+    "planned_raw_dir": "documents/commentaries/raw/zhu-xi-zhouyi-benyi",
+    "planned_distilled_file": "documents/commentaries/distilled/zhu-xi-zhouyi-benyi.md",
+    "status": "kanripo-15-volumes-raw-parsed-64-hexagram-indexed-001-064-refined",
+    "priority": "P1"
+  },
+  {
+    "id": "kong-yingda-zhouyi-zhengyi",
+    "title": "周易正义",
+    "authors": [
+      "孔颖达"
+    ],
+    "layer": "经学注疏",
+    "source_url": "https://zh.wikisource.org/wiki/周易正義",
+    "local_source_inventory": "documents/commentaries/commentary_source_inventory.md",
+    "planned_raw_dir": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi",
+    "planned_distilled_file": "documents/commentaries/distilled/kong-yingda-zhouyi-zhengyi.md",
+    "status": "kanripo-14-files-raw-parsed-64-hexagram-routed-wikisource-url-indexed",
+    "priority": "P1",
+    "local_hexagram_map": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/hexagram_map.md",
+    "local_fetch_status": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/fetch_status.md",
+    "kanripo_repo": "KR1a0007",
+    "local_volume_index": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volume_index.md"
+  },
+  {
+    "id": "li-dingzuo-zhouyi-jijie",
+    "title": "周易集解",
+    "authors": [
+      "李鼎祚"
+    ],
+    "layer": "诸家集解与象数旧说",
+    "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)",
+    "local_source_inventory": "documents/commentaries/commentary_source_inventory.md",
+    "planned_raw_dir": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie",
+    "planned_distilled_file": "documents/commentaries/distilled/li-dingzuo-zhouyi-jijie.md",
+    "status": "kanripo-18-files-raw-parsed-64-hexagram-routed-17-volume-indexed",
+    "priority": "P2",
+    "local_page_index": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/page_index.md",
+    "local_hexagram_map": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/hexagram_map.md",
+    "local_fetch_status": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/fetch_status.md",
+    "kanripo_repo": "KR1a0008",
+    "local_volume_index": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/volume_index.md"
+  }
+]

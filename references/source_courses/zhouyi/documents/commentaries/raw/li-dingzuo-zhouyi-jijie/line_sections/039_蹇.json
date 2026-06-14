@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 39,
+  "name": "蹇",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/039_蹇.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/039_蹇.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/039_蹇.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_008.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_008.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷08",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 185,
+      "char_count": 183,
+      "line_count": 23,
+      "preview": "䷦(艮下/坎上)蹇利西南虞翻曰觀上反三也坤西南卦五在坤中坎為月月生西南故利西南往得中謂西南得朋也不利東北虞翻曰謂三也艮東北之卦月消於艮喪乙滅癸故不利東北其道窮也則東北喪朋矣利見大人虞翻曰離為見"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰蹇難也險在前也見險而能止知矣哉",
+      "start_char": 185,
+      "end_char": 478,
+      "char_count": 291,
+      "line_count": 31,
+      "preview": "彖曰蹇難也險在前也見險而能止知矣哉虞翻曰離見坎險艮為止觀乾為智故知矣哉蹇利西南往得中也荀爽曰西南謂坤升二往居坤五故得中也不利東北其道窮也荀爽曰東北艮也艮在坎下見險而止故其道窮也利見大人往有功也"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山上有水蹇",
+      "start_char": 478,
+      "end_char": 592,
+      "char_count": 112,
+      "line_count": 13,
+      "preview": "象曰山上有水蹇崔憬曰山上至險加之以水蹇之象也君子以反身脩德虞翻曰君子謂觀乾坤為身觀上反三故反身陽在三進德脩業故以反身脩德孔子曰德之不脩是吾憂也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六往蹇來譽",
+      "start_char": 592,
+      "end_char": 695,
+      "char_count": 101,
+      "line_count": 11,
+      "preview": "初六往蹇來譽虞翻曰譽謂二二多譽也失位應隂往歴坎險故往蹇變而得位以陽承二故來而譽矣象曰往蹇來譽宜待也虞翻曰艮為時謂變之正以待四也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二王臣蹇蹇匪躬之故",
+      "start_char": 695,
+      "end_char": 861,
+      "char_count": 164,
+      "line_count": 17,
+      "preview": "六二王臣蹇蹇匪躬之故虞翻曰觀乾為王坤為臣為躬坎為蹇也之應涉坤二五俱坎故王臣蹇蹇觀上之三折坤之體臣道得正故匪躬之故象曰終无尤也象曰王臣蹇蹇終无尤也侯果曰處艮之二上應於五五在坎中險而又險志在匡弼匪"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三往蹇來反",
+      "start_char": 861,
+      "end_char": 914,
+      "char_count": 51,
+      "line_count": 7,
+      "preview": "九三往蹇來反虞翻曰應正歴險故往蹇反身據二故來反也象曰往蹇來反内喜之也虞翻曰内喜謂二隂也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四往蹇來連",
+      "start_char": 914,
+      "end_char": 1052,
+      "char_count": 136,
+      "line_count": 15,
+      "preview": "六四往蹇來連虞翻曰連輦蹇難也在兩坎間進則无應故往蹇退初介三故來連也象曰往蹇來連當位實也荀爽曰蹇難之世不安其所欲往之三不得承陽故曰往蹇也來還承五則與至尊相連故曰來連也處正承陽故曰當位實也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五大蹇朋來",
+      "start_char": 1052,
+      "end_char": 1184,
+      "char_count": 130,
+      "line_count": 13,
+      "preview": "九五大蹇朋來虞翻曰當位正邦故大蹇睽兌為朋故朋來也象曰大蹇朋來以中節也干寳曰在險之中而當王位故曰大蹇此葢以託文王為紂所囚也承上據四應三衆隂竝至此葢以託四臣能以權智相救也故曰以中節也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六往蹇來碩吉利見大人",
+      "start_char": 1184,
+      "end_char": 1439,
+      "char_count": 255,
+      "line_count": 25,
+      "preview": "上六往蹇來碩吉利見大人虞翻曰隂在險上變失位故往蹇碩謂三艮為碩退來之三故來碩得位有應故吉也離為見大人謂五故利見大人矣象曰往蹇來碩志在内也利見大人以從貴也侯果曰處蹇之極體猶在坎水无所之故曰往蹇來而"
+    }
+  ]
+}

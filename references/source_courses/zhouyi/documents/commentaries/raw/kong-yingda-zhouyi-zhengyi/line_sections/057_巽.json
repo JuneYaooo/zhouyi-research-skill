@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 57,
+  "name": "巽",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/057_巽.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/057_巽.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/057_巽.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_028.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_028.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/57巽",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 337,
+      "char_count": 335,
+      "line_count": 19,
+      "preview": "䷸(巽下/巽上)巽小亨注全以巽為徳是以小亨也上下皆巽不違其令命乃行也故申命行事之時上下不可以不巽也利有攸徃注巽悌以行物无距也利見大人注大人用之道愈隆也音義(巽孫問反入也廣雅云/順也八純卦象風象"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰重巽以申命注命乃行也未有不巽而命行也剛",
+      "start_char": 337,
+      "end_char": 786,
+      "char_count": 447,
+      "line_count": 23,
+      "preview": "彖曰重巽以申命注命乃行也未有不巽而命行也剛巽乎中正而志行注以剛而能用巽處于中正物所與也柔皆順乎剛注明无違逆故得小亨是以小亨利有攸徃利見大人音義(重直/龍反)疏(正義曰重巽以申命者此/卦以卑巽為"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰隨風巽君子以申命行事疏(正義曰随風巽者兩/風相隨故曰隨風風)",
+      "start_char": 786,
+      "end_char": 891,
+      "char_count": 103,
+      "line_count": 5,
+      "preview": "象曰隨風巽君子以申命行事疏(正義曰随風巽者兩/風相隨故曰隨風風)(既相隨物无不順故曰隨風巽君子以申命行事者/風之隨至非是令初故君子訓之以申命行事也)"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六進退利武人之貞注處令之初未能服令者也故",
+      "start_char": 891,
+      "end_char": 1166,
+      "char_count": 273,
+      "line_count": 15,
+      "preview": "初六進退利武人之貞注處令之初未能服令者也故進退也成命齊邪莫善武人故利武人之貞以整之象曰進退志疑也注巽順之志進退疑懼利武人之貞志治也音義(邪似嗟反下并下/卦同治直吏反)疏(正義曰初六處令之初/法"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二巽在牀下用史巫紛若吉无咎注處巽之中既在",
+      "start_char": 1166,
+      "end_char": 1522,
+      "char_count": 354,
+      "line_count": 21,
+      "preview": "九二巽在牀下用史巫紛若吉无咎注處巽之中既在下位而復以陽居隂卑巽之甚故曰巽在牀下也卑甚失正則入于咎過矣能以居中而施至卑於神祗而不用之於威勢則乃至于紛若之吉而亡其過矣故曰用史巫紛若吉无咎也象曰紛若"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三頻巽吝注頻頻蹙不樂而窮不得已之謂也以其",
+      "start_char": 1522,
+      "end_char": 1670,
+      "char_count": 146,
+      "line_count": 9,
+      "preview": "九三頻巽吝注頻頻蹙不樂而窮不得已之謂也以其剛正而為四所乗志窮而巽是以吝也象曰頻巽之吝志窮也音義(樂音/洛)疏(正義曰頻巽吝者頻者頻蹙憂戚/之容也九三體剛居正為四所乗)(是志意窮屈不得申遂也既處"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四悔亡田獲三品注乗剛悔也然得位承五卑得所",
+      "start_char": 1670,
+      "end_char": 1925,
+      "char_count": 253,
+      "line_count": 15,
+      "preview": "六四悔亡田獲三品注乗剛悔也然得位承五卑得所奉雖以柔御剛而依尊履正以斯行命必能獲強暴逺不仁者也獲而有益莫善三品故曰悔亡田𫉬三品一曰乾豆二曰賔客三曰充君之庖象曰田獲三品有功也音義(逺袁萬反/庖步交"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五貞吉悔亡无不利无初有終先庚三日後庚三日",
+      "start_char": 1925,
+      "end_char": 2401,
+      "char_count": 474,
+      "line_count": 29,
+      "preview": "九五貞吉悔亡无不利无初有終先庚三日後庚三日吉注以陽居陽損於謙巽然秉乎中正以宣其令物莫之違故曰貞吉悔亡无不利也化不以漸卒以剛直用加於物故初皆不説也終於中正邪道以消故有終也申命令謂之庚夫以正齊物不"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九巽在牀下喪其資斧貞凶注處巽之極極巽過甚",
+      "start_char": 2401,
+      "end_char": 2720,
+      "char_count": 319,
+      "line_count": 45,
+      "preview": "上九巽在牀下喪其資斧貞凶注處巽之極極巽過甚故曰巽在牀下也斧所以斷者也過巽失正喪所以斷故曰喪其資斧貞凶也象曰巽在牀下上窮也喪其資斧正乎凶也音義(斷丁亂/反下同)疏(正義曰巽在牀下者上九/處巽之極"
+    }
+  ]
+}

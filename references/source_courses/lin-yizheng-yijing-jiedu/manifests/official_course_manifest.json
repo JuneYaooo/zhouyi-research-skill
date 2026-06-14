@@ -1,0 +1,38 @@
+{
+  "course_name": "《易經》解讀",
+  "teacher": "林義正",
+  "platform": "臺大開放式課程",
+  "official_url": "https://ocw.aca.ntu.edu.tw/courses/100S204",
+  "resources_url": "https://ocw.aca.ntu.edu.tw/courses/100S204/resources",
+  "license_note": "官方頁面標示：除另有註明外，採創用 CC「姓名標示-非商業性-相同方式分享」3.0 臺灣版授權釋出。",
+  "course_facts": {
+    "date": "2012 年 2 月",
+    "credits": "2 學分",
+    "department": "哲學系",
+    "lecture_count": 14,
+    "video_count": 14,
+    "material_count": 15
+  },
+  "lessons": [
+    {"order": 1, "title": "《易經》成書史 (一)", "video_file_id": 3807, "video_size": "295.5 MB", "material_file_ids": [3808], "material_size": "454.8 KB"},
+    {"order": 2, "title": "《易經》成書史 (二)", "video_file_id": 3809, "video_size": "317.4 MB", "material_file_ids": [3810], "material_size": "455.1 KB"},
+    {"order": 3, "title": "《易經》成書史 (三)", "video_file_id": 3811, "video_size": "575.6 MB", "material_file_ids": [3812], "material_size": "3.7 MB"},
+    {"order": 4, "title": "《易經》的結構與術語", "video_file_id": 3813, "video_size": "332.6 MB", "material_file_ids": [3814], "material_size": "1.1 MB"},
+    {"order": 5, "title": "易經的筮占 (一)", "video_file_id": 3815, "video_size": "379.8 MB", "material_file_ids": [3816], "material_size": "1.3 MB"},
+    {"order": 6, "title": "易經的筮占 (二)", "video_file_id": 3817, "video_size": "343.2 MB", "material_file_ids": [3818], "material_size": "2.0 MB"},
+    {"order": 7, "title": "易經的筮占 (三)", "video_file_id": 3819, "video_size": "314.6 MB", "material_file_ids": [3820], "material_size": "114.5 KB"},
+    {"order": 8, "title": "《易經》的詮釋 (一)", "video_file_id": 3821, "video_size": "380.9 MB", "material_file_ids": [3822, 3823], "material_size": "104.7 KB + 555.4 KB"},
+    {"order": 9, "title": "《易經》的詮釋 (二)", "video_file_id": 3824, "video_size": "363.8 MB", "material_file_ids": [3825], "material_size": "293.2 KB"},
+    {"order": 10, "title": "《易經》的詮釋 (三)", "video_file_id": 3826, "video_size": "377.0 MB", "material_file_ids": [3827], "material_size": "538.0 KB"},
+    {"order": 11, "title": "乾坤卦解 (一)", "video_file_id": 3828, "video_size": "372.4 MB", "material_file_ids": [3829], "material_size": "116.2 KB"},
+    {"order": 12, "title": "乾坤卦解 (二)", "video_file_id": 3830, "video_size": "375.7 MB", "material_file_ids": [3831], "material_size": "121.6 KB"},
+    {"order": 13, "title": "乾坤卦解 (三)", "video_file_id": 3832, "video_size": "396.9 MB", "material_file_ids": [3833], "material_size": "112.9 KB"},
+    {"order": 14, "title": "綜述《易經》要義", "video_file_id": 3834, "video_size": "376.2 MB", "material_file_ids": [3835], "material_size": "162.6 KB"}
+  ],
+  "distillation_priority": [
+    "先蒸馏课程概述和讲次结构。",
+    "若讲义可下载，先蒸馏 PPTX 讲义。",
+    "视频总量约 5GB，建议按 1-3、4-7、8-10、11-14 四批处理。",
+    "视频蒸馏时保留讲次、时间戳、讲义页码和截图证据。"
+  ]
+}

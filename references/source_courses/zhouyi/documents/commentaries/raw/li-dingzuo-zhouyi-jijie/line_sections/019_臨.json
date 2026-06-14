@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 19,
+  "name": "臨",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/019_臨.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/019_臨.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/019_臨.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_005.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_005.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷05",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 280,
+      "char_count": 278,
+      "line_count": 27,
+      "preview": "䷒(兌下/坤上)臨元亨利貞虞翻曰陽息至二與遯旁通剛浸而長乾來交坤動則成乾故元亨利貞至于八月有凶虞翻曰與遯旁通臨消於遯六月卦也於周為八月遯弑君父故至于八月有凶荀公以兌為八月兊於周為十月言八月失之"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰臨剛浸而長",
+      "start_char": 280,
+      "end_char": 528,
+      "char_count": 246,
+      "line_count": 25,
+      "preview": "彖曰臨剛浸而長虞翻曰剛謂二也兌為水澤自下浸上故浸而長也說而順剛中而應大亨以正天之道也虞翻曰說兌順坤也剛中謂二也四隂皆應之故曰而應大亨以正謂三動成乾天得正為泰天地交通故亨以正天之道也至于八月有凶"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤上有地臨",
+      "start_char": 528,
+      "end_char": 634,
+      "char_count": 104,
+      "line_count": 11,
+      "preview": "象曰澤上有地臨荀爽曰澤卑地髙髙下相臨之象也君子以教思无窮容保民无疆虞翻曰君子謂二也震為言兑口講習學以聚之問以辯之坤為思剛浸長故以教思无窮容寛也二寛以居之仁以行之坤為容民故保民无疆矣"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九咸臨貞吉",
+      "start_char": 634,
+      "end_char": 728,
+      "char_count": 92,
+      "line_count": 11,
+      "preview": "初九咸臨貞吉虞翻曰咸感也得正應四故貞吉也象曰咸臨貞吉志行正也荀爽曰陽始咸升以剛臨柔得其正位而居是吉故曰志行正"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二咸臨吉无不利",
+      "start_char": 728,
+      "end_char": 846,
+      "char_count": 116,
+      "line_count": 11,
+      "preview": "九二咸臨吉无不利虞翻曰得中多譽兼有四隂體復初元吉故无不利象曰咸臨吉无不利未順命也荀爽曰陽感至二當升居五羣隂相承故无不利也陽當居五隂當順從今尚在二故曰未順命也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三甘臨无攸利旣憂之无咎象曰甘臨位不當也旣",
+      "start_char": 846,
+      "end_char": 936,
+      "char_count": 88,
+      "line_count": 9,
+      "preview": "六三甘臨无攸利旣憂之无咎象曰甘臨位不當也旣憂之咎不長也虞翻曰兌為口坤為土土爰稼穡作甘兌口銜坤故曰甘臨失位乘陽故无攸利言三失位无應故憂之動而成泰故咎不可長也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四至臨无咎",
+      "start_char": 936,
+      "end_char": 1050,
+      "char_count": 112,
+      "line_count": 11,
+      "preview": "六四至臨无咎虞翻曰至下也謂下至初應當位有實故无咎象曰至臨无咎當位實也荀爽曰四與二同功欲升二至五已得承順之故曰至臨也陽雖未乘處位居正故得无咎是當位實也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五知臨大君之宜吉象曰大君之宜行中之謂也",
+      "start_char": 1050,
+      "end_char": 1127,
+      "char_count": 75,
+      "line_count": 7,
+      "preview": "六五知臨大君之宜吉象曰大君之宜行中之謂也荀爽曰五者帝位大君謂二也宜升上居五位吉故曰知臨大君之宜也二者處中行升居五五亦處中故行中之謂也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六敦臨吉无咎",
+      "start_char": 1127,
+      "end_char": 1268,
+      "char_count": 141,
+      "line_count": 15,
+      "preview": "上六敦臨吉无咎荀爽曰上應於三欲因三升二過應於陽敦厚之意故曰敦臨吉无咎象曰敦臨之吉志在内也九家易曰志在升二也隂以陽為主故志在内也序卦曰物大然後可觀也故受之以觀崔憬曰言德業大者可以觀政於人故受之以"
+    }
+  ]
+}

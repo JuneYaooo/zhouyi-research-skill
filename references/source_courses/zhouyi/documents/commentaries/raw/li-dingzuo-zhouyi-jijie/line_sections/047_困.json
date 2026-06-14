@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 47,
+  "name": "困",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/047_困.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/047_困.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/047_困.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_009.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_009.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷09",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 218,
+      "char_count": 216,
+      "line_count": 23,
+      "preview": "䷮(坎下/兌上)困亨鄭𤣥曰坎為月互體離離為日兌為暗昧日所入也今上掩日月之眀猶君子處亂代為小人所不容故謂之困也君子雖困居險能悦是以通而无咎也○虞翻曰否二之上乾坤交故通也貞大人吉无咎虞翻曰貞大人吉"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰困剛揜也",
+      "start_char": 218,
+      "end_char": 458,
+      "char_count": 238,
+      "line_count": 29,
+      "preview": "彖曰困剛揜也荀爽曰謂二五為隂所揜也險以説荀爽曰此本否卦陽降為險隂升為悅也困而不失其所亨其唯君子乎荀爽曰謂二雖揜隂䧟險猶不失中與正隂合故通也喻君子雖䧟險中不失中和之行也貞大人吉以剛中也荀爽曰謂五"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤无水困",
+      "start_char": 458,
+      "end_char": 582,
+      "char_count": 122,
+      "line_count": 13,
+      "preview": "象曰澤无水困王弼曰澤无水則水在澤下也水在澤下困之象也處困而屈其志者小人也君子固窮道可忘乎君子以致命遂志虞翻曰君子謂三伏陽也否坤為致巽為命坎為志三入隂中故致命遂志也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六臀困于株木",
+      "start_char": 582,
+      "end_char": 795,
+      "char_count": 211,
+      "line_count": 23,
+      "preview": "初六臀困于株木九家易曰臀謂四株木三也三體為木澤中无水兑金傷木故枯為株也初者四應欲進之四四困於三故曰臀困于株木○干寳曰兌為孔穴坎為隱伏隱伏在下而漏孔穴臀之象也入于幽谷三歲不覿九家易曰幽谷二也此本"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二困于酒食朱紱方來",
+      "start_char": 795,
+      "end_char": 1049,
+      "char_count": 252,
+      "line_count": 25,
+      "preview": "九二困于酒食朱紱方來案二本隂位中饋之職坎為酒食上為宗廟今二隂升上則酒食入廟故困于酒食也上九降二故朱紱方來朱紱宗廟之服乾為大赤朱紱之象也利用亨祀征凶无咎荀爽曰二升在廟五親奉之故利用享祀隂動而上失"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三困于石據于蒺蔾",
+      "start_char": 1049,
+      "end_char": 1303,
+      "char_count": 252,
+      "line_count": 27,
+      "preview": "六三困于石據于蒺蔾虞翻曰二變正時三在艮山下故困于石蒺蔾木名坎為蒺蔾二變艮手據坎故據蒺蔾者也入于其宮不見其妻凶虞翻曰巽為入二動艮為宮兌為妻謂上无應也三在隂下離象毁壞隱在坤中死期將至故不見其妻凶也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四來徐徐困于金車吝有終",
+      "start_char": 1303,
+      "end_char": 1443,
+      "char_count": 138,
+      "line_count": 15,
+      "preview": "九四來徐徐困于金車吝有終虞翻曰來欲之初徐徐舒遲也見險故來徐徐否乾為金坤為車之應厯險故困于金車易位得正故吝有終矣象曰來徐徐志在下也王弼曰下謂初雖不當位有與也崔憬曰位雖不當故吝也有與於援故有終也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五劓刖困于赤紱",
+      "start_char": 1443,
+      "end_char": 1927,
+      "char_count": 482,
+      "line_count": 51,
+      "preview": "九五劓刖困于赤紱虞翻曰割鼻曰劓斷足曰刖四動時震為足艮為鼻離為兵兌為刑故劓刖也赤紱謂二否乾為朱故赤坤為紱二未變應五故困于赤紱也乃徐有説虞翻曰兌為説坤為徐二動應已故乃徐有説也利用祭祀崔憬曰劓刖刑之"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六困于葛藟于臲卼",
+      "start_char": 1927,
+      "end_char": 2154,
+      "char_count": 227,
+      "line_count": 41,
+      "preview": "上六困于葛藟于臲卼虞翻曰巽為草莽稱葛藟謂三也兌為刑人故困于葛藟于臲卼也曰動悔有悔征吉虞翻曰乘陽故動悔變而失正故有悔三已變正已得應之故征吉也象曰困于葛藟未當也虞翻曰謂三未變當位應上故也動悔有悔吉"
+    }
+  ]
+}

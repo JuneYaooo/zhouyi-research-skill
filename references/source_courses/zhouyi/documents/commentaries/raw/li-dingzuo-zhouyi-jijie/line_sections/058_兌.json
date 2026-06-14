@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 58,
+  "name": "兌",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/058_兌.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/058_兌.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/058_兌.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_011.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_011.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷11",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 47,
+      "char_count": 45,
+      "line_count": 5,
+      "preview": "䷹(兊下/兊上)兊亨利貞虞翻曰大壯五之三也剛中而柔外二失正動應五承三故亨利貞也"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰兊説也",
+      "start_char": 47,
+      "end_char": 348,
+      "char_count": 299,
+      "line_count": 35,
+      "preview": "彖曰兊説也虞翻曰兊口故説也剛中而柔外説以利貞虞翻曰剛中謂二五柔外謂三上也二三四利之正故説以利貞也是以順乎天而應乎人虞翻曰大壯乾為天謂五也人謂三矣二變順五承三故順乎天應乎人坤為順也説以先民民忘其"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰麗澤兊君子以朋友講習",
+      "start_char": 348,
+      "end_char": 446,
+      "char_count": 96,
+      "line_count": 9,
+      "preview": "象曰麗澤兊君子以朋友講習虞翻曰君子大壯乾也陽息見兊學以聚之問以辯之兌二陽同類為朋伏艮為友坎為習震為講兊兩口對故朋友講習也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九和兊吉",
+      "start_char": 446,
+      "end_char": 502,
+      "char_count": 54,
+      "line_count": 7,
+      "preview": "初九和兊吉虞翻曰得位四變應已故和兊吉矣象曰和兊之吉行未疑也虞翻曰四變應初震為行坎為疑故行未疑"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二孚兊吉悔亡",
+      "start_char": 502,
+      "end_char": 605,
+      "char_count": 101,
+      "line_count": 11,
+      "preview": "九二孚兊吉悔亡虞翻曰孚謂五也四已變五在坎中稱孚二動得位應之故孚兊吉悔亡矣象曰孚兊之吉信志也虞翻曰二變應五謂四已變坎為志故信志也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三來兊凶",
+      "start_char": 605,
+      "end_char": 661,
+      "char_count": 54,
+      "line_count": 7,
+      "preview": "六三來兊凶虞翻曰從大壯來失位故來兊凶矣象曰來兊之凶位不當也案以隂居陽故位不當謟邪求悦所以必凶"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四商兊未寧介疾有喜",
+      "start_char": 661,
+      "end_char": 787,
+      "char_count": 124,
+      "line_count": 13,
+      "preview": "九四商兊未寧介疾有喜虞翻曰巽為近利市三倍故稱商兊變之坎水性流震為行謂二已變體比象故未寜與比不寧方來同義也坎為疾故介疾得位承五故有喜象曰九四之喜有慶也虞翻曰陽為慶謂五也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五孚于剝有厲",
+      "start_char": 787,
+      "end_char": 885,
+      "char_count": 96,
+      "line_count": 11,
+      "preview": "九五孚于剝有厲虞翻曰孚謂五也二四變體剝象故孚于剥在坎未光有厲也象曰孚于剥位正當也案以陽居尊位應二比四孚剥有厲位正當也"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六引兊",
+      "start_char": 885,
+      "end_char": 1019,
+      "char_count": 134,
+      "line_count": 31,
+      "preview": "上六引兊虞翻曰无應乘陽動而之巽為繩艮為手應在三三未之正故引兊也象曰上六引兊未光也虞翻曰二四已變而體屯上三未為離故未光也周易集解卷十一"
+    }
+  ]
+}

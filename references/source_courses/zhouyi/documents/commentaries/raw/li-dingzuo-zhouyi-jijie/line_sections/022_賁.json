@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 22,
+  "name": "賁",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/022_賁.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/022_賁.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/022_賁.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_005.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_005.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷05",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 217,
+      "char_count": 215,
+      "line_count": 23,
+      "preview": "䷕(離下/艮上)賁亨虞翻曰泰上之乾二乾二之坤上柔來文剛隂陽交故亨也小利有攸往虞翻曰小謂五五失正動得位體離以剛文柔故小利有攸往○鄭𤣥曰賁文飾也離為日天文也艮為石地文也天文在下地文在上天地二文相飾"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰賁亨柔來而文剛故亨分剛上而文柔故小利有",
+      "start_char": 217,
+      "end_char": 649,
+      "char_count": 430,
+      "line_count": 47,
+      "preview": "彖曰賁亨柔來而文剛故亨分剛上而文柔故小利有攸往荀爽曰此本泰卦謂隂從上來居乾之中文飾剛道交於中和故亨也分乾之二居坤之上上飾柔道兼據二隂故小利有攸往矣天文也虞翻曰謂五利變之正成巽體離艮為星離日坎月"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山下有火賁",
+      "start_char": 649,
+      "end_char": 800,
+      "char_count": 149,
+      "line_count": 17,
+      "preview": "象曰山下有火賁王廙曰山下有火文相照也夫山之為體層峰峻嶺峭嶮參差直置其形已如彫飾復加火照彌見文章賁之象也君子以眀庶政无敢折獄虞翻曰君子謂乾離為眀坤為庶政故眀庶政坎為獄三在獄得正故无敢折獄噬嗑四不"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九賁其趾",
+      "start_char": 800,
+      "end_char": 1002,
+      "char_count": 200,
+      "line_count": 23,
+      "preview": "初九賁其趾虞翻曰應在震震為足故賁其趾也舍車而徒虞翻曰應在艮艮為舍坎為車徒步行也位在下故舍車而徒象曰舍車而徒義弗乘也崔憬曰剛柔相交以成飾義者也今近四棄於二比故曰舍車車士大夫所乘謂二也四乘於剛艮止"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二賁其須象曰賁其須與上興也",
+      "start_char": 1002,
+      "end_char": 1103,
+      "char_count": 99,
+      "line_count": 9,
+      "preview": "六二賁其須象曰賁其須與上興也侯果曰自三至上有頤之象也二在頤下須之象也上无其應三亦无應若能上承於三與之同德雖俱无應可相與而興起也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三賁如濡如永貞吉象曰永貞之吉終莫之陵也",
+      "start_char": 1103,
+      "end_char": 1179,
+      "char_count": 74,
+      "line_count": 7,
+      "preview": "九三賁如濡如永貞吉象曰永貞之吉終莫之陵也虞翻曰有離之文以自飾故曰賁如也有坎之水以自潤故曰濡如也體剛履正故永貞吉與二同德故終莫之陵也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四賁如皤如白馬翰如匪宼婚媾",
+      "start_char": 1179,
+      "end_char": 1398,
+      "char_count": 217,
+      "line_count": 23,
+      "preview": "六四賁如皤如白馬翰如匪宼婚媾王弼曰有應在初三為宼難二志相感不獲交通欲靜則失初之應欲進則懼三之難故或飾或素内懷疑懼鮮絜其馬翰如以待雖履正位未果其志匪緣宼隔乃為婚媾則終无尤也○陸績曰震為馬為白故曰"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五賁于丘園束帛戔戔吝終吉",
+      "start_char": 1398,
+      "end_char": 1694,
+      "char_count": 294,
+      "line_count": 29,
+      "preview": "六五賁于丘園束帛戔戔吝終吉虞翻曰艮為山五半山故稱丘木果曰園故賁于丘園也六五失正動之成巽巽為帛為繩艮手持故束帛以艮斷巽故戔戔失位无應故吝變而得正故終吉矣象曰六五之吉有喜也荀爽曰艮山震林失其正位在"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九白賁无咎",
+      "start_char": 1694,
+      "end_char": 1884,
+      "char_count": 190,
+      "line_count": 21,
+      "preview": "上九白賁无咎虞翻曰在巽上故曰白賁乘五隂變而得位故无咎矣象曰白賁无咎上得志也干寳曰白素也延山林之人採素士之言以飾其政故上得志也○虞翻曰上之正得位體成旣濟故曰得志坎為志也序卦曰致飾然後通則盡矣故受"
+    }
+  ]
+}

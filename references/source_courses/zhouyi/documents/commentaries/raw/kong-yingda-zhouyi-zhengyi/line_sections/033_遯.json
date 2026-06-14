@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 33,
+  "name": "遯",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/033_遯.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/033_遯.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/033_遯.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_022.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_022.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/33遯",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 192,
+      "char_count": 190,
+      "line_count": 11,
+      "preview": "䷠(艮下/乾上)遯亨小利貞音義(遯徒巽反字又作&KR0735;又作遁同隱退/也匿迹避時奉身退隱之謂也鄭云)(逃去之名序卦云遯/者退也乾宫二世卦)疏(正義曰遯亨者遯者隱退逃避/之名陰長之卦小人方"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰遯亨遯而亨也注遯之爲義遯乃通也剛當位而",
+      "start_char": 192,
+      "end_char": 564,
+      "char_count": 370,
+      "line_count": 21,
+      "preview": "彖曰遯亨遯而亨也注遯之爲義遯乃通也剛當位而應與時行也注謂五也剛當位而應非否亢也遯不否亢能與時行也小利貞浸而長也注陰道欲浸而長正道亦未全滅故小利貞也遯之時義大矣哉音義(否備/鄙反)(下同亢苦浪反"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天下有山遯注天下有山陰長之象君子以逺小",
+      "start_char": 564,
+      "end_char": 780,
+      "char_count": 214,
+      "line_count": 11,
+      "preview": "象曰天下有山遯注天下有山陰長之象君子以逺小人不惡而嚴音義(逺袁萬反/注並同)疏(正義曰天下有山遯者/山者陰𩔖進在天下即)(是山𫝑欲上逼於天天性髙逺不受於逼是遯避之象/故曰天下有山遯君子以逺小人"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六遯尾厲勿用有攸往注遯之爲義辟内而之外者",
+      "start_char": 780,
+      "end_char": 1091,
+      "char_count": 309,
+      "line_count": 17,
+      "preview": "初六遯尾厲勿用有攸往注遯之爲義辟内而之外者也尾之爲物最在體後者也處遯之時不往何災而爲遯尾禍所及也危至而後求行難可免乎厲則勿用有攸往也象曰遯尾之厲不往何災也音義(辟音避難乃/旦反何音河)(褚河可"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二執之用黃牛之革莫之勝說注居内處中爲遯之",
+      "start_char": 1091,
+      "end_char": 1405,
+      "char_count": 312,
+      "line_count": 17,
+      "preview": "六二執之用黃牛之革莫之勝說注居内處中爲遯之主物皆遯已何以固之若能執乎理中厚順之道以固之也則莫之勝解象曰執用黃牛固志也音義(勝升證/反又音)(升注同說王肅如字解說也師同徐/吐活反又始銳反巳音以或"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三係遯有疾厲畜臣妾吉注在内近二以陽附陰宜",
+      "start_char": 1405,
+      "end_char": 1728,
+      "char_count": 321,
+      "line_count": 19,
+      "preview": "九三係遯有疾厲畜臣妾吉注在内近二以陽附陰宜遯而係故曰係遯遯之為義宜遠小人以陽附陰係於所在不能逺害亦已憊矣宜其屈辱而危厲也繫於所在畜臣妾可也施於大事凶之道也象曰係遯之厲有疾憊也畜臣妾吉不可大事也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四好遯君子吉小人否注處於外而有應於内君子",
+      "start_char": 1728,
+      "end_char": 1916,
+      "char_count": 186,
+      "line_count": 11,
+      "preview": "九四好遯君子吉小人否注處於外而有應於内君子好遯故能舍之小人繫戀是以否也象曰君子好遯小人否也注音臧否之否音義(好呼報反注下並同否音/鄙注下同惡也徐方有反)(鄭王肅備鄙反/云塞也舍音捨)疏(正義曰"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五嘉遯貞吉注遯而得正反制於内小人應命率正",
+      "start_char": 1916,
+      "end_char": 2102,
+      "char_count": 184,
+      "line_count": 11,
+      "preview": "九五嘉遯貞吉注遯而得正反制於内小人應命率正其志不惡而嚴得正之吉遯之嘉也象曰嘉遯貞吉以正志也疏(正義曰嘉遯貞吉者嘉美也五居於外得位/居中是遯而得正二為巳應不敢違拒從五)(之命率正其志遯而得正反制"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九肥遯无不利注最處外極无應於内超然絶志心",
+      "start_char": 2102,
+      "end_char": 2325,
+      "char_count": 223,
+      "line_count": 13,
+      "preview": "上九肥遯无不利注最處外極无應於内超然絶志心无疑顧憂患不能累矰繳不能及是以肥遯无不利也象曰肥遯无不利无所疑也音義(肥如字子夏傳云肥/饒裕累劣偽反繳章)(略/反)疏(正義曰子夏傳曰肥饒裕也四五雖在"
+    }
+  ]
+}

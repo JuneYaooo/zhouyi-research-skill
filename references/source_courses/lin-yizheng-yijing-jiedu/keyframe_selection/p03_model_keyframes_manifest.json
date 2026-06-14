@@ -1,0 +1,356 @@
+{
+  "lesson": "p03",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 145,
+  "selected_count": 16,
+  "selected_dir": "keyframes_model_selected/p03",
+  "selected": [
+    {
+      "frame": "frame_0011.jpg",
+      "timestamp": "10:00",
+      "reason": "完整展示“天地大德”与“人”关系的初期板书。",
+      "keywords": [
+        "天地大德",
+        "人"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0011.jpg"
+    },
+    {
+      "frame": "frame_0023.jpg",
+      "timestamp": "22:00",
+      "reason": "黑板右侧新增“阴阳不测”相关经传内容板书。",
+      "keywords": [
+        "阴阳不测",
+        "神"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0023.jpg"
+    },
+    {
+      "frame": "frame_0039.jpg",
+      "timestamp": "38:00",
+      "reason": "清晰呈现“天”、“地”、“人”三才互动关系的架构图。",
+      "keywords": [
+        "三才",
+        "天地人"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0039.jpg"
+    },
+    {
+      "frame": "frame_0041.jpg",
+      "timestamp": "40:00",
+      "reason": "板书在三才图旁补充了“易”与“日月”的关系解析。",
+      "keywords": [
+        "易",
+        "日月"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0041.jpg"
+    },
+    {
+      "frame": "frame_0047.jpg",
+      "timestamp": "46:00",
+      "reason": "开始新的板书节点，写下“治”、“一”、“乱”等概念。",
+      "keywords": [
+        "治乱",
+        "一"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0047.jpg"
+    },
+    {
+      "frame": "frame_0057.jpg",
+      "timestamp": "56:00",
+      "reason": "板书开始讲解卦与画的基本概念",
+      "keywords": [
+        "卦",
+        "画"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0057.jpg"
+    },
+    {
+      "frame": "frame_0063.jpg",
+      "timestamp": "62:00",
+      "reason": "板书明确标示出六十四卦的上下卦（内外卦）结构",
+      "keywords": [
+        "上下卦",
+        "内外卦"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0063.jpg"
+    },
+    {
+      "frame": "frame_0069.jpg",
+      "timestamp": "68:00",
+      "reason": "板书绘制图解以说明卦象之间的推演或关联结构",
+      "keywords": [
+        "卦象关系",
+        "图解"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0069.jpg"
+    },
+    {
+      "frame": "frame_0078.jpg",
+      "timestamp": "77:00",
+      "reason": "板书在一卦旁边完整标示出从下到上的六个爻位",
+      "keywords": [
+        "爻位",
+        "六爻"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0078.jpg"
+    },
+    {
+      "frame": "frame_0084.jpg",
+      "timestamp": "83:00",
+      "reason": "板书详细列出了阴爻在各爻位的命名规则（如初六、六二等）",
+      "keywords": [
+        "阴爻",
+        "爻名"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0084.jpg"
+    },
+    {
+      "frame": "frame_0095.jpg",
+      "timestamp": "94:00",
+      "reason": "板书完整总结了筮占中的七、八、九、六之数及其对应的老少阴阳属性",
+      "keywords": [
+        "筮占之数",
+        "七八九六",
+        "老少阴阳"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0095.jpg"
+    },
+    {
+      "frame": "frame_0116.jpg",
+      "timestamp": "115:00",
+      "reason": "板书出现“泥象固者”、“推易”等易学相关概念，画面清晰无遮挡。",
+      "keywords": [
+        "泥象固者",
+        "推易"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0116.jpg"
+    },
+    {
+      "frame": "frame_0128.jpg",
+      "timestamp": "127:00",
+      "reason": "板书新增“筮数”字样及六爻卦（乾卦）图形，讲者正指点讲解卦画。",
+      "keywords": [
+        "筮数",
+        "乾卦",
+        "卦画"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0128.jpg"
+    },
+    {
+      "frame": "frame_0139.jpg",
+      "timestamp": "138:00",
+      "reason": "板书大幅扩充，绘制了包含阴阳概念的图形，并列出“理气象数”、“死活”等重要范畴。",
+      "keywords": [
+        "理气象数",
+        "太极图形",
+        "死活"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0139.jpg"
+    },
+    {
+      "frame": "frame_0144.jpg",
+      "timestamp": "143:00",
+      "reason": "原板书被擦除，演进为全新的概念推演关系图，包含“体”、“用”、“虚”、“实”等核心哲学概念。",
+      "keywords": [
+        "体用",
+        "虚实",
+        "概念关系图"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0144.jpg"
+    },
+    {
+      "frame": "frame_0145.jpg",
+      "timestamp": "144:00",
+      "reason": "展示了黑板上关于太极、阴阳、三才等易经概念的图形和板书。",
+      "keywords": [
+        "太极",
+        "阴阳",
+        "三才",
+        "理",
+        "气",
+        "象"
+      ],
+      "selected_path": "keyframes_model_selected/p03/frame_0145.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0011.jpg",
+          "timestamp": "10:00",
+          "reason": "完整展示“天地大德”与“人”关系的初期板书。",
+          "keywords": [
+            "天地大德",
+            "人"
+          ]
+        },
+        {
+          "frame": "frame_0023.jpg",
+          "timestamp": "22:00",
+          "reason": "黑板右侧新增“阴阳不测”相关经传内容板书。",
+          "keywords": [
+            "阴阳不测",
+            "神"
+          ]
+        },
+        {
+          "frame": "frame_0039.jpg",
+          "timestamp": "38:00",
+          "reason": "清晰呈现“天”、“地”、“人”三才互动关系的架构图。",
+          "keywords": [
+            "三才",
+            "天地人"
+          ]
+        },
+        {
+          "frame": "frame_0041.jpg",
+          "timestamp": "40:00",
+          "reason": "板书在三才图旁补充了“易”与“日月”的关系解析。",
+          "keywords": [
+            "易",
+            "日月"
+          ]
+        },
+        {
+          "frame": "frame_0047.jpg",
+          "timestamp": "46:00",
+          "reason": "开始新的板书节点，写下“治”、“一”、“乱”等概念。",
+          "keywords": [
+            "治乱",
+            "一"
+          ]
+        }
+      ],
+      "dropped_summary": "未选帧主要为讲者姿态、站位变化，或在相同板书前进行口头讲解，无显著的新增核心图文。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0057.jpg",
+          "timestamp": "56:00",
+          "reason": "板书开始讲解卦与画的基本概念",
+          "keywords": [
+            "卦",
+            "画"
+          ]
+        },
+        {
+          "frame": "frame_0063.jpg",
+          "timestamp": "62:00",
+          "reason": "板书明确标示出六十四卦的上下卦（内外卦）结构",
+          "keywords": [
+            "上下卦",
+            "内外卦"
+          ]
+        },
+        {
+          "frame": "frame_0069.jpg",
+          "timestamp": "68:00",
+          "reason": "板书绘制图解以说明卦象之间的推演或关联结构",
+          "keywords": [
+            "卦象关系",
+            "图解"
+          ]
+        },
+        {
+          "frame": "frame_0078.jpg",
+          "timestamp": "77:00",
+          "reason": "板书在一卦旁边完整标示出从下到上的六个爻位",
+          "keywords": [
+            "爻位",
+            "六爻"
+          ]
+        },
+        {
+          "frame": "frame_0084.jpg",
+          "timestamp": "83:00",
+          "reason": "板书详细列出了阴爻在各爻位的命名规则（如初六、六二等）",
+          "keywords": [
+            "阴爻",
+            "爻名"
+          ]
+        },
+        {
+          "frame": "frame_0095.jpg",
+          "timestamp": "94:00",
+          "reason": "板书完整总结了筮占中的七、八、九、六之数及其对应的老少阴阳属性",
+          "keywords": [
+            "筮占之数",
+            "七八九六",
+            "老少阴阳"
+          ]
+        }
+      ],
+      "dropped_summary": "未选帧主要为讲者讲解时的动作过渡、板书未发生实质性变化的重复画面，或讲者身体遮挡了板书核心内容的画面。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0116.jpg",
+          "timestamp": "115:00",
+          "reason": "板书出现“泥象固者”、“推易”等易学相关概念，画面清晰无遮挡。",
+          "keywords": [
+            "泥象固者",
+            "推易"
+          ]
+        },
+        {
+          "frame": "frame_0128.jpg",
+          "timestamp": "127:00",
+          "reason": "板书新增“筮数”字样及六爻卦（乾卦）图形，讲者正指点讲解卦画。",
+          "keywords": [
+            "筮数",
+            "乾卦",
+            "卦画"
+          ]
+        },
+        {
+          "frame": "frame_0139.jpg",
+          "timestamp": "138:00",
+          "reason": "板书大幅扩充，绘制了包含阴阳概念的图形，并列出“理气象数”、“死活”等重要范畴。",
+          "keywords": [
+            "理气象数",
+            "太极图形",
+            "死活"
+          ]
+        },
+        {
+          "frame": "frame_0144.jpg",
+          "timestamp": "143:00",
+          "reason": "原板书被擦除，演进为全新的概念推演关系图，包含“体”、“用”、“虚”、“实”等核心哲学概念。",
+          "keywords": [
+            "体用",
+            "虚实",
+            "概念关系图"
+          ]
+        }
+      ],
+      "dropped_summary": "其余帧多为讲者在相同板书前持续讲授的画面，缺乏实质性的板书内容更新，或处于板书书写的过渡阶段。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0145.jpg",
+          "timestamp": "144:00",
+          "reason": "展示了黑板上关于太极、阴阳、三才等易经概念的图形和板书。",
+          "keywords": [
+            "太极",
+            "阴阳",
+            "三才",
+            "理",
+            "气",
+            "象"
+          ]
+        }
+      ],
+      "dropped_summary": "无",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "145 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

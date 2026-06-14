@@ -1,0 +1,7 @@
+interface:
+  display_name: "周易研究 Skill"
+  short_description: "周易原典、注疏、课程蒸馏、问卦路由与图片证据溯源。"
+  default_prompt: "Use $zhouyi-research-skill to answer 周易 questions with original text, commentaries, course notes, selected keyframes, and source citations."
+
+policy:
+  allow_implicit_invocation: true

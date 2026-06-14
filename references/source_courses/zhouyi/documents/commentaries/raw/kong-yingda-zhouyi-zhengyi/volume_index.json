@@ -1,0 +1,142 @@
+[
+  {
+    "filename": "KR1a0007_000.txt",
+    "label": "KR1a0007_000.txt",
+    "file_number": 0,
+    "volume_number": null,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_000.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_000.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_000.md",
+    "status": "kanripo-raw-parsed"
+  },
+  {
+    "filename": "KR1a0007_012.txt",
+    "label": "KR1a0007_012.txt",
+    "file_number": 12,
+    "volume_number": 1,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_012.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_012.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_012.md",
+    "status": "kanripo-raw-parsed"
+  },
+  {
+    "filename": "KR1a0007_014.txt",
+    "label": "KR1a0007_014.txt",
+    "file_number": 14,
+    "volume_number": 2,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_014.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_014.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_014.md",
+    "status": "kanripo-raw-parsed"
+  },
+  {
+    "filename": "KR1a0007_016.txt",
+    "label": "KR1a0007_016.txt",
+    "file_number": 16,
+    "volume_number": 3,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_016.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_016.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_016.md",
+    "status": "kanripo-raw-parsed"
+  },
+  {
+    "filename": "KR1a0007_018.txt",
+    "label": "KR1a0007_018.txt",
+    "file_number": 18,
+    "volume_number": 4,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_018.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_018.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_018.md",
+    "status": "kanripo-raw-parsed"
+  },
+  {
+    "filename": "KR1a0007_020.txt",
+    "label": "KR1a0007_020.txt",
+    "file_number": 20,
+    "volume_number": 5,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_020.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_020.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_020.md",
+    "status": "kanripo-raw-parsed"
+  },
+  {
+    "filename": "KR1a0007_022.txt",
+    "label": "KR1a0007_022.txt",
+    "file_number": 22,
+    "volume_number": 6,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_022.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_022.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_022.md",
+    "status": "kanripo-raw-parsed"
+  },
+  {
+    "filename": "KR1a0007_024.txt",
+    "label": "KR1a0007_024.txt",
+    "file_number": 24,
+    "volume_number": 7,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_024.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_024.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_024.md",
+    "status": "kanripo-raw-parsed"
+  },
+  {
+    "filename": "KR1a0007_026.txt",
+    "label": "KR1a0007_026.txt",
+    "file_number": 26,
+    "volume_number": 8,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_026.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_026.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_026.md",
+    "status": "kanripo-raw-parsed"
+  },
+  {
+    "filename": "KR1a0007_028.txt",
+    "label": "KR1a0007_028.txt",
+    "file_number": 28,
+    "volume_number": 9,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_028.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_028.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_028.md",
+    "status": "kanripo-raw-parsed"
+  },
+  {
+    "filename": "KR1a0007_030.txt",
+    "label": "KR1a0007_030.txt",
+    "file_number": 30,
+    "volume_number": 10,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_030.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_030.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_030.md",
+    "status": "kanripo-raw-parsed"
+  },
+  {
+    "filename": "KR1a0007_032.txt",
+    "label": "KR1a0007_032.txt",
+    "file_number": 32,
+    "volume_number": 11,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_032.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_032.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_032.md",
+    "status": "kanripo-raw-parsed"
+  },
+  {
+    "filename": "KR1a0007_034.txt",
+    "label": "KR1a0007_034.txt",
+    "file_number": 34,
+    "volume_number": 12,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_034.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_034.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_034.md",
+    "status": "kanripo-raw-parsed"
+  },
+  {
+    "filename": "KR1a0007_036.txt",
+    "label": "KR1a0007_036.txt",
+    "file_number": 36,
+    "volume_number": 13,
+    "github_raw": "https://raw.githubusercontent.com/kanripo/KR1a0007/master/KR1a0007_036.txt",
+    "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_036.txt",
+    "markdown_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/volumes/KR1a0007_036.md",
+    "status": "kanripo-raw-parsed"
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 46,
+  "name": "升",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/046_升.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/046_升.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/046_升.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_009.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_009.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷09",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 189,
+      "char_count": 187,
+      "line_count": 23,
+      "preview": "䷭(巽下/坤上)升鄭𤣥曰升上也坤地巽木木生地中日長而上猶聖人在諸侯之中眀德日益髙大也故謂之升升進益之象矣元亨虞翻曰臨初之三又有巽象剛中而應故元亨也用見大人勿恤虞翻曰謂二當之五為大人離為見坎為恤"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰柔以時升",
+      "start_char": 189,
+      "end_char": 410,
+      "char_count": 219,
+      "line_count": 27,
+      "preview": "彖曰柔以時升虞翻曰柔謂五坤也升謂二坤邑无君二當升五虛震兑為春秋二升坎離為冬夏四時象正故柔以時升也巽而順剛中而應是以大亨荀爽曰謂二以剛居中而來應五故能大亨上居尊位也用見大人勿恤有慶也荀爽曰大人天"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰地中生木升",
+      "start_char": 410,
+      "end_char": 545,
+      "char_count": 133,
+      "line_count": 15,
+      "preview": "象曰地中生木升荀爽曰地謂坤木謂巽地中生木以微至著升之象也君子以順德積小以髙大虞翻曰君子謂三小謂陽息復時復小為德之本至二成臨臨者大也臨初之三巽為髙二之五艮為順坤為積故順德積小成髙大"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六允升大吉",
+      "start_char": 545,
+      "end_char": 631,
+      "char_count": 84,
+      "line_count": 11,
+      "preview": "初六允升大吉荀爽曰謂一體相隨允然俱升初欲與巽一體升居坤上位尊得正故大吉也象曰允升大吉上合志也九家易曰謂初失正乃與二陽允然合志俱升五位上合志也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二孚乃利用禴无咎",
+      "start_char": 631,
+      "end_char": 865,
+      "char_count": 232,
+      "line_count": 23,
+      "preview": "九二孚乃利用禴无咎虞翻曰禴夏祭也孚謂二之五成坎為孚離為夏故乃利用禴无咎矣象曰九二之孚有喜也虞翻曰升五得位故有喜○干寳曰剛中而應故孚也又言乃利用禴於春時也非時而祭曰禴然則文王儉以恤民四時之祭皆以"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三升虛邑",
+      "start_char": 865,
+      "end_char": 931,
+      "char_count": 64,
+      "line_count": 9,
+      "preview": "九三升虛邑荀爽曰坤稱邑也五虛无君利二上居之故曰升虛邑无所疑也象曰升虛邑无所疑也虞翻曰坎為疑上得中故无所疑也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四王用享于岐山吉无咎",
+      "start_char": 931,
+      "end_char": 1141,
+      "char_count": 208,
+      "line_count": 21,
+      "preview": "六四王用享于岐山吉无咎荀爽曰此本升卦也巽升坤上據三成艮巽為岐艮為山王謂五也通有兩體位正衆服故吉也四能與衆隂退避當升者故无咎也象曰王用享于岐山順事也崔憬曰為順之初在升當位近比於五乘剛於三宜以進德"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五貞吉升階",
+      "start_char": 1141,
+      "end_char": 1250,
+      "char_count": 107,
+      "line_count": 13,
+      "preview": "六五貞吉升階虞翻曰二之五故貞吉巽為高坤為土震升髙故升階也象曰貞吉升階大得志也荀爽曰隂正居中為陽作階使升居五已下降二與陽相應故吉而得志"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六㝠升利于不息之貞",
+      "start_char": 1250,
+      "end_char": 1413,
+      "char_count": 163,
+      "line_count": 19,
+      "preview": "上六㝠升利于不息之貞荀爽曰坤性暗昧今升在上故曰㝠升也隂用事為消陽用事為息隂正在上陽道不息隂之所利故曰利于不息之貞象曰㝠升在上消不富也荀爽曰隂升失實故消不富也序卦曰升而不已必困故受之以困崔憬曰㝠"
+    }
+  ]
+}

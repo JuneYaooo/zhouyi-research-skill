@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 45,
+  "name": "萃",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/045_萃.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/045_萃.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/045_萃.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_026.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_026.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/45萃",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 387,
+      "char_count": 385,
+      "line_count": 23,
+      "preview": "䷬(坤下/兌上)萃亨注聚乃通也王假有廟注假至也王以聚至有廟也利見大人亨利貞注聚得大人乃得通而利正也用大牲吉注全夫聚道用大牲乃吉也聚道不全而用大牲神不福也利有攸往音義(萃在季反彖及序卦皆云/聚也"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰萃聚也順以說剛中而應故聚也注但順而説則",
+      "start_char": 387,
+      "end_char": 1025,
+      "char_count": 636,
+      "line_count": 37,
+      "preview": "彖曰萃聚也順以說剛中而應故聚也注但順而説則邪佞之道也剛而違於中應則强亢之徳也何由得聚順説而以剛為主主剛而履中履中以應故得聚也王假有廟致孝享也注全聚乃得致孝之享也利見大人亨聚以正也注大人體中正者"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤上於地萃君子以除戎器戒不虞注聚而无防",
+      "start_char": 1025,
+      "end_char": 1193,
+      "char_count": 166,
+      "line_count": 9,
+      "preview": "象曰澤上於地萃君子以除戎器戒不虞注聚而无防則衆生心音義(上時掌反除如字本亦作儲又作治王/肅姚陸云除猶修治師同鄭云除去也)(蜀才云除去戎器修/行文徳也荀作慮)疏(正義曰澤上於地則水潦聚故/曰澤上"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六有孚不終乃亂乃萃若號一握為笑勿恤往无咎",
+      "start_char": 1193,
+      "end_char": 1611,
+      "char_count": 416,
+      "line_count": 23,
+      "preview": "初六有孚不終乃亂乃萃若號一握為笑勿恤往无咎注有應在四而三承之心懐嫌疑故有孚不終也不能守道以結至好迷務競爭故乃亂乃萃也一握者小之貎也為笑者懦劣之貌也已為正妃三以近寵若安夫卑退謙以自牧則勿恤而往无"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二引吉无咎孚乃利用禴注居萃之時體柔當位處",
+      "start_char": 1611,
+      "end_char": 1972,
+      "char_count": 359,
+      "line_count": 21,
+      "preview": "六二引吉无咎孚乃利用禴注居萃之時體柔當位處坤之中已獨處正與衆相殊異操而聚民之多僻獨正者危未能變體以逺於害故必見引然後乃吉而无咎也禴殷春祭名也四時祭之省者也居聚之時處於中正而行以忠信故可以省薄薦"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三萃如嗟如无攸利往无咎小吝注履非其位以比",
+      "start_char": 1972,
+      "end_char": 2343,
+      "char_count": 369,
+      "line_count": 23,
+      "preview": "六三萃如嗟如无攸利往无咎小吝注履非其位以比於四四亦失位不正相聚相聚不正患所生也千人之應害所起也故萃如嗟如无攸利也上六亦无應而獨立處極而憂危思援而求朋巽以待物者也與其萃於不正不若之於同志故可以往"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四大吉无咎注履非其位而下據三隂得其所據失",
+      "start_char": 2343,
+      "end_char": 2495,
+      "char_count": 150,
+      "line_count": 9,
+      "preview": "九四大吉无咎注履非其位而下據三隂得其所據失其所處處聚之時不正而據故必大吉立夫大功然後无咎也象曰大吉无咎位不當也疏(正義曰大吉无咎/者以陽處隂眀履)(非其位又下據三隂得其所據失其所處處聚之時不/"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五萃有位无咎匪孚元永貞悔亡注處聚之時最得",
+      "start_char": 2495,
+      "end_char": 2720,
+      "char_count": 223,
+      "line_count": 13,
+      "preview": "九五萃有位无咎匪孚元永貞悔亡注處聚之時最得盛位故曰萃有位也四専而據已徳不行自守而已故曰无咎匪孚夫修仁守正久必悔消故曰元永貞悔亡象曰萃有位志未光也疏(正義曰九五處聚之時最得/盛位故曰萃有位也既得"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六齎咨涕洟无咎注處聚之時居於上極五非所乘",
+      "start_char": 2720,
+      "end_char": 3029,
+      "char_count": 309,
+      "line_count": 19,
+      "preview": "上六齎咨涕洟无咎注處聚之時居於上極五非所乘内无應援處上獨立近逺无助危莫甚焉齎咨嗟歎之辭也若能知危之至懼禍之深憂病之甚至于涕洟不敢自安亦衆所不害故得无咎也象曰齎咨涕洟未安上也音義(齎徐將池反王肅"
+    }
+  ]
+}

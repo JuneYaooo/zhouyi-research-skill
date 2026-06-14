@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 53,
+  "name": "漸",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/053_漸.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/053_漸.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/053_漸.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_028.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_028.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/53漸",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 184,
+      "char_count": 182,
+      "line_count": 11,
+      "preview": "䷴(艮下/巽上)漸女歸吉利貞注漸者漸進之卦也止而巽以斯適進漸進者也以止巽為進故女歸吉也進而用正故利貞也音義(漸㨗檢反以之前為義即/階漸之道艮宫歸魂卦)疏(正義曰漸者不速/之名也凡物有變)(移徐"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰漸之進也注之於進也女歸吉也進得位徃有功",
+      "start_char": 184,
+      "end_char": 514,
+      "char_count": 328,
+      "line_count": 17,
+      "preview": "彖曰漸之進也注之於進也女歸吉也進得位徃有功也進以正可以正邦也其位剛得中也注以漸進得位也止而巽動不窮也音義(女歸吉也王肅夲/還作女歸吉利貞)疏(正義曰/漸之進)(也者釋卦名也漸是徐動之名不當進退"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山上有木漸君子以居賢德善俗注賢徳以止巽",
+      "start_char": 514,
+      "end_char": 683,
+      "char_count": 167,
+      "line_count": 9,
+      "preview": "象曰山上有木漸君子以居賢德善俗注賢徳以止巽則居風俗以止巽乃善音義(善俗王肅本/作善風俗)疏(正義曰山/上有木漸)(者木生山上因山而髙非是從下忽髙故是漸義也君/子以居賢徳善俗者夫止而巽者漸之羙也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六鴻漸于干小子厲有言无咎注鴻水鳥也適進之",
+      "start_char": 683,
+      "end_char": 1067,
+      "char_count": 382,
+      "line_count": 23,
+      "preview": "初六鴻漸于干小子厲有言无咎注鴻水鳥也適進之義始於下而升者也故以鴻為喻六爻皆以進而履之為義焉始進而位乎窮下又无其應若履于干危不可以安也始進而未得其位則困於小子窮於謗言故曰小子厲有言也困於小子䜛諛"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二鴻漸于磐飲食衎衎吉注磐山石之安者也進而",
+      "start_char": 1067,
+      "end_char": 1389,
+      "char_count": 320,
+      "line_count": 17,
+      "preview": "六二鴻漸于磐飲食衎衎吉注磐山石之安者也進而得位居中而應本无禄養進而得之其為歡樂願莫先焉象曰飲食衎衎不素飽也音義(磐畔干反山石之安/也馬云山中磐紆衎)(苦旦反馬云饒衍/養羊尚反樂音洛)疏(正義曰"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三鴻漸于陸夫征不復婦孕不育凶利禦寇注陸髙",
+      "start_char": 1389,
+      "end_char": 1984,
+      "char_count": 593,
+      "line_count": 33,
+      "preview": "九三鴻漸于陸夫征不復婦孕不育凶利禦寇注陸髙之頂也進而之陸與四相得不能復反者也夫征不復樂於邪配則婦亦不能執貞矣非夫而孕故不育也三夲艮體而棄乎羣醜與四相得遂乃不反至使婦孕不育見利忘義貪進忘舊凶之道"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四鴻漸于木或得其桷无咎注鳥而之木得其宜也",
+      "start_char": 1984,
+      "end_char": 2255,
+      "char_count": 269,
+      "line_count": 15,
+      "preview": "六四鴻漸于木或得其桷无咎注鳥而之木得其宜也或得其桷遇安棲也雖乘于剛志相得也象曰或得其桷順以巽也音義(桷音角翟云方曰桷桷椽也馬陸云/桷榱也説文云秦曰榱周謂之椽齊)(魯謂之桷棲音/西字亦作栖)疏("
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五鴻漸于陵婦三嵗不孕終莫之勝吉注陵次陸者",
+      "start_char": 2255,
+      "end_char": 2606,
+      "char_count": 349,
+      "line_count": 21,
+      "preview": "九五鴻漸于陵婦三嵗不孕終莫之勝吉注陵次陸者也進得中位而隔乎三四不得與其應合故婦三嵗不孕也各履正而居中三四不能久塞其塗者也不過三嵗必得所願矣進以正邦三年有成成則道濟故不過三嵗也象曰終莫之勝吉得所"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九鴻漸于陸其羽可用為儀吉注進處高潔不累於",
+      "start_char": 2606,
+      "end_char": 2865,
+      "char_count": 259,
+      "line_count": 15,
+      "preview": "上九鴻漸于陸其羽可用為儀吉注進處高潔不累於位无物可以屈其心而亂其志峩峩清逺儀可貴也故曰其羽可用為儀吉象曰其羽可用為儀吉不可亂也音義(累劣偽反/峩五何反)疏(正義曰鴻漸于陸者上九與三皆處/卦上故"
+    }
+  ]
+}

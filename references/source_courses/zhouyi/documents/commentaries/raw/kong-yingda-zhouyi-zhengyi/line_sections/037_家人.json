@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 37,
+  "name": "家人",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/037_家人.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/037_家人.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/037_家人.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_022.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_022.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/37家人",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 197,
+      "char_count": 195,
+      "line_count": 13,
+      "preview": "䷤(離下/巽上)家人利女貞注家人之義各自脩一家之道不能知家外他人之事也統而論之非元亨利君子之貞故利女貞其正在家内而巳音義(説文家居也案人所居稱家/爾雅室内謂之家是也巽宫)(二世/卦)疏(正義曰"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰家人女正位乎内注謂二也男正位乎外注謂五",
+      "start_char": 197,
+      "end_char": 680,
+      "char_count": 481,
+      "line_count": 25,
+      "preview": "彖曰家人女正位乎内注謂二也男正位乎外注謂五也家人之義以内為本故先説女也男女正天地之大義也家人有嚴君焉父母之謂也父父子子兄兄弟弟夫夫婦婦而家道正正家而天下定矣疏(正義曰女正/位乎内男正)(位乎外"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰風自火出家人注由内以相成熾也君子以言有",
+      "start_char": 680,
+      "end_char": 928,
+      "char_count": 246,
+      "line_count": 13,
+      "preview": "象曰風自火出家人注由内以相成熾也君子以言有物而行有恒注家人之道修於近小而不妄也故君子以言必有物而口无擇言行必有恒而身無擇行音義(熾尺志反行下/盂反注皆同)疏(正義曰風自火出家人者巽在離外/是風"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九閑有家悔亡注凡教在初而法在始家瀆而後嚴",
+      "start_char": 928,
+      "end_char": 1145,
+      "char_count": 215,
+      "line_count": 13,
+      "preview": "初九閑有家悔亡注凡教在初而法在始家瀆而後嚴之志變而後治之則悔矣處家人之初為家人之始故宜必以閑有家然後悔亡也象曰閑有家志未變也音義(閑馬云闌也防/也鄭云習也)疏(正義曰閑有家悔亡者治家之道/在初"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二无攸遂在中饋貞吉注居内處中履得其位以陰",
+      "start_char": 1145,
+      "end_char": 1371,
+      "char_count": 224,
+      "line_count": 13,
+      "preview": "六二无攸遂在中饋貞吉注居内處中履得其位以陰應陽盡婦人之正義无所必遂職乎中饋巽順而已是以貞吉也象曰六二之吉順以巽也音義(饋巨愧/反食也)疏(正/義)(曰无攸遂在中饋貞吉者六二履中居位以陰應陽盡/"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三家人嗃嗃悔厲吉婦子嘻嘻終吝注以陽處陽剛",
+      "start_char": 1371,
+      "end_char": 1731,
+      "char_count": 358,
+      "line_count": 21,
+      "preview": "九三家人嗃嗃悔厲吉婦子嘻嘻終吝注以陽處陽剛嚴者也處下體之極為一家之長者也行與其慢寧過乎恭家與其瀆寧過乎嚴是以家人雖嗃嗃悔厲猶得其道婦子嘻嘻乃失其節也象曰家人嗃嗃未失也婦子嘻嘻失家節也音義(嗃呼"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四富家大吉注能以其富順而處位故大吉也若但",
+      "start_char": 1731,
+      "end_char": 1929,
+      "char_count": 196,
+      "line_count": 13,
+      "preview": "六四富家大吉注能以其富順而處位故大吉也若但能富其家何足為大吉體柔居巽履得其位明於家道以近至尊能富其家也象曰富家大吉順在位也音義(近附近/之近)疏(正義曰富家大吉者富謂祿位昌盛也六四/體柔處巽得"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五王假有家勿恤吉注假至也履正而應處尊體巽",
+      "start_char": 1929,
+      "end_char": 2216,
+      "char_count": 285,
+      "line_count": 17,
+      "preview": "九五王假有家勿恤吉注假至也履正而應處尊體巽王至斯道以有其家者也居於尊位而明於家道則下莫不化矣父父子子兄兄弟弟夫夫婦婦六親和睦交相愛樂而家道正正家而天下定矣故王假有家則勿恤而吉象曰王假有家交相愛"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九有孚威如終吉注處家人之終居家道之成刑于",
+      "start_char": 2216,
+      "end_char": 2560,
+      "char_count": 344,
+      "line_count": 45,
+      "preview": "上九有孚威如終吉注處家人之終居家道之成刑于寡妻以著於外者也故曰有孚凡物以猛為本者則患在寡恩以愛為本者則患在寡威故家人之道尚威嚴也家道可終唯信與威身得威敬人亦如之反之於身則知施於人也象曰威如之吉"
+    }
+  ]
+}

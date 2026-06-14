@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 54,
+  "name": "歸妹",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/054_歸妹.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/054_歸妹.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/054_歸妹.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_011.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_011.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷11",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 147,
+      "char_count": 145,
+      "line_count": 19,
+      "preview": "䷵(兌下/震上)歸妹虞翻曰歸嫁也兌為妹泰三之四坎月離日俱歸妹象隂陽之義配日月則天地交而萬物通故以嫁娶也征凶虞翻曰謂四也震為征三之四不當位故征凶也无攸利虞翻曰謂三也四之三失正无應以柔乘剛故无攸利"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰婦妹天地之大義也",
+      "start_char": 147,
+      "end_char": 607,
+      "char_count": 458,
+      "line_count": 51,
+      "preview": "彖曰婦妹天地之大義也虞翻曰乾天坤地三之四天地交以離日坎月戰隂陽隂陽之義配日月則萬物興故天地之大義乾主壬坤主癸日月會北震為𤣥黄天地之雜震東兌西離南坎北六十四卦此象最備四時正卦故天地之大義也天地不"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤上有雷歸妹",
+      "start_char": 607,
+      "end_char": 772,
+      "char_count": 163,
+      "line_count": 17,
+      "preview": "象曰澤上有雷歸妹干寳曰雷薄於澤八月九月將藏之時也君子象之故不敢恃當今之虞而慮將來禍也君子以永終知敝虞翻曰君子謂乾也坤為永終為敝乾為知三之四為永終四之三兊為毁折故以永終知敝○崔憬曰歸妹人之始終也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九歸妹以娣跛能履征吉",
+      "start_char": 772,
+      "end_char": 914,
+      "char_count": 140,
+      "line_count": 13,
+      "preview": "初九歸妹以娣跛能履征吉虞翻曰震為兄故嫁妹謂三也初在三下動而應四故稱娣履禮也初九應變成坎坎為曳故跛而履應在震為征初為娣變為隂故征吉也象曰歸妹以娣以恒也跛能履吉相承也虞翻曰陽得位故以恒恒動初承二故"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二眇而視利幽人之貞",
+      "start_char": 914,
+      "end_char": 1047,
+      "char_count": 131,
+      "line_count": 13,
+      "preview": "九二眇而視利幽人之貞虞翻曰視應五也震上兌下離目不正故眇而視幽人謂二之初動二在坎中故稱幽人變得正震喜兊説故利幽人之貞與履二同義也象曰利幽人之貞未變常也虞翻曰常恒也乘初未之五故未變常矣"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三歸妹以須反歸以娣",
+      "start_char": 1047,
+      "end_char": 1146,
+      "char_count": 97,
+      "line_count": 11,
+      "preview": "六三歸妹以須反歸以娣虞翻曰須需也初至五體需象故歸妹以須娣謂初也震為反反為歸也三失位四反得正兊進在四見初進之初在兌後故反歸以娣象曰歸妹以須未當也虞翻曰三未變之陽故位未當"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四歸妹愆期遲歸有時",
+      "start_char": 1146,
+      "end_char": 1284,
+      "char_count": 136,
+      "line_count": 15,
+      "preview": "九四歸妹愆期遲歸有時虞翻曰愆過也謂二變三動之正體大過象坎月離日為期三變日月不見故愆期坎為曳震為行行曳故遲也歸謂反三震春兑秋坎冬離夏四時體正故歸有時也象曰愆期之志有待而行也虞翻曰待男行矣"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五帝乙歸妹其君之袂不如其娣之袂良",
+      "start_char": 1284,
+      "end_char": 1579,
+      "char_count": 293,
+      "line_count": 31,
+      "preview": "六五帝乙歸妹其君之袂不如其娣之袂良虞翻曰三四已正震為帝坤為乙故曰帝乙泰乾為良為君乾在下為小君則妹也袂口袂之飾也兌為口乾為衣故稱袂謂三失位无應娣袂謂二得中應五三動成乾為良故其君之袂不如其娣之袂良"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六女承筐无實",
+      "start_char": 1579,
+      "end_char": 1826,
+      "char_count": 247,
+      "line_count": 27,
+      "preview": "上六女承筐无實虞翻曰女謂應三兊也自下受上稱承震為筐以隂應隂三四復位坎為虛故无實象曰承虛筐也士刲羊无血无攸利虞翻曰刲㓨也震為士兌為羊離為刀故士刲羊三四復位成泰坎象不見故无血三柔承剛故无攸利也象曰"
+    }
+  ]
+}

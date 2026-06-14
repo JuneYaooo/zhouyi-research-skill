@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 18,
+  "name": "蠱",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/018_蠱.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/018_蠱.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/018_蠱.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_018.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_018.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/18蠱",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 395,
+      "char_count": 393,
+      "line_count": 19,
+      "preview": "䷳(巽下/艮上)蠱元亨利涉大川先甲三日後甲三日音義(蠱音古事/也惑也亂)(也左傳云於文皿蟲為蠱又云女惑男風落山謂之蠱/徐又姬祖反一音故巽宫歸魂卦先息薦反後胡豆反)(彖并/注同)疏(正義曰蠱者事"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰蠱剛上而柔下注上剛可以斷制下柔可以施令",
+      "start_char": 395,
+      "end_char": 1172,
+      "char_count": 775,
+      "line_count": 45,
+      "preview": "彖曰蠱剛上而柔下注上剛可以斷制下柔可以施令巽而止蠱注既巽又止不競爭也有事而无競爭之患故可以有為也蠱元亨而天下治也注有為而大亨非天下治而何也利涉大川徃有事也先甲三日後甲三日終則有始天行也注蠱者有"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山下有風蠱君子以振民育徳注蠱者有事而待",
+      "start_char": 1172,
+      "end_char": 1305,
+      "char_count": 131,
+      "line_count": 7,
+      "preview": "象曰山下有風蠱君子以振民育徳注蠱者有事而待能之時也故君子以濟民養徳也音義(振舊之慎反濟/也師讀音真振)(振仁厚也育王/肅作毓古育字)疏(正義曰必云山下有風者風能摇動/散布潤澤今山下有風取君子能"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六幹父之蠱有子考无咎厲終吉注處事之首始見",
+      "start_char": 1305,
+      "end_char": 1673,
+      "char_count": 366,
+      "line_count": 21,
+      "preview": "初六幹父之蠱有子考无咎厲終吉注處事之首始見任者也以柔巽之質幹父之事能承先軌堪其任者也故曰有子也任為事首能堪其事考乃无咎也故曰有子考无咎也當事之首是以危也能堪其事故終吉象曰幹父之蠱意承考也注幹事"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二幹母之蠱不可貞注居於内中宜幹母事故曰幹",
+      "start_char": 1673,
+      "end_char": 1852,
+      "char_count": 177,
+      "line_count": 11,
+      "preview": "九二幹母之蠱不可貞注居於内中宜幹母事故曰幹母之蠱也婦人之性難可全正宜屈己剛既幹且順故曰不可貞也幹不失中得中道也象曰幹母之蠱得中道也疏(正義曰居内處中是幹母事也不可貞者婦人/之性難可全正宜屈己剛"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三幹父之蠱小有悔无大咎注以剛幹事而无其應",
+      "start_char": 1852,
+      "end_char": 1956,
+      "char_count": 102,
+      "line_count": 7,
+      "preview": "九三幹父之蠱小有悔无大咎注以剛幹事而无其應故有悔也履得其位以正幹父雖有小悔終无大咎象曰幹父之蠱終无咎也疏(正義曰幹父之蠱小有悔者/以剛幹事而无其應故小有)(悔也无大咎者履得/其位故終无大咎也)"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四裕父之蠱徃見吝注體柔當位幹不以剛而以柔",
+      "start_char": 1956,
+      "end_char": 2114,
+      "char_count": 156,
+      "line_count": 9,
+      "preview": "六四裕父之蠱徃見吝注體柔當位幹不以剛而以柔和能裕先事者也然无其應徃必不合故曰徃見吝象曰裕父之蠱徃未得也音義(裕羊樹反馬云/寛也累劣偽反)疏(正義曰/裕父之)(蠱者體柔當位幹不以剛而以柔和能容裕"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五幹父之蠱用譽注以柔處尊用中而應承先以斯",
+      "start_char": 2114,
+      "end_char": 2234,
+      "char_count": 118,
+      "line_count": 7,
+      "preview": "六五幹父之蠱用譽注以柔處尊用中而應承先以斯用譽之道也象曰幹父用譽承以徳也注以柔處中不任威力也疏(正義曰幹父之蠱用譽者以柔處尊用中/而應以此承父用有聲譽象曰承以徳者)(釋幹父用譽之義奉承父事唯以"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九不事王侯髙尚其事注最處事上而不累於位不",
+      "start_char": 2234,
+      "end_char": 2398,
+      "char_count": 164,
+      "line_count": 9,
+      "preview": "上九不事王侯髙尚其事注最處事上而不累於位不事王侯髙尚其事也象曰不事王侯志可則也疏(正義/曰不)(事王侯髙尚其事者最處事上不復以世事為心不係/累於職位故不承事王侯但自尊髙慕尚其清虚之事)(故云髙"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 36,
+  "name": "明夷",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/036_明夷.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/036_明夷.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/036_明夷.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_022.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_022.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/36明夷",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 148,
+      "char_count": 146,
+      "line_count": 9,
+      "preview": "䷣(離下/坤上)明夷利艱貞音義(夷傷也坎/宫遊魂卦)疏(正義曰明夷卦名夷者/傷也此卦日入地中明)(夷之象施之於人事闇主在上明臣在下不敢顯其明/智亦明夷之義也時雖至闇不可隨世傾邪故宜艱難)(堅固"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰明入地中明夷内文明而外柔順以蒙大難文王",
+      "start_char": 148,
+      "end_char": 521,
+      "char_count": 371,
+      "line_count": 19,
+      "preview": "彖曰明入地中明夷内文明而外柔順以蒙大難文王以之利艱貞晦其明也内難而能正其志箕子以之音義(蒙鄭云猶遭也一云蒙冒也難乃旦反卦内同文王/以之王肅云唯文王能用之鄭荀向作似之下亦然)疏(正義曰明入地中明"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰明入地中明夷君子以莅衆注莅衆顯明蔽偽百",
+      "start_char": 521,
+      "end_char": 712,
+      "char_count": 189,
+      "line_count": 11,
+      "preview": "象曰明入地中明夷君子以莅衆注莅衆顯明蔽偽百姓者也故以蒙養正以明夷莅衆用晦而明注藏明於内乃得明也顯明於外巧所辟也音義(莅履二反又律/秘反蔽偽本或)(作弊偽辟/音避下同)疏(正義曰莅衆顯明蔽偽百姓"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九明夷于飛垂其翼君子于行三日不食有攸往主",
+      "start_char": 712,
+      "end_char": 1159,
+      "char_count": 445,
+      "line_count": 27,
+      "preview": "初九明夷于飛垂其翼君子于行三日不食有攸往主人有言注明夷之主在於上六上六為至闇者也初處卦之始最遠於難也逺難過甚明夷遠遯絶跡匿形不由軌路故曰明夷于飛懷懼而行行不敢顯故曰垂其翼也尚義而行故曰君子于行"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二明夷夷于左股用拯馬壯吉注夷于左股示行不",
+      "start_char": 1159,
+      "end_char": 1555,
+      "char_count": 394,
+      "line_count": 21,
+      "preview": "六二明夷夷于左股用拯馬壯吉注夷于左股示行不能壯也以柔居中用夷其明進不殊𩔖退不近難不見疑憚順以則也故可用拯馬而壯吉也不垂其翼然後乃免也象曰六二之吉順以則也注順之以則故不見疑音義(夷于之夷如字子夏"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三明夷于南狩得其大首不可疾貞注處下體之上",
+      "start_char": 1555,
+      "end_char": 1872,
+      "char_count": 315,
+      "line_count": 19,
+      "preview": "九三明夷于南狩得其大首不可疾貞注處下體之上居文明之極上為至晦入地之物也故夷其明以獲南狩得大首也南狩者發其明也既誅其主將正其民民之迷也其日固巳久矣化宜以漸不可速正故曰不可疾貞象曰南狩之志乃大得也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四入于左腹𫉬明夷之心于出門庭注左者取其順",
+      "start_char": 1872,
+      "end_char": 2104,
+      "char_count": 230,
+      "line_count": 13,
+      "preview": "六四入于左腹𫉬明夷之心于出門庭注左者取其順也入于左腹得其心意故雖近不危隨時辟難門庭而巳能不逆忤也象曰入于左腹𫉬心意也音義(忤五/故反)疏(正義曰入于左腹𫉬明夷之心者凡右為用事也從其/左不從其右"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五箕子之明夷利貞注最近於晦與難為比險莫如",
+      "start_char": 2104,
+      "end_char": 2347,
+      "char_count": 241,
+      "line_count": 13,
+      "preview": "六五箕子之明夷利貞注最近於晦與難為比險莫如兹而在斯中猶闇不能沒明不可息正不憂危故利貞也象曰箕子之貞明不可息也音義(箕子蜀才箕作其/劉向云今易箕子)(作荄滋鄒湛云訓箕為荄詁子為滋漫/衍無經不可致"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六不明晦初登于天後入于地注處明夷之極是至",
+      "start_char": 2347,
+      "end_char": 2487,
+      "char_count": 140,
+      "line_count": 9,
+      "preview": "上六不明晦初登于天後入于地注處明夷之極是至晦者也本其初也在乎光照轉至於晦遂入于地象曰初登于天照四國也後入于地失則也疏(正義曰不明/晦者上六居)(明夷之極是至闇之主故曰不明而晦本其初也其意/在於"
+    }
+  ]
+}

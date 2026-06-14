@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 13,
+  "name": "同人",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/013_同人.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/013_同人.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/013_同人.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_004.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_004.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷04",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 208,
+      "char_count": 206,
+      "line_count": 19,
+      "preview": "䷌(離下/乾上)同人于野亨鄭𤣥曰乾為天離為火卦體有巽巽為風天在上火炎上而從之是其性同於天也火得風然後炎上益熾是猶人君在上施政教使天下之人和同而事之以是為人和同者君之所為也故謂之同人風行无所不遍"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰同人",
+      "start_char": 208,
+      "end_char": 672,
+      "char_count": 462,
+      "line_count": 45,
+      "preview": "彖曰同人九家易曰謂乾舍於離同而為日天日同眀以照于下君子則之上下同心故曰同人柔得位得中而應乎乾曰同人蜀才曰此本夬卦九二升上上六降二則柔得位得中而應乎乾下奉上之象義同於人故曰同人同人曰同人于野亨利"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天與火同人",
+      "start_char": 672,
+      "end_char": 821,
+      "char_count": 147,
+      "line_count": 15,
+      "preview": "象曰天與火同人荀爽曰乾舍於離相與同居故曰同人也君子以類族辯物虞翻曰君子謂乾師坤為類乾為族辯别也乾陽物坤隂物體姤天地相遇品物咸章以乾照坤故以類族辯物謂方以類聚物以羣分孔子曰君子和而不同故於同人象"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九同人于門无咎",
+      "start_char": 821,
+      "end_char": 946,
+      "char_count": 123,
+      "line_count": 13,
+      "preview": "初九同人于門无咎虞翻曰乾為門謂同於四四變應初故无咎也象曰出門同人又誰咎也崔憬曰剛而无應比二以柔近同於人出門之象又誰咎矣○案初九震爻帝出乎震震為大塗又為日門出門之象也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二同人于宗吝",
+      "start_char": 946,
+      "end_char": 1121,
+      "char_count": 173,
+      "line_count": 17,
+      "preview": "六二同人于宗吝荀爽曰宗者衆也三據二隂二與四同功五相應初相近上下衆陽皆欲與二為同故曰同人于宗也隂道貞靜從一而終今宗同之故吝也象曰同人于宗吝道也侯果曰宗謂五也二為同人之主和同者之所仰也有應在五唯同"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三伏戎于莽升其高陵三歲不興",
+      "start_char": 1121,
+      "end_char": 1361,
+      "char_count": 238,
+      "line_count": 23,
+      "preview": "九三伏戎于莽升其高陵三歲不興虞翻曰巽為伏震為草莽離為戎謂四變時三在坎中隱伏自藏故伏戎于莽也巽為高師震為陵以巽股升其高陵爻在三乾為歲興起也動不失位故三歲不興也象曰伏戎于莽敵剛也三歲不興安行也崔憬"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四乘其墉弗克攻吉",
+      "start_char": 1361,
+      "end_char": 1531,
+      "char_count": 168,
+      "line_count": 17,
+      "preview": "九四乘其墉弗克攻吉虞翻曰巽為墉四在巽上故乘其墉變而承五體訟乾剛在上故弗克攻則吉也象曰乘其墉義弗克也其吉則困而反則也王弼曰處上攻下力能乘墉者也履非其位與三爭二二自應五三非犯已攻三求二尤而效之違義"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五同人先號咷而後笑大師克相遇",
+      "start_char": 1531,
+      "end_char": 1731,
+      "char_count": 198,
+      "line_count": 19,
+      "preview": "九五同人先號咷而後笑大師克相遇虞翻曰應在二巽為號咷乾為先故先號咷師震在下故後笑震為後笑也乾為大同人反師故大師二至五體姤遇也故相遇象曰同人之先以中直也大師相遇言相克也侯果曰乾德中直不私於物欲天下"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九同人于郊无悔",
+      "start_char": 1731,
+      "end_char": 1886,
+      "char_count": 155,
+      "line_count": 17,
+      "preview": "上九同人于郊无悔虞翻曰乾為郊失位无應與乾上九同義當有悔同心之家故无悔象曰同人于郊志未得也侯果曰獨處于外同人於郊也不與内爭无悔吝也同人之時唯同于郊志未得也序卦曰與人同者物必歸焉故受之以大有崔憬曰"
+    }
+  ]
+}

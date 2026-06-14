@@ -1,0 +1,203 @@
+{
+  "lesson": "p07",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 81,
+  "selected_count": 9,
+  "selected_dir": "keyframes_model_selected/p07",
+  "selected": [
+    {
+      "frame": "frame_0018.jpg",
+      "timestamp": "17:00",
+      "reason": "板书清晰展现出“本體世界”与“現象世界”的核心二元对立及居间图式。",
+      "keywords": [
+        "本體世界",
+        "現象世界",
+        "二元图式"
+      ],
+      "selected_path": "keyframes_model_selected/p07/frame_0018.jpg"
+    },
+    {
+      "frame": "frame_0027.jpg",
+      "timestamp": "26:00",
+      "reason": "左侧板书补充了“河图”等概念，整体宇宙图式更加复杂且完整。",
+      "keywords": [
+        "河图",
+        "宇宙图式"
+      ],
+      "selected_path": "keyframes_model_selected/p07/frame_0027.jpg"
+    },
+    {
+      "frame": "frame_0035.jpg",
+      "timestamp": "34:00",
+      "reason": "讲者在黑板右侧新增并列出了儒家核心经典《大学》、《中庸》、《易传》。",
+      "keywords": [
+        "大学",
+        "中庸",
+        "易传"
+      ],
+      "selected_path": "keyframes_model_selected/p07/frame_0035.jpg"
+    },
+    {
+      "frame": "frame_0038.jpg",
+      "timestamp": "37:00",
+      "reason": "第一阶段板书内容达到最饱满状态，呈现了连接多个核心概念的完整哲学架构图。",
+      "keywords": [
+        "哲学架构",
+        "完整板书"
+      ],
+      "selected_path": "keyframes_model_selected/p07/frame_0038.jpg"
+    },
+    {
+      "frame": "frame_0043.jpg",
+      "timestamp": "42:00",
+      "reason": "清空黑板后开启新篇章，板书出现包含“理”、“性”、“命”概念的全新关系图式。",
+      "keywords": [
+        "理",
+        "性",
+        "命"
+      ],
+      "selected_path": "keyframes_model_selected/p07/frame_0043.jpg"
+    },
+    {
+      "frame": "frame_0047.jpg",
+      "timestamp": "46:00",
+      "reason": "关于“理、性、命”的图式进一步完善，清晰展示了各概念之间的逻辑连线与层级关系。",
+      "keywords": [
+        "概念连线",
+        "逻辑关系"
+      ],
+      "selected_path": "keyframes_model_selected/p07/frame_0047.jpg"
+    },
+    {
+      "frame": "frame_0056.jpg",
+      "timestamp": "55:00",
+      "reason": "板书逐渐丰富，讲者指点说明“道”、“阴阳”等核心概念的复杂关联图示",
+      "keywords": [
+        "阴阳",
+        "道",
+        "概念关联图"
+      ],
+      "selected_path": "keyframes_model_selected/p07/frame_0056.jpg"
+    },
+    {
+      "frame": "frame_0072.jpg",
+      "timestamp": "71:00",
+      "reason": "呈现擦除前最完整、密集的易学概念演化板书全貌",
+      "keywords": [
+        "概念演化",
+        "完整板书"
+      ],
+      "selected_path": "keyframes_model_selected/p07/frame_0072.jpg"
+    },
+    {
+      "frame": "frame_0076.jpg",
+      "timestamp": "75:00",
+      "reason": "黑板被大面积擦除，开始绘制全新的三角结构图示，教学内容发生重大转换",
+      "keywords": [
+        "结构图示",
+        "新板书"
+      ],
+      "selected_path": "keyframes_model_selected/p07/frame_0076.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0018.jpg",
+          "timestamp": "17:00",
+          "reason": "板书清晰展现出“本體世界”与“現象世界”的核心二元对立及居间图式。",
+          "keywords": [
+            "本體世界",
+            "現象世界",
+            "二元图式"
+          ]
+        },
+        {
+          "frame": "frame_0027.jpg",
+          "timestamp": "26:00",
+          "reason": "左侧板书补充了“河图”等概念，整体宇宙图式更加复杂且完整。",
+          "keywords": [
+            "河图",
+            "宇宙图式"
+          ]
+        },
+        {
+          "frame": "frame_0035.jpg",
+          "timestamp": "34:00",
+          "reason": "讲者在黑板右侧新增并列出了儒家核心经典《大学》、《中庸》、《易传》。",
+          "keywords": [
+            "大学",
+            "中庸",
+            "易传"
+          ]
+        },
+        {
+          "frame": "frame_0038.jpg",
+          "timestamp": "37:00",
+          "reason": "第一阶段板书内容达到最饱满状态，呈现了连接多个核心概念的完整哲学架构图。",
+          "keywords": [
+            "哲学架构",
+            "完整板书"
+          ]
+        },
+        {
+          "frame": "frame_0043.jpg",
+          "timestamp": "42:00",
+          "reason": "清空黑板后开启新篇章，板书出现包含“理”、“性”、“命”概念的全新关系图式。",
+          "keywords": [
+            "理",
+            "性",
+            "命"
+          ]
+        },
+        {
+          "frame": "frame_0047.jpg",
+          "timestamp": "46:00",
+          "reason": "关于“理、性、命”的图式进一步完善，清晰展示了各概念之间的逻辑连线与层级关系。",
+          "keywords": [
+            "概念连线",
+            "逻辑关系"
+          ]
+        }
+      ],
+      "dropped_summary": "未选帧主要为空白黑板、无实质板书变化的讲者陈述画面，或是板书处于未完成状态的过渡性帧。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0056.jpg",
+          "timestamp": "55:00",
+          "reason": "板书逐渐丰富，讲者指点说明“道”、“阴阳”等核心概念的复杂关联图示",
+          "keywords": [
+            "阴阳",
+            "道",
+            "概念关联图"
+          ]
+        },
+        {
+          "frame": "frame_0072.jpg",
+          "timestamp": "71:00",
+          "reason": "呈现擦除前最完整、密集的易学概念演化板书全貌",
+          "keywords": [
+            "概念演化",
+            "完整板书"
+          ]
+        },
+        {
+          "frame": "frame_0076.jpg",
+          "timestamp": "75:00",
+          "reason": "黑板被大面积擦除，开始绘制全新的三角结构图示，教学内容发生重大转换",
+          "keywords": [
+            "结构图示",
+            "新板书"
+          ]
+        }
+      ],
+      "dropped_summary": "大量候选帧为讲者在同一幅复杂板书前讲解时的姿势和站位变化，板书核心内容未发生实质性新增或改变，因此剔除冗余画面。",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "81 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

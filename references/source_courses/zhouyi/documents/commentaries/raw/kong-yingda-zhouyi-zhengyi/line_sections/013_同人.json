@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 13,
+  "name": "同人",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/013_同人.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/013_同人.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/013_同人.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_016.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_016.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/13同人",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 161,
+      "char_count": 159,
+      "line_count": 9,
+      "preview": "䷌(離下/乾上)同人于野亨利渉大川利君子貞音義(同人和同也/離宫歸魂卦)疏(正義曰同人謂和同於人于野亨者野是廣遠之處借/其野名喻其廣逺言和同於人必須寛廣无所不同用)(心无私處非近狹逺至于野乃得"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰同人柔得位得中而應乎乾曰同人注二為同人",
+      "start_char": 161,
+      "end_char": 854,
+      "char_count": 691,
+      "line_count": 37,
+      "preview": "彖曰同人柔得位得中而應乎乾曰同人注二為同人之主同人曰同人于野亨利渉大川乾行也注所以乃能同人于野亨利渉大川非二之所能也是乾之所行故特曰同人曰文明以健中正而應君子正也注行健不以武而以文明用之相應不"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天與火同人注天體於上而火炎上同人之義也",
+      "start_char": 854,
+      "end_char": 1012,
+      "char_count": 156,
+      "line_count": 9,
+      "preview": "象曰天與火同人注天體於上而火炎上同人之義也君子以𩔖族辨物注君子小人各得所同音義(炎上之/上時掌)(反/)疏(正義曰天體在上火又炎上取其性同故云天與/火同人君子以𩔖族辨物者族聚也言君子法此)(同"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九同人于門无咎注居同人之始爲同人之首者也",
+      "start_char": 1012,
+      "end_char": 1211,
+      "char_count": 197,
+      "line_count": 13,
+      "preview": "初九同人于門无咎注居同人之始爲同人之首者也无應於上心无繋吝通夫大同出門皆同故曰同人于門也出門同人誰與為咎象曰出門同人又誰咎也音義(繋或作係/本作黨係)疏(正義曰同人于門者居同人之首无應/於上心"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二同人于宗吝注應在乎五唯同於主過主則否用",
+      "start_char": 1211,
+      "end_char": 1318,
+      "char_count": 105,
+      "line_count": 7,
+      "preview": "六二同人于宗吝注應在乎五唯同於主過主則否用心褊狹鄙吝之道象曰同人于宗吝道也音義(否方有/反又備)(鄙反褊必淺/反狹戸夾反)疏(正義曰係應在五而和同於人在於宗/族不能𢎞闊是鄙吝之道故象云吝道)("
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三伏戎于莽升其高陵三歲不興注居同人之際履",
+      "start_char": 1318,
+      "end_char": 1912,
+      "char_count": 592,
+      "line_count": 33,
+      "preview": "九三伏戎于莽升其高陵三歲不興注居同人之際履下卦之極不能包𢎞上下通夫大同物黨相分欲乖其道貪於所比據上之應其敵剛健非力所當故伏戎于莽不敢顯亢也升其高陵望不敢進量斯𫝑也三嵗不能興者也三嵗不能興則五道"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四乘其墉弗克攻吉注處上攻下力能乘墉者也履",
+      "start_char": 1912,
+      "end_char": 2295,
+      "char_count": 381,
+      "line_count": 21,
+      "preview": "九四乘其墉弗克攻吉注處上攻下力能乘墉者也履非其位以與人爭二自五應三非犯已攻三求二尤而效之違義傷理衆所不與故雖乘墉而不克也不克則反反則得吉也不克乃反其所以得吉困而反則者也象曰乘其墉義弗克也其吉則"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五同人先號咷而後笑大師克相遇注彖曰柔得位",
+      "start_char": 2295,
+      "end_char": 2739,
+      "char_count": 442,
+      "line_count": 27,
+      "preview": "九五同人先號咷而後笑大師克相遇注彖曰柔得位得中而應乎乾曰同人然則體柔居中衆之所與執剛用直衆所未從故近隔乎二剛未𫉬厥志是以先號咷也居中處尊戰必克勝故後笑也不能使物自歸而用其强直故必須大師克之然後"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九同人于郊无悔注郊者外之極也處同人之時最",
+      "start_char": 2739,
+      "end_char": 3338,
+      "char_count": 599,
+      "line_count": 33,
+      "preview": "上九同人于郊无悔注郊者外之極也處同人之時最在於外不𫉬同志而逺於内争故雖无悔吝亦未得其志象曰同人于郊志未得也注凡處同人而不泰焉則必用師矣不能大通則各私其黨而求利焉楚人亡弓不能忘楚愛國愈甚益為它災"
+    }
+  ]
+}

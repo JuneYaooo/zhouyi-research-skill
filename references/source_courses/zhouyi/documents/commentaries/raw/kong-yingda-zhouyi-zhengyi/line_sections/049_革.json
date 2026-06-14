@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 49,
+  "name": "革",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/049_革.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/049_革.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/049_革.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_026.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_026.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/49革",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 316,
+      "char_count": 314,
+      "line_count": 19,
+      "preview": "䷰(離下/兌上)革已日乃孚元亨利貞悔亡注夫民可與習常難與適變可與樂成難與慮始故革之為道即日不孚已日乃孚也孚然後乃得元亨利貞悔亡也已日而不孚革不當也悔吝之所生生乎變動者也革而當其悔乃亡也音義(革"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰革水火相息二女同居其志不相得曰革注凡不",
+      "start_char": 316,
+      "end_char": 1167,
+      "char_count": 849,
+      "line_count": 47,
+      "preview": "彖曰革水火相息二女同居其志不相得曰革注凡不合而後乃變生變之所生生於不合者也故取不合之象以為革也息者生變之謂也火欲上而澤欲下水火相戰而後生變者也二女同居而有水火之性近而不相得也已日乃孚革而信之文"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤中有火革君子以治厯眀時注厯數時㑹存乎",
+      "start_char": 1167,
+      "end_char": 1262,
+      "char_count": 93,
+      "line_count": 5,
+      "preview": "象曰澤中有火革君子以治厯眀時注厯數時㑹存乎變也疏(正義曰澤中有火革者火在澤中二性相違必/相改變故為革象也君子以治厯眀時者天時)(變改故須厯數所以君子觀兹/革象修治厯數以眀天時也)"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九鞏用黄牛之革注在革之始革道未成固夫常中",
+      "start_char": 1262,
+      "end_char": 1552,
+      "char_count": 288,
+      "line_count": 17,
+      "preview": "初九鞏用黄牛之革注在革之始革道未成固夫常中未能應變者也此可以守成不可以有為也鞏固也黄中也牛之革堅韌不可變也固之所用常中堅韌不肯變也象曰鞏用黄牛不可以有為也音義(鞏九勇反固/也馬同韌仁)(震/反"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二已日乃革之征吉无咎注隂之為物不能先唱順",
+      "start_char": 1552,
+      "end_char": 1804,
+      "char_count": 250,
+      "line_count": 15,
+      "preview": "六二已日乃革之征吉无咎注隂之為物不能先唱順從者也不能自革革已乃能從之故曰己日乃革之也二與五雖有水火殊體之異同處厥中隂陽相應往必合志不憂咎也是以征吉而无咎象曰已日革之行有嘉也音義(行如字又/下孟"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三征凶貞厲革言三就有孚注已處火極上卦三爻",
+      "start_char": 1804,
+      "end_char": 2116,
+      "char_count": 310,
+      "line_count": 17,
+      "preview": "九三征凶貞厲革言三就有孚注已處火極上卦三爻雖體水性皆從革者也自四至上從命而變不敢有違故曰革言三就其言實誠故曰有孚革言三就有孚而猶征之凶其宜也象曰革言三就又何之矣疏(正義曰/征凶貞)(厲革言三就"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四悔亡有孚改命吉注初九處下卦之下九四處上",
+      "start_char": 2116,
+      "end_char": 2419,
+      "char_count": 301,
+      "line_count": 19,
+      "preview": "九四悔亡有孚改命吉注初九處下卦之下九四處上卦之下故能變也无應悔也與水火相比能變者也是以悔亡處水火之際居㑹變之始能不固吝不疑於下信志改命不失時願是以吉也有孚則見信矣見信以改命則物安而无違故曰悔亡"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五大人虎變未占有孚注未占而孚合時心也象曰",
+      "start_char": 2419,
+      "end_char": 2596,
+      "char_count": 175,
+      "line_count": 9,
+      "preview": "九五大人虎變未占有孚注未占而孚合時心也象曰大人虎變其文炳也音義(炳兵/領反)疏(正義曰大人虎變未/占有孚者九五居中)(處尊以大人之德為革之主損益前王創制立法有文/章之美煥然可觀有似虎變其文彪炳"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六君子豹變小人革面注居變之終變道已成君子",
+      "start_char": 2596,
+      "end_char": 2936,
+      "char_count": 340,
+      "line_count": 19,
+      "preview": "上六君子豹變小人革面注居變之終變道已成君子處之能成其文小人樂成則變面以順上也征凶居貞吉注改命創制變道已成功成則事損事損則无為故居則得正而吉征則躁擾而凶也象曰君子豹變其文蔚也小人革面順以從君也音"
+    }
+  ]
+}

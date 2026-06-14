@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 42,
+  "name": "益",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/042_益.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/042_益.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/042_益.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_024.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_024.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/42益",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 224,
+      "char_count": 222,
+      "line_count": 13,
+      "preview": "䷩(震下/巽上)益利有攸往利渉大川音義(益增長之名又以𢎞裕爲/義繫辭云益長裕而不設)(是也巽宮/三世卦)疏(正義曰益者增足之名損上益下故謂之/益下已有矣而上更益之明聖人利物之)(无已也損卦則損"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰益損上益下民說无疆注震陽也巽陰也巽非違",
+      "start_char": 224,
+      "end_char": 972,
+      "char_count": 746,
+      "line_count": 41,
+      "preview": "彖曰益損上益下民說无疆注震陽也巽陰也巽非違震者也處上而巽不違於下損上益下之謂也自上下下其道大光利有攸往中正有慶注五處中正自上下下故有慶也以中正有慶之德有攸往也何適而不利哉利渉大川木道乃行注木者"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰風雷益君子以見善則遷有過則改注遷善改過",
+      "start_char": 972,
+      "end_char": 1201,
+      "char_count": 227,
+      "line_count": 11,
+      "preview": "象曰風雷益君子以見善則遷有過則改注遷善改過益莫大焉疏(正義曰風雷益君子以見善則遷有過則/改者子夏傳云雷以動之風以散之萬物)(皆益孟僖亦與此同其意言必須雷動於前風散於後/然後萬物皆益如二月啟蟄之"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九利用爲大作元吉无咎注處益之初居動之始體",
+      "start_char": 1201,
+      "end_char": 1505,
+      "char_count": 302,
+      "line_count": 19,
+      "preview": "初九利用爲大作元吉无咎注處益之初居動之始體夫剛德以莅其事而之乎巽以斯大作必𫉬大功夫居下非厚事之地在卑非任重之處大作非小功所濟故元吉乃得无咎也象曰元吉无咎下不厚事也注時可以大作而下不可以厚事得其"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二或益之十朋之龜弗克違永貞吉王用享于帝吉",
+      "start_char": 1505,
+      "end_char": 1845,
+      "char_count": 338,
+      "line_count": 21,
+      "preview": "六二或益之十朋之龜弗克違永貞吉王用享于帝吉注以柔居中而得其位處内履中居益以沖益自外來不召自至不先不爲則朋龜獻策同於損卦六五之位位不當尊故吉在永貞也帝者生物之主興益之宗出震而齊巽者也六二居益之中"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三益之用凶事无咎有孚中行告公用圭注以陰居",
+      "start_char": 1845,
+      "end_char": 2453,
+      "char_count": 606,
+      "line_count": 39,
+      "preview": "六三益之用凶事无咎有孚中行告公用圭注以陰居陽求益者也故曰益之益不外來已自爲之物所不與故在謙則戮救凶則免以陰居陽處下卦之上壯之甚也用救衰危物所恃也故用凶事乃得无咎也若能益不爲私志在救難壯不至亢不"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四中行告公從利用爲依遷國注居益之時處巽之",
+      "start_char": 2453,
+      "end_char": 2745,
+      "char_count": 290,
+      "line_count": 17,
+      "preview": "六四中行告公從利用爲依遷國注居益之時處巽之始體柔當位在上應下卑不窮下髙不處亢位雖不中用中行者也以斯告公何有不從以斯依遷誰有不納也象曰告公從以益志也注志得益也音義(不處本或/作不屆)疏(正義曰中"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五有孚惠心勿問元吉有孚惠我德注得位履尊爲",
+      "start_char": 2745,
+      "end_char": 3079,
+      "char_count": 332,
+      "line_count": 21,
+      "preview": "九五有孚惠心勿問元吉有孚惠我德注得位履尊爲益之主者也爲益之大莫大於信爲惠之大莫大於心因民所利而利之焉惠而不費惠心者也信以惠心盡物之願固不待問而元吉有孚惠我德也以誠惠物物亦應之故曰有孚惠我德也象"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九莫益之或擊之立心勿恒凶注處益之極過盈者",
+      "start_char": 3079,
+      "end_char": 3332,
+      "char_count": 253,
+      "line_count": 15,
+      "preview": "上九莫益之或擊之立心勿恒凶注處益之極過盈者也求益无已心无怕者也无厭之求人弗與也獨唱莫和是偏辭也人道惡盈怨者非一故曰或擊之也象曰莫益之偏辭也或擊之自外來也音義(厭於鹽反和胡/卧反惡烏路反)(偏音"
+    }
+  ]
+}

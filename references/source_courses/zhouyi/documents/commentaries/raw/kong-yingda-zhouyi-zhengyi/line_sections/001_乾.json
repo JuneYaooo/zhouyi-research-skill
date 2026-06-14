@@ -1,0 +1,126 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 1,
+  "name": "乾",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/001_乾.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/001_乾.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/001_乾.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_012.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_012.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/01乾",
+  "section_count": 11,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 900,
+      "char_count": 898,
+      "line_count": 41,
+      "preview": "䷀(乾下/乾上)乾元亨利貞音義(乾竭然反依字作乾下乙乾從旦㫃/㫃音偃說卦云乾健也此八純卦象)(天亨許庚反卦德/也訓通也餘放此)疏(正義曰乾者此卦之名謂之卦者/易緯云卦者掛也言懸掛物象以)(示於"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九濳龍勿用注文言備矣音義(濳捷鹽反龍喩/陽氣及聖人)疏(正/義)",
+      "start_char": 900,
+      "end_char": 1953,
+      "char_count": 1051,
+      "line_count": 47,
+      "preview": "初九濳龍勿用注文言備矣音義(濳捷鹽反龍喩/陽氣及聖人)疏(正/義)(曰居第一之位故稱初以其陽爻故稱九濳者隱伏之/名龍者變化之物言天之自然之氣起於建子之月陰)(氣始盛陽氣濳在地下故言初九濳龍也此"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二見龍在田利見大人注出濳離隱故曰見龍處於",
+      "start_char": 1953,
+      "end_char": 3218,
+      "char_count": 1263,
+      "line_count": 59,
+      "preview": "九二見龍在田利見大人注出濳離隱故曰見龍處於地上故曰在田德施周普居中不偏雖非君位君之德也初則不彰三則乾乾四則或躍上則過亢利見大人唯二五焉音義(見龍之見賢遍反示也注及下皆同利/見之見如字下皆同大人"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三君子終日乾乾夕惕若厲无咎注處下體之極居",
+      "start_char": 3218,
+      "end_char": 4296,
+      "char_count": 1076,
+      "line_count": 57,
+      "preview": "九三君子終日乾乾夕惕若厲无咎注處下體之極居上體之下在不中之位履重剛之險上不在天未可以安其尊也下不在田未可以寧其居也純脩下道則居上之德廢純脩上道則處下之禮曠故終日乾乾至于夕惕猶若厲也居上不驕在下"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四或躍在淵无咎注去下體之極居上體之下乾道",
+      "start_char": 4296,
+      "end_char": 5081,
+      "char_count": 783,
+      "line_count": 41,
+      "preview": "九四或躍在淵无咎注去下體之極居上體之下乾道革之時也上不在天下不在田中不在人履重剛之險而无定位所處斯誠進退无常之時也近乎尊位欲進其道迫乎在下非躍所及欲靜其居居非所安持疑猶與未敢決志用心存公進不在"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五飛龍在天利見大人注不行不躍而在乎天非飛",
+      "start_char": 5081,
+      "end_char": 5380,
+      "char_count": 297,
+      "line_count": 17,
+      "preview": "九五飛龍在天利見大人注不行不躍而在乎天非飛而何故曰飛龍也龍德在天則大人之路亨也夫位以德興德以位敘以至德而處盛位萬物之覩不亦宜乎音義(夫音扶/下皆同)疏(正義曰言九五陽氣盛至於天故云飛/龍在天此"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九亢龍有悔音義(亢苦浪反子夏傳云/極也廣雅云高也)疏(正義曰上/九亢陽之)",
+      "start_char": 5380,
+      "end_char": 5723,
+      "char_count": 341,
+      "line_count": 15,
+      "preview": "上九亢龍有悔音義(亢苦浪反子夏傳云/極也廣雅云高也)疏(正義曰上/九亢陽之)(至大而極盛故曰亢龍此自然之象以人事言之似聖/人有龍德上居天位久而亢極物極則反故有悔也純)(陽雖極未至大凶但有悔吝而"
+    },
+    {
+      "section_id": "yong_jiu",
+      "label": "用九",
+      "heading": "用九見羣龍无首吉注九天之德也能用天德乃見羣",
+      "start_char": 5723,
+      "end_char": 5943,
+      "char_count": 218,
+      "line_count": 13,
+      "preview": "用九見羣龍无首吉注九天之德也能用天德乃見羣龍之義焉夫以剛健而居人之首則物之所不與也以柔順而爲不正則佞邪之道也故乾吉在无首坤利在永貞音義(佞乃定反邪字/又作耶似嗟反)疏(正義曰用九見羣龍者此/一"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰大哉乾元萬物資始乃統天雲行雨施品物流形",
+      "start_char": 5943,
+      "end_char": 8063,
+      "char_count": 2118,
+      "line_count": 103,
+      "preview": "彖曰大哉乾元萬物資始乃統天雲行雨施品物流形大明終始六位時成時乘六龍以御天乾道變化各正性命注天也者形之名也健也者用形者也夫形也者物之累也有天之形而能永保无虧爲物之首統之者豈非至健哉大明乎終始之道"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天行健君子以自強不息音義(象翔丈反精象擬/象也強其良反)",
+      "start_char": 8063,
+      "end_char": 10394,
+      "char_count": 2329,
+      "line_count": 111,
+      "preview": "象曰天行健君子以自強不息音義(象翔丈反精象擬/象也強其良反)疏(正義曰此大象也十翼之中第三翼總象一卦故謂/之大象但萬物之體自然各有形象聖人設卦以寫)(萬物之象今夫子釋此卦之所象故言象曰天有純剛"
+    },
+    {
+      "section_id": "wenyan",
+      "label": "文言传",
+      "heading": "文言曰元者善之長也亨者嘉之會也利者義之和也",
+      "start_char": 10394,
+      "end_char": 21513,
+      "char_count": 11119,
+      "line_count": 591,
+      "preview": "文言曰元者善之長也亨者嘉之會也利者義之和也貞者事之幹也君子體仁足以長人嘉會足以合禮利物足以和義貞固足以幹事君子行此四德者故曰乾元亨利貞音義(文言文飾卦下之言也夫子之十翼梁/武帝云文言是文王所制"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 50,
+  "name": "鼎",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/050_鼎.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/050_鼎.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/050_鼎.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_026.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_026.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/50鼎",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 343,
+      "char_count": 341,
+      "line_count": 21,
+      "preview": "䷱(巽下/離上)鼎元吉亨注革去故而鼎取新取新而當其人易故而法制齊眀吉然後乃亨故先元吉而後亨也鼎者成變之卦也革既變矣則制器立法以成之焉變而无制亂可待也法制應時然後乃吉賢愚有别尊卑有序然後乃亨故先"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰鼎象也注法象也以木巽火亨飪也注亨飪鼎之",
+      "start_char": 343,
+      "end_char": 918,
+      "char_count": 573,
+      "line_count": 33,
+      "preview": "彖曰鼎象也注法象也以木巽火亨飪也注亨飪鼎之用也聖人亨以享上帝而大亨以養聖賢注亨者鼎之所為也革去故而鼎成新故為亨飪調和之器也去故取新聖賢不可失也飪熟也天下莫不用之而聖人用之乃上以享上帝而下以大亨"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰木上有火鼎君子以正位凝命注凝者嚴整之貌",
+      "start_char": 918,
+      "end_char": 1128,
+      "char_count": 208,
+      "line_count": 13,
+      "preview": "象曰木上有火鼎君子以正位凝命注凝者嚴整之貌也鼎者取新成變者也革去故而鼎成新正位者眀尊卑之序也凝命者以成教命之嚴也音義(凝魚承反嚴/貌鄭云成也)(翟作擬/云度也)疏(正義曰木上有火即是以木巽火有"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六鼎顚趾利出否得妾以其子无咎注凡陽為實而",
+      "start_char": 1128,
+      "end_char": 1611,
+      "char_count": 481,
+      "line_count": 27,
+      "preview": "初六鼎顚趾利出否得妾以其子无咎注凡陽為實而隂為虛鼎之為物下實而上虛而今隂在下則是為覆鼎也鼎覆則趾倒矣否謂不善之物也取妾以為室主亦顚趾之義也處鼎之初將在納新施顚以出穢得妾以為子故无咎也象曰鼎顚趾"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二鼎有實我仇有疾不我能即吉注以陽之質處鼎",
+      "start_char": 1611,
+      "end_char": 1947,
+      "char_count": 334,
+      "line_count": 21,
+      "preview": "九二鼎有實我仇有疾不我能即吉注以陽之質處鼎之中有實者也有實之物不可復加益之則溢反傷其實我仇謂五也困於乘剛之疾不能就我則我不溢得全其吉也象曰鼎有實愼所之也注有實之鼎不可復有所取才任已極不可復有所"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三鼎耳革其行塞雉膏不食方雨虧悔終吉注鼎之",
+      "start_char": 1947,
+      "end_char": 2419,
+      "char_count": 470,
+      "line_count": 27,
+      "preview": "九三鼎耳革其行塞雉膏不食方雨虧悔終吉注鼎之為義虛中以待物者也而三處下體之上以陽居陽守實无應无所納受耳宜空以待鉉而反全其實塞故曰鼎耳革其行塞雖有雉膏而終不能食也雨者隂陽交和不偏亢者也雖體陽爻而統"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四鼎折足覆公餗其形渥凶注處上體之下而又應",
+      "start_char": 2419,
+      "end_char": 2845,
+      "char_count": 424,
+      "line_count": 25,
+      "preview": "九四鼎折足覆公餗其形渥凶注處上體之下而又應初既承且施非已所堪故曰鼎折足也初已出否至四所盛則已潔矣故曰覆公餗也渥沾濡之貌也既覆公餗體為渥沾知小謀大不堪其任受其至辱災及其身故曰其形渥凶也象曰覆公餗"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五鼎黄耳金鉉利貞注居中以柔能以通理納乎剛",
+      "start_char": 2845,
+      "end_char": 3062,
+      "char_count": 215,
+      "line_count": 13,
+      "preview": "六五鼎黄耳金鉉利貞注居中以柔能以通理納乎剛正故曰黄耳金鉉利貞也耳黄則能納剛正以自舉也象曰鼎黄耳中以為實也注以中為實所受不妄也音義(鉉𤣥典反徐又古𤣥反又胡宴反一/音古螢反馬云鉉扛鼎而舉之也)疏("
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九鼎玉鉉大吉无不利注處鼎之終鼎道之成也居",
+      "start_char": 3062,
+      "end_char": 3362,
+      "char_count": 300,
+      "line_count": 41,
+      "preview": "上九鼎玉鉉大吉无不利注處鼎之終鼎道之成也居鼎之成體剛履柔用勁施鉉以斯處上髙不誡亢得夫剛柔之節能舉其任者也應不在一則靡所不舉故曰大吉无不利也象曰玉鉉在上剛柔節也音義(勁古/政反)疏(正義曰鼎玉鉉"
+    }
+  ]
+}

@@ -1,0 +1,1138 @@
+# 林义正《易经》解读内容索引
+
+## 索引范围
+- 文本文件: 148
+- JSON/manifest 文件: 101
+- 有效视频证据帧: 594
+- 模型精选关键帧: 166
+
+## 文本层
+- `analysis/lesson_notes/p01_audio.md` (1034 chars)
+  - # 《易經》成書史（一）
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `analysis/lesson_notes/p02_audio.md` (990 chars)
+  - # 《易經》成書史（二）
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `analysis/lesson_notes/p03_audio.md` (994 chars)
+  - # 《易經》成書史（三）
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `analysis/lesson_notes/p04_audio.md` (857 chars)
+  - # 《易經》的結構與術語
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `analysis/lesson_notes/p05_audio.md` (959 chars)
+  - # 易經的筮占（一）
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `analysis/lesson_notes/p06_audio.md` (924 chars)
+  - # 易經的筮占（二）
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `analysis/lesson_notes/p07_audio.md` (840 chars)
+  - # 易經的筮占（三）
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `analysis/lesson_notes/p08_audio.md` (1020 chars)
+  - # 《易經》的詮釋（一）
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `analysis/lesson_notes/p09_audio.md` (1061 chars)
+  - # 《易經》的詮釋（二）
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `analysis/lesson_notes/p10_audio.md` (1120 chars)
+  - # 《易經》的詮釋（三）
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `analysis/lesson_notes/p11_audio.md` (996 chars)
+  - # 乾坤卦解（一）
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `analysis/lesson_notes/p12_audio.md` (977 chars)
+  - # 乾坤卦解（二）
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `analysis/lesson_notes/p13_audio.md` (939 chars)
+  - # 乾坤卦解（三）
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `analysis/lesson_notes/p14_audio.md` (1002 chars)
+  - # 綜述《易經》要義
+  - ## 讲次定位
+  - ## 关键词
+  - ## 代表性摘录
+  - ## 与周易原典卡片的连接
+- `deep_distillation/linyizheng_deep_distillation.md` (9797 chars)
+  - # 林義正《易經》解讀：深度蒸馏
+  - ## 数据状态
+  - ## 模块图谱
+  - ### 成书史
+  - ### 结构与术语
+- `visual_analysis/p04_frames_01.md` (1539 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 文本结构与组成 (frame_0002, frame_0003)
+  - ### 2. 十翼（易传）结构 (frame_0004)
+  - ### 3. 学术背景与义理辨析 (frame_0005, frame_0006)
+- `visual_analysis/p04_frames_02.md` (2095 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 卦爻基本结构（画面中左侧）
+  - ### 2. 认识论/推演逻辑图（画面右侧）
+  - ### 3. 其他零散板书（Frame 0014以后）
+- `visual_analysis/p04_frames_03.md` (1959 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 卦爻结构与位序逻辑（画面左侧）
+  - ### 2. “事-理-象”认知模型（画面右侧）
+  - ### 3. 哲学范畴与存在论（frame_0022-0024 新增板书）
+- `visual_analysis/p04_frames_04.md` (1834 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 符号学与名实逻辑（左侧区域）
+  - ### 2. 存在论与情意（中央及上方区域）
+  - ### 3. 具体卦象与人生处境（右下方区域）
+- `visual_analysis/p04_frames_05.md` (1379 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 文字术语
+  - ### 2. 图形与卦爻结构
+  - ## 关键帧清单
+- `visual_analysis/p04_frames_06.md` (1427 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 卦爻结构与图形识别
+  - ### 2. 术语与哲学范畴（左侧板书）
+  - ## 关键帧清单
+- `visual_analysis/p04_visual_analysis.md` (10389 chars)
+  - # p04 视觉抽帧分析
+  - ## p04_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 文本结构与组成 (frame_0002, frame_0003)
+- `visual_analysis/p11_frames_01.md` (1554 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 核心术语与逻辑结构（见 frame_0007, 0008）
+  - ### 2. 哲学与经传连接（见 frame_0008）
+  - ## 关键帧清单
+- `visual_analysis/p11_frames_02.md` (1522 chars)
+  - ## 1. 画面概览
+  - ## 2. 板书/画面内容提取
+  - ### 文字与术语识别
+  - ### 图形与箭头逻辑
+  - ## 3. 关键帧清单
+- `visual_analysis/p11_frames_03.md` (1598 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 左侧：宇宙与生命本源（本体论）
+  - ### 2. 中间：功夫论与时间维度
+  - ### 3. 右侧：文化与经传结构（44:00后新增）
+- `visual_analysis/p11_frames_04.md` (2407 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与《周易》体系的连接
+  - ## 与音频转录互补的信息
+- `visual_analysis/p11_frames_05.md` (1692 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 核心图形与符号
+  - ### 2. 关键术语与逻辑关系
+  - ## 关键帧清单
+- `visual_analysis/p11_frames_06.md` (1501 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 文字与术语
+  - ### 2. 图形与箭头关系
+  - ## 关键帧清单
+- `visual_analysis/p11_visual_analysis.md` (10419 chars)
+  - # p11 视觉抽帧分析
+  - ## p11_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 核心术语与逻辑结构（见 frame_0007, 0008）
+- `visual_analysis/video_visual_distillation_summary.md` (1576 chars)
+  - # 林義正《易經》解讀：视频画面蒸馏摘要
+  - ## P04：结构与术语
+  - ### 核心画面内容
+  - ### 重点证据帧
+  - ### 对文本转录的补充
+- `visual_analysis_filtered/p01_filtered_frames_01.md` (1657 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p01_filtered_frames_02.md` (1785 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 卦爻结构与图形符号（左侧板书重点）
+  - ### 2. 核心术语与文字（中右侧板书重点）
+  - ## 关键帧清单
+- `visual_analysis_filtered/p01_filtered_frames_03.md` (2234 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 左侧黑板内容（主讲卦爻结构）
+  - ### 2. 中/右侧黑板内容（主讲筮占演变）
+  - ## 关键帧清单
+- `visual_analysis_filtered/p01_filtered_frames_04.md` (1857 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p01_filtered_visual_analysis.md` (7679 chars)
+  - # p01_filtered 视觉抽帧分析
+  - ## p01_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+- `visual_analysis_filtered/p02_filtered_frames_01.md` (2645 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 阴阳与基础符号体系 (Frame 0002)
+  - ### 2. 八卦的生成与爻位逻辑 (Frame 0003, 0004)
+  - ### 3. 六十四卦的推演 (Frame 0005, 0006)
+- `visual_analysis_filtered/p02_filtered_frames_02.md` (2270 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 概念与字源解析 (Frame 09-11, 19)
+  - ### 2. 八卦生成的数理逻辑 (Frame 09, 10, 14, 15)
+  - ### 3. 洛书九宫与后天八卦图 (Frame 14, 15)
+- `visual_analysis_filtered/p02_filtered_frames_03.md` (2159 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p02_filtered_frames_04.md` (2247 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与《周易》音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p02_filtered_frames_05.md` (1686 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p02_filtered_visual_analysis.md` (11184 chars)
+  - # p02_filtered 视觉抽帧分析
+  - ## p02_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 阴阳与基础符号体系 (Frame 0002)
+- `visual_analysis_filtered/p03_filtered_frames_01.md` (1993 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 与《周易》体系的连接
+- `visual_analysis_filtered/p03_filtered_frames_02.md` (2255 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p03_filtered_frames_03.md` (2295 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 宇宙论与三才结构（帧 0017 - 0020）
+  - ### 2. “易”之字源与天象（帧 0021 - 0022）
+  - ### 3. 循环机制与气化宇宙（帧 0023 - 0024）
+- `visual_analysis_filtered/p03_filtered_frames_04.md` (2286 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 《周易》的二元结构（图文映射）
+  - ### 2. 卦爻结构与生成关系
+  - ### 3. 哲学概念与动态流转
+- `visual_analysis_filtered/p03_filtered_frames_05.md` (2458 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 《易经》架构图（重点见 frame_0033）
+  - ### 2. 观象与多维视角（重点见 frame_0036, 0037左侧）
+  - ### 3. 筮占之数与卦爻结构（重点见 frame_0037, 0039）
+- `visual_analysis_filtered/p03_filtered_frames_06.md` (2044 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 卦爻结构与重卦构成（主要见于左侧及中左侧，Frame 41-43）
+  - ### 2. 天地乾坤与占筮指代（中左侧，Frame 44-48）
+  - ### 3. 大衍之数与变爻法则（右侧及上方，Frame 44-48）
+- `visual_analysis_filtered/p03_filtered_frames_07.md` (2011 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p03_filtered_frames_08.md` (1524 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p03_filtered_visual_analysis.md` (17136 chars)
+  - # p03_filtered 视觉抽帧分析
+  - ## p03_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+- `visual_analysis_filtered/p04_filtered_frames_01.md` (2205 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 《周易》的历史源流与基本结构 (主要见于 Frame 0006)
+  - ### 2. “经”的内容要素：符号与文字 (主要见于 Frame 0003, 0004)
+  - ### 3. “传”的内容要素：孔门易传 / 十翼 (主要见于 Frame 0004)
+- `visual_analysis_filtered/p04_filtered_frames_02.md` (2586 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 卦爻结构与形上形下映射 (Frame 0013 - 0014)
+  - ### 2. 《易经》的认识论与存在论架构 (Frame 0022 - 0027)
+  - ## 关键帧清单
+- `visual_analysis_filtered/p04_filtered_frames_03.md` (2276 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p04_filtered_frames_04.md` (2149 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p04_filtered_visual_analysis.md` (9362 chars)
+  - # p04_filtered 视觉抽帧分析
+  - ## p04_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 《周易》的历史源流与基本结构 (主要见于 Frame 0006)
+- `visual_analysis_filtered/p05_filtered_frames_01.md` (2213 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 中左侧板书：洛书与后天八卦（图 0001, 0004, 0007）
+  - ### 2. 右侧板书：干支与周期（图 0002, 0003）
+  - ### 3. 最左侧板书：空间圆图与易理哲学（图 0005, 0006, 0008）
+- `visual_analysis_filtered/p05_filtered_frames_02.md` (1911 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p05_filtered_frames_03.md` (2010 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 卦爻结构与时位关系（图 0017 - 0018，右中侧黑板）
+  - ### 2. 伦理哲学与多变量映射（图 0019 - 0023，左侧黑板）
+  - ### 3. 五行方位九宫图（图 0024，中央黑板）
+- `visual_analysis_filtered/p05_filtered_frames_04.md` (2070 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 图形与结构模型（集中于画面右侧，帧 0025-0026、0031）
+  - ### 2. 核心文本与箭头关系（集中于画面左侧，帧 0027-0030）
+  - ### 3. 动态补充（帧 0032）
+- `visual_analysis_filtered/p05_filtered_frames_05.md` (2314 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 核心哲学文本（老子《道德经》引用）
+  - ### 2. 概念关系与行为动态
+  - ### 3. 图形、卦爻结构与数理推导
+- `visual_analysis_filtered/p05_filtered_frames_06.md` (2323 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 与《周易》核心概念的连接
+- `visual_analysis_filtered/p05_filtered_visual_analysis.md` (13049 chars)
+  - # p05_filtered 视觉抽帧分析
+  - ## p05_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 中左侧板书：洛书与后天八卦（图 0001, 0004, 0007）
+- `visual_analysis_filtered/p06_filtered_frames_01.md` (1270 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p06_filtered_frames_02.md` (2087 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 卦爻符号与阴阳数值映射（图 0010, 0011, 0013, 0015）
+  - ### 2. 大衍筮法演示与图解（图 0012, 0014）
+  - ### 3. 《易经》哲学架构总结（图 0016）
+- `visual_analysis_filtered/p06_filtered_frames_03.md` (2331 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与《周易》体系的连接
+  - ## 与音频转录互补的信息
+- `visual_analysis_filtered/p06_filtered_frames_04.md` (2598 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 易数与八卦体系 (frame_0025 - frame_0026)
+  - ### 2. 筮占推演与成卦过程 (frame_0027 - frame_0030)
+  - ### 3. 卦象识别与排盘解析 (frame_0031 - frame_0032)
+- `visual_analysis_filtered/p06_filtered_frames_05.md` (1862 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 卦爻结构与数字推演（大衍之数筮法）
+  - ### 2. 概念术语与逻辑箭头（易理与哲学推演）
+  - ## 关键帧清单
+- `visual_analysis_filtered/p06_filtered_frames_06.md` (2005 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p06_filtered_visual_analysis.md` (12361 chars)
+  - # p06_filtered 视觉抽帧分析
+  - ## p06_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+- `visual_analysis_filtered/p07_filtered_frames_01.md` (2455 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 与《周易》知识体系的连接（评估要求4）
+- `visual_analysis_filtered/p07_filtered_frames_02.md` (2233 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 核心形而上学与伦理架构图（Frame 0013 - 0016, 0019）
+  - ### 2. 经典文献脉络（Frame 0017 - 0019）
+  - ## 关键帧清单
+- `visual_analysis_filtered/p07_filtered_frames_03.md` (2204 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p07_filtered_frames_04.md` (2381 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与《周易》经传结构及核心概念的连接
+  - ## 与音频转录互补的信息
+- `visual_analysis_filtered/p07_filtered_frames_05.md` (1658 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p07_filtered_visual_analysis.md` (11108 chars)
+  - # p07_filtered 视觉抽帧分析
+  - ## p07_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+- `visual_analysis_filtered/p08_filtered_frames_01.md` (2492 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 与《周易》核心主题的连接
+- `visual_analysis_filtered/p08_filtered_frames_02.md` (2259 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与《周易》64卦卡片、经传结构、筮占、乾坤卦解的连接
+  - ## 待人工校订
+- `visual_analysis_filtered/p08_filtered_frames_03.md` (1893 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 卦爻结构与《易经》术语
+  - ### 2. 哲学与本体论概念（中英对照）
+  - ### 3. 形式逻辑符号与图示
+- `visual_analysis_filtered/p08_filtered_frames_04.md` (1851 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p08_filtered_frames_05.md` (2030 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与《周易》核心知识体系的连接
+  - ## 待人工校订
+- `visual_analysis_filtered/p08_filtered_frames_06.md` (1845 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p08_filtered_visual_analysis.md` (12578 chars)
+  - # p08_filtered 视觉抽帧分析
+  - ## p08_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+- `visual_analysis_filtered/p09_filtered_frames_01.md` (2213 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 与《周易》核心元素的连接
+- `visual_analysis_filtered/p09_filtered_frames_02.md` (2329 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 阶段一：道德哲学与《乾》卦精神 (Frame 0012 - 0015)
+  - ### 阶段二：《易经》文本的演变与儒家重构 (Frame 0016 - 0019)
+  - ## 关键帧清单
+- `visual_analysis_filtered/p09_filtered_frames_03.md` (2054 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p09_filtered_frames_04.md` (2237 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p09_filtered_frames_05.md` (2621 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 与《周易》核心模块的连接
+- `visual_analysis_filtered/p09_filtered_frames_06.md` (2081 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p09_filtered_visual_analysis.md` (13743 chars)
+  - # p09_filtered 视觉抽帧分析
+  - ## p09_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+- `visual_analysis_filtered/p10_filtered_frames_01.md` (2453 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p10_filtered_frames_02.md` (2522 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 筮占逻辑与符号生成（对应“筮占”与“64卦”生成）
+  - ### 2. 文本与符号的结构对应（对应“经传结构”）
+  - ### 3. 具体卦例解析（对应“乾坤卦解”）
+- `visual_analysis_filtered/p10_filtered_frames_03.md` (2072 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p10_filtered_frames_04.md` (2072 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与《周易》知识体系的连接
+  - ## 待人工校订
+- `visual_analysis_filtered/p10_filtered_frames_05.md` (2070 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p10_filtered_frames_06.md` (1841 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p10_filtered_visual_analysis.md` (13238 chars)
+  - # p10_filtered 视觉抽帧分析
+  - ## p10_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+- `visual_analysis_filtered/p11_filtered_frames_01.md` (2068 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与《周易》核心概念的连接
+  - ## 与音频转录互补的信息
+- `visual_analysis_filtered/p11_filtered_frames_02.md` (2212 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 核心心性论轴心（画面中央）
+  - ### 2. 哲学视角的二元对立（画面中上及右侧）
+  - ### 3. 《易经》卦爻结构与宇宙观（画面左侧）
+- `visual_analysis_filtered/p11_filtered_frames_03.md` (2451 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 与《周易》体系的连接
+- `visual_analysis_filtered/p11_filtered_frames_04.md` (1996 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p11_filtered_frames_05.md` (2406 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p11_filtered_frames_06.md` (2069 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p11_filtered_visual_analysis.md` (13410 chars)
+  - # p11_filtered 视觉抽帧分析
+  - ## p11_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+- `visual_analysis_filtered/p12_filtered_frames_01.md` (2158 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 与《周易》相关主题的连接
+- `visual_analysis_filtered/p12_filtered_frames_02.md` (2125 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p12_filtered_frames_03.md` (2500 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与《周易》体系的连接（重要分析）
+  - ## 与音频转录互补的信息
+- `visual_analysis_filtered/p12_filtered_frames_04.md` (2118 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p12_filtered_frames_05.md` (1882 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p12_filtered_frames_06.md` (2065 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p12_filtered_visual_analysis.md` (13056 chars)
+  - # p12_filtered 视觉抽帧分析
+  - ## p12_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+- `visual_analysis_filtered/p13_filtered_frames_01.md` (1006 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p13_filtered_frames_02.md` (2183 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 认识论与哲学对比 (Frame 0013 - 0014)
+  - ### 2. 卦爻结构与核心术语 (Frame 0015 - 0019)
+  - ### 3. 实践行动指南 (Frame 0020 - 0021)
+- `visual_analysis_filtered/p13_filtered_frames_03.md` (2104 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与《周易》相关概念的连接
+  - ## 与音频转录互补的信息
+- `visual_analysis_filtered/p13_filtered_frames_04.md` (2329 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ### 1. 《易》与乾坤卦解（黑板左侧）
+  - ### 2. 核心易理：时、位、中（黑板中区）
+  - ### 3. 《易》与《春秋》的跨经本对比（黑板右区）
+- `visual_analysis_filtered/p13_filtered_frames_05.md` (2058 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p13_filtered_visual_analysis.md` (9857 chars)
+  - # p13_filtered 视觉抽帧分析
+  - ## p13_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+- `visual_analysis_filtered/p14_filtered_frames_01.md` (876 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p14_filtered_frames_02.md` (2623 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 与《周易》经传体系的连接
+- `visual_analysis_filtered/p14_filtered_frames_03.md` (2057 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p14_filtered_frames_04.md` (2498 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与音频转录互补的信息
+  - ## 待人工校订
+- `visual_analysis_filtered/p14_filtered_frames_05.md` (1908 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与《周易》核心主题的连接
+  - ## 与音频转录互补的信息
+- `visual_analysis_filtered/p14_filtered_frames_06.md` (2323 chars)
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+  - ## 与《周易》核心模块的连接
+  - ## 与音频转录互补的信息
+- `visual_analysis_filtered/p14_filtered_visual_analysis.md` (12493 chars)
+  - # p14_filtered 视觉抽帧分析
+  - ## p14_filtered_frames_01.md
+  - ## 画面概览
+  - ## 板书/画面内容提取
+  - ## 关键帧清单
+- `visual_analysis_filtered/video_visual_distillation_summary_filtered.md` (4215 chars)
+  - # 林义正《易经》解读过滤帧视觉蒸馏总览
+  - ## 来源边界
+  - ## 全量进度
+  - ## 分讲索引
+  - ### p01 《易經》成書史 (一)
+- `visual_frame_manifests/p01_frame_filter_summary.md` (1440 chars)
+  - # p01 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `visual_frame_manifests/p02_frame_filter_summary.md` (1442 chars)
+  - # p02 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `visual_frame_manifests/p03_frame_filter_summary.md` (2709 chars)
+  - # p03 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `visual_frame_manifests/p04_frame_filter_summary.md` (1625 chars)
+  - # p04 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `visual_frame_manifests/p05_frame_filter_summary.md` (1590 chars)
+  - # p05 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `visual_frame_manifests/p06_frame_filter_summary.md` (1435 chars)
+  - # p06 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `visual_frame_manifests/p07_frame_filter_summary.md` (1462 chars)
+  - # p07 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `visual_frame_manifests/p08_frame_filter_summary.md` (1641 chars)
+  - # p08 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `visual_frame_manifests/p09_frame_filter_summary.md` (1619 chars)
+  - # p09 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `visual_frame_manifests/p10_frame_filter_summary.md` (1590 chars)
+  - # p10 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `visual_frame_manifests/p11_frame_filter_summary.md` (1650 chars)
+  - # p11 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `visual_frame_manifests/p12_frame_filter_summary.md` (1579 chars)
+  - # p12 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `visual_frame_manifests/p13_frame_filter_summary.md` (1905 chars)
+  - # p13 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `visual_frame_manifests/p14_frame_filter_summary.md` (1650 chars)
+  - # p14 视频抽帧过滤摘要
+  - ## 保留帧
+  - ## 剔除帧
+- `keyframe_selection/model_keyframe_summary.md` (16175 chars)
+  - # 林义正《易经》解读模型精选关键帧总览
+  - ## 方法
+  - ## 总量
+  - ## 分讲关键帧
+  - ### p01 《易經》成書史 (一)
+- `index/content_index.md` (78100 chars)
+  - # 林义正《易经》解读内容索引
+  - ## 索引范围
+  - ## 文本层
+  - ## 视频证据帧
+  - ## 模型精选关键帧
+- `index/distillation_quality_audit.md` (777 chars)
+  - # 林义正《易经》解读蒸馏质量审计
+  - ## 已完成层
+  - ## 深度状态
+  - ## 仍需补强
+  - ## 使用建议
+- `index/evidence_path_guide.md` (5655 chars)
+  - # 林义正《易经》解读证据路径指南
+  - ## 使用顺序
+  - ## 路径约定
+  - ## 分讲证据入口
+  - ### p01 《易經》成書史 (一)
+- `course_digest.md` (4209 chars)
+  - # 林義正《易經》解讀：抽取式课程笔记
+  - ## lesson-001 《易經》成書史（一）
+  - ## lesson-002 《易經》成書史（二）
+  - ## lesson-003 《易經》成書史（三）
+  - ## lesson-004 《易經》的結構與術語
+- `course_distillation_2026-06-09.md` (3597 chars)
+  - # lin-yizheng-yijing-jiedu — 课程蒸馏笔记
+  - # 《林义正·易经解读》课程蒸馏笔记
+  - ## 一、课程概览
+  - ## 二、课程体系图
+  - ### 1. 核心模块划分
+- `course_distillation_linyizheng_extractive.md` (4209 chars)
+  - # 林義正《易經》解讀：抽取式课程笔记
+  - ## lesson-001 《易經》成書史（一）
+  - ## lesson-002 《易經》成書史（二）
+  - ## lesson-003 《易經》成書史（三）
+  - ## lesson-004 《易經》的結構與術語
+- `course_distillation_seed.md` (1489 chars)
+  - # 《易經》解讀：课程蒸馏种子稿
+  - ## 一、课程概览
+  - ## 二、课程主线
+  - ## 三、讲次索引
+  - ## 四、关键概念
+- `full_transcript.md` (17762 chars)
+  - # lin-yizheng-yijing-jiedu — 完整转录
+  - # p01_audio
+- `documents/material_download_attempts.md` (928 chars)
+  - # 官方讲义材料下载尝试记录
+  - ## 课程
+  - ## 已尝试路径
+  - ## 当前结论
+
+## 视频证据帧
+
+## 模型精选关键帧
+- p01 25:00 `keyframes_model_selected/p01/frame_0026.jpg` 乾卦 六爻 爻题 板书首次清晰展示乾卦六爻的结构与爻题（如初九等）
+- p01 34:00 `keyframes_model_selected/p01/frame_0035.jpg` 乾卦 初九 上九 爻位 完整且清晰地呈现乾卦六个爻的名称排列，无讲者遮挡
+- p01 42:00 `keyframes_model_selected/p01/frame_0043.jpg` 三才 天 人 地 讲者配合手势，明确标示出“天、人、地”三才结构与六爻的对应关系
+- p01 47:00 `keyframes_model_selected/p01/frame_0048.jpg` 卦解 板书完整 本阶段板书内容最丰富的画面，右侧补充了额外的卦解分析文字
+- p01 52:00 `keyframes_model_selected/p01/frame_0053.jpg` 两仪 四象 推演 板书右侧展示两仪生四象的推演过程
+- p01 57:00 `keyframes_model_selected/p01/frame_0058.jpg` 卦画 六爻 爻位 讲者在左侧板书六爻卦画并进行结构分组
+- p01 62:00 `keyframes_model_selected/p01/frame_0063.jpg` 册 文本载体 板书新增“册”字，开始讲解《易经》的文本载体
+- p01 64:00 `keyframes_model_selected/p01/frame_0065.jpg` 竹简 册 象形 讲者绘制多条竖线代表竹简（册）的形象
+- p01 68:00 `keyframes_model_selected/p01/frame_0069.jpg` 卷 帛书 简帛 板书增加“卷”字，对比竹简与帛书等不同载体形态
+- p01 72:00 `keyframes_model_selected/p01/frame_0073.jpg` 竹简 卷轴 书籍形态 黑板呈现完整的“册”与“卷”展开状态的示意图形
+- p02 13:00 `keyframes_model_selected/p02/frame_0014.jpg` 阴阳 三才 八卦演化 板书展示阴阳爻、三才及八卦生成的演化过程
+- p02 19:00 `keyframes_model_selected/p02/frame_0020.jpg` 八卦 取象歌 卦画 PPT展示八卦卦名及对应的卦画特征取象歌
+- p02 20:00 `keyframes_model_selected/p02/frame_0021.jpg` 分宫 卦象次序 PPT展示京房易传的分宫卦象次序
+- p02 22:00 `keyframes_model_selected/p02/frame_0023.jpg` 先天八卦 后天八卦 方位图 PPT展示先天八卦与后天八卦的方位对比
+- p02 27:00 `keyframes_model_selected/p02/frame_0028.jpg` 六爻 爻位 初上 板书详细讲解一卦六爻的结构及自下而上的爻位名称
+- p02 35:00 `keyframes_model_selected/p02/frame_0036.jpg` 上下经 卦名 次序歌 PPT展示易经上下经六十四卦的次序歌诀
+- p02 41:00 `keyframes_model_selected/p02/frame_0042.jpg` 八卦 自然物象 板书列出八卦及其对应的天地风雷水火山泽自然物象
+- p02 42:00 `keyframes_model_selected/p02/frame_0043.jpg` 三代思想 PPT展示三代思想演变简述
+- p02 48:00 `keyframes_model_selected/p02/frame_0049.jpg` 神 理 天道 人事 展示完整的黑板板书，包含神、理、气、先后本末、天道人事等易学哲学核心概念的框架。
+- p02 74:00 `keyframes_model_selected/p02/frame_0075.jpg` 易经 系辞传 生生之谓易 切换至PPT讲义，引用《系辞传》明确解释《易经》的性质，是重要的文本证据。
+- p02 77:00 `keyframes_model_selected/p02/frame_0078.jpg` 胡适 讲者在黑板上补充新的关键人物“胡适”，提示新的学术观点或背景引入。
+- p03 10:00 `keyframes_model_selected/p03/frame_0011.jpg` 天地大德 人 完整展示“天地大德”与“人”关系的初期板书。
+- p03 22:00 `keyframes_model_selected/p03/frame_0023.jpg` 阴阳不测 神 黑板右侧新增“阴阳不测”相关经传内容板书。
+- p03 38:00 `keyframes_model_selected/p03/frame_0039.jpg` 三才 天地人 清晰呈现“天”、“地”、“人”三才互动关系的架构图。
+- p03 40:00 `keyframes_model_selected/p03/frame_0041.jpg` 易 日月 板书在三才图旁补充了“易”与“日月”的关系解析。
+- p03 46:00 `keyframes_model_selected/p03/frame_0047.jpg` 治乱 一 开始新的板书节点，写下“治”、“一”、“乱”等概念。
+- p03 56:00 `keyframes_model_selected/p03/frame_0057.jpg` 卦 画 板书开始讲解卦与画的基本概念
+- p03 62:00 `keyframes_model_selected/p03/frame_0063.jpg` 上下卦 内外卦 板书明确标示出六十四卦的上下卦（内外卦）结构
+- p03 68:00 `keyframes_model_selected/p03/frame_0069.jpg` 卦象关系 图解 板书绘制图解以说明卦象之间的推演或关联结构
+- p03 77:00 `keyframes_model_selected/p03/frame_0078.jpg` 爻位 六爻 板书在一卦旁边完整标示出从下到上的六个爻位
+- p03 83:00 `keyframes_model_selected/p03/frame_0084.jpg` 阴爻 爻名 板书详细列出了阴爻在各爻位的命名规则（如初六、六二等）
+- p03 94:00 `keyframes_model_selected/p03/frame_0095.jpg` 筮占之数 七八九六 老少阴阳 板书完整总结了筮占中的七、八、九、六之数及其对应的老少阴阳属性
+- p03 115:00 `keyframes_model_selected/p03/frame_0116.jpg` 泥象固者 推易 板书出现“泥象固者”、“推易”等易学相关概念，画面清晰无遮挡。
+- p03 127:00 `keyframes_model_selected/p03/frame_0128.jpg` 筮数 乾卦 卦画 板书新增“筮数”字样及六爻卦（乾卦）图形，讲者正指点讲解卦画。
+- p03 138:00 `keyframes_model_selected/p03/frame_0139.jpg` 理气象数 太极图形 死活 板书大幅扩充，绘制了包含阴阳概念的图形，并列出“理气象数”、“死活”等重要范畴。
+- p03 143:00 `keyframes_model_selected/p03/frame_0144.jpg` 体用 虚实 概念关系图 原板书被擦除，演进为全新的概念推演关系图，包含“体”、“用”、“虚”、“实”等核心哲学概念。
+- p03 144:00 `keyframes_model_selected/p03/frame_0145.jpg` 太极 阴阳 三才 理 气 象 展示了黑板上关于太极、阴阳、三才等易经概念的图形和板书。
+- p04 05:00 `keyframes_model_selected/p04/frame_0006.jpg` 经传结构 十翼 上下篇 板书初步呈现《易经》经传结构与“十翼”概念
+- p04 13:00 `keyframes_model_selected/p04/frame_0014.jpg` 十翼篇目 彖 象 繫辭 完整列出“十翼”的具体构成（彖、象、繫辭等）
+- p04 23:00 `keyframes_model_selected/p04/frame_0024.jpg` 六爻 三才 天人地 板书画出六爻，并标示对应的“三才”（天、人、地）位置
+- p04 35:00 `keyframes_model_selected/p04/frame_0036.jpg` 三才 卦理 理 事 在“三才”图式基础上增加“理”、“事”等进一步的卦理分析
+- p04 47:00 `keyframes_model_selected/p04/frame_0048.jpg` 鬼神 陰陽 變化 开始新的板书主题，涉及“鬼神”、“陰陽”、“變化”等概念
+- p04 63:00 `keyframes_model_selected/p04/frame_0064.jpg` 卦画 六爻 板书首次出现完整的六爻卦画，作为讲解基础图形
+- p04 69:00 `keyframes_model_selected/p04/frame_0070.jpg` 爻位 初 上 板书新增卦爻位置标注，出现“初”、“上”等爻位专有名词
+- p04 76:00 `keyframes_model_selected/p04/frame_0077.jpg` 变卦 动爻 变化 板书新增变卦相关概念，出现“变”字及指示线条，讲解爻变
+- p04 80:00 `keyframes_model_selected/p04/frame_0081.jpg` 正反卦 综卦 卦象关系 板书新增“正”、“反”等字样，引入卦象之间正反关系的概念
+- p04 82:00 `keyframes_model_selected/p04/frame_0083.jpg` 卦象结构 上下卦 内外卦 板书新增对卦画结构的线条标注，用于区分和讲解上下卦（内外卦）
+- p05 00:00 `keyframes_model_selected/p05/frame_0001.jpg` 成数 坤 震坎艮 展示初始关于易卦成数规律的详细文字板书
+- p05 14:00 `keyframes_model_selected/p05/frame_0015.jpg` 五行 方位图 图解 黑板中间新增完整的五行与方位对应图解
+- p05 24:00 `keyframes_model_selected/p05/frame_0025.jpg` 和 同 新概念 黑板中右侧开始引入“和”、“同”等新的概念板书
+- p05 31:00 `keyframes_model_selected/p05/frame_0032.jpg` 和同 独 概念框架 关于“和”、“同”、“独”的核心概念板书框架书写完整
+- p05 36:00 `keyframes_model_selected/p05/frame_0037.jpg` 长文本 经传 解释 黑板右侧开始大面积书写长段的解释性经传文本
+- p05 41:00 `keyframes_model_selected/p05/frame_0042.jpg` 圈注 重点分析 完整文本 长文本板书完成，且讲者对关键语句进行了圈画标记
+- p05 46:00 `keyframes_model_selected/p05/frame_0047.jpg` 综合板书 连线 关系标记 展现本节课最终包含丰富连线关系与标记的全局完整板书
+- p05 55:00 `keyframes_model_selected/p05/frame_0056.jpg` 文字板书 文本讲解 讲者指示黑板中部大段文字板书，展示当前讲解的核心文本
+- p05 65:00 `keyframes_model_selected/p05/frame_0066.jpg` 文字板书 右侧内容 讲者移至黑板最右侧指示特定板书内容，展示黑板不同区域的布局
+- p05 72:00 `keyframes_model_selected/p05/frame_0073.jpg` 八卦生成 数学公式 阴阳 黑板左侧出现清晰的“2^3=8”数学公式，用以解释八卦的生成原理，为关键知识点
+- p05 78:00 `keyframes_model_selected/p05/frame_0079.jpg` 逻辑推演 发展变化 图示 讲者指示黑板左侧的“A→B→C”逻辑推演链条图示，解释事物的发展变化规律
+- p05 89:00 `keyframes_model_selected/p05/frame_0090.jpg` 圆形图示 概念讲解 讲者指示黑板右侧的一个圆形图示，用于辅助讲解特定的循环或整体概念
+- p06 20:00 `keyframes_model_selected/p06/frame_0021.jpg` 四象 老阴 老阳 少阳 少阴 完整展示“老阴、少阳、少阴、老阳”四象及其对应符号的初始板书
+- p06 26:00 `keyframes_model_selected/p06/frame_0027.jpg` 占筮数字 六七八九 爻变 在四象基础上补充了筮占对应的数字（6、7、8、9）及变爻规则
+- p06 27:00 `keyframes_model_selected/p06/frame_0028.jpg` 爻变图表 数字规律 展示了与阴阳爻变化及数字规律相关的阶梯状图表
+- p06 33:00 `keyframes_model_selected/p06/frame_0034.jpg` 理象数占 易学框架 完整绘制了易学核心的“理、象、数、占”四维度三角框架图
+- p06 41:00 `keyframes_model_selected/p06/frame_0042.jpg` 太极 形而上 形而下 道器 详细呈现了包含“道”、“太极”、“气”、“形”、“器”等概念的宇宙生成论板书
+- p06 47:00 `keyframes_model_selected/p06/frame_0048.jpg` 大衍之数 筮占流程 开始书写并讲解筮法中关键的“大衍之数”概念
+- p06 49:00 `keyframes_model_selected/p06/frame_0050.jpg` 八卦 板书列出八卦的名称（乾、坤、震、巽、坎、离、艮、兑）。
+- p06 52:00 `keyframes_model_selected/p06/frame_0053.jpg` 卦画 筮数 板书画出六爻卦画，并在一旁标出6、7、8、9四个筮占数字。
+- p06 59:00 `keyframes_model_selected/p06/frame_0060.jpg` 本卦 之卦 变爻 板书详细展示由“本卦”通过变爻（9变8）推演至“之卦”的过程。
+- p06 63:00 `keyframes_model_selected/p06/frame_0064.jpg` 本卦 之卦 变爻 进一步完善了本卦与之卦的图示，增加了另一爻的变动（6变7）。
+- p06 71:00 `keyframes_model_selected/p06/frame_0072.jpg` 卦德 健 顺 板书中新增了“健”、“顺”等用于描述卦德的重要概念。
+- p06 78:00 `keyframes_model_selected/p06/frame_0079.jpg` 爻位 时 位 中 正 应 板书开始在卦画旁标注“时”、“位”、“中”、“正”、“应”等核心的爻位分析术语。
+- p06 83:00 `keyframes_model_selected/p06/frame_0084.jpg` 爻位 乘承比应 讲者未遮挡，完整展示了包含本卦、之卦、筮数以及详细爻位关系（乘、承、比、应）的综合性板书。
+- p07 17:00 `keyframes_model_selected/p07/frame_0018.jpg` 本體世界 現象世界 二元图式 板书清晰展现出“本體世界”与“現象世界”的核心二元对立及居间图式。
+- p07 26:00 `keyframes_model_selected/p07/frame_0027.jpg` 河图 宇宙图式 左侧板书补充了“河图”等概念，整体宇宙图式更加复杂且完整。
+- p07 34:00 `keyframes_model_selected/p07/frame_0035.jpg` 大学 中庸 易传 讲者在黑板右侧新增并列出了儒家核心经典《大学》、《中庸》、《易传》。
+- p07 37:00 `keyframes_model_selected/p07/frame_0038.jpg` 哲学架构 完整板书 第一阶段板书内容达到最饱满状态，呈现了连接多个核心概念的完整哲学架构图。
+- p07 42:00 `keyframes_model_selected/p07/frame_0043.jpg` 理 性 命 清空黑板后开启新篇章，板书出现包含“理”、“性”、“命”概念的全新关系图式。
+- p07 46:00 `keyframes_model_selected/p07/frame_0047.jpg` 概念连线 逻辑关系 关于“理、性、命”的图式进一步完善，清晰展示了各概念之间的逻辑连线与层级关系。
+- p07 55:00 `keyframes_model_selected/p07/frame_0056.jpg` 阴阳 道 概念关联图 板书逐渐丰富，讲者指点说明“道”、“阴阳”等核心概念的复杂关联图示
+- p07 71:00 `keyframes_model_selected/p07/frame_0072.jpg` 概念演化 完整板书 呈现擦除前最完整、密集的易学概念演化板书全貌
+- p07 75:00 `keyframes_model_selected/p07/frame_0076.jpg` 结构图示 新板书 黑板被大面积擦除，开始绘制全新的三角结构图示，教学内容发生重大转换
+- p08 03:00 `keyframes_model_selected/p08/frame_0004.jpg` 现象 本体 Reality 板书初步呈现“现象”与“本体”的哲学框架图示
+- p08 09:00 `keyframes_model_selected/p08/frame_0010.jpg` beings Being 上帝 板书图示补充完整，增加了“beings”、“Being”与“上帝”等概念节点
+- p08 27:00 `keyframes_model_selected/p08/frame_0028.jpg` 逻辑方阵 A 非A 板书左下方新增了带有“A”与“非A”的逻辑关系方阵图
+- p08 37:00 `keyframes_model_selected/p08/frame_0038.jpg` 卦画 六爻 板书左侧画出了易经的核心元素——完整的六爻卦画
+- p08 47:00 `keyframes_model_selected/p08/frame_0048.jpg` 集合 交集 黑板内容发生大幅度更换，开始引入“集合”与“交集”的概念进行讲解
+- p08 48:00 `keyframes_model_selected/p08/frame_0049.jpg` 集合 逻辑 展示前一阶段逻辑集合相关的板书残留，作为新内容的背景起始
+- p08 57:00 `keyframes_model_selected/p08/frame_0058.jpg` 君子 小人 修养 黑板右侧开始出现并完成了大量关于'君子'、'小人'修养相关的新板书
+- p08 68:00 `keyframes_model_selected/p08/frame_0069.jpg` 名 实 逻辑关系 板书增加了'名'与'实'之间的逻辑关系连线与注解
+- p08 73:00 `keyframes_model_selected/p08/frame_0074.jpg` 诚 信 行 黑板中间偏下补充了'诚'、'信'、'行'等核心修身概念，板书群进一步完整
+- p08 83:00 `keyframes_model_selected/p08/frame_0084.jpg` 天 人 图示 讲者在黑板右侧绘制了包含'天'、'人'概念的新图示
+- p08 87:00 `keyframes_model_selected/p08/frame_0088.jpg` 情 私欲 心性 右侧图示细化，标注了'情'、'私欲'等与心性修养相关的具体内容
+- p08 94:00 `keyframes_model_selected/p08/frame_0095.jpg` 正 全局板书 黑板整体板书最为丰富完整，右下角进一步补充了'正'等概念
+- p08 96:00 `keyframes_model_selected/p08/frame_0097.jpg` 德 诚 黑板上有关于‘德’、‘诚’等概念的板书，虽然部分被讲者遮挡，但可见核心术语。
+- p08 97:00 `keyframes_model_selected/p08/frame_0098.jpg` 真 假 正 黑板上有关于‘真’、‘假’、‘正’等概念的板书，展示了道德或逻辑概念的讨论。
+- p09 11:00 `keyframes_model_selected/p09/frame_0012.jpg` 生 正 造化 第一阶段板书初步成型，讲解“生”、“正”与“造化”等基础概念
+- p09 21:00 `keyframes_model_selected/p09/frame_0022.jpg` 天道 地道 人道 性 情 第一阶段板书完整呈现，展示天、地、人三才及性情心命等概念的复杂关系图
+- p09 30:00 `keyframes_model_selected/p09/frame_0031.jpg` 易 一阴一阳 道 清屏后开启新板块，板书《系辞》核心命题“一阴一阳之谓道”
+- p09 34:00 `keyframes_model_selected/p09/frame_0035.jpg` 形而上 形而下 器 在“道”的基础上，板书扩展出“形而上”、“形而下”及“器”的概念层级划分
+- p09 42:00 `keyframes_model_selected/p09/frame_0043.jpg` 先天 后天 体 用 板书体系进一步丰富，左侧加入“先天”、“后天”，右侧补充“体”、“用”的分析维度
+- p09 47:00 `keyframes_model_selected/p09/frame_0048.jpg` 世间 出世间 概念结构 第二阶段复杂概念结构图最终完成，并加入了“世间”、“出世间”等概念，展现完整的易学哲学框架
+- p09 54:00 `keyframes_model_selected/p09/frame_0055.jpg` 世界观 第一原理 哲学背景 展示最初的板书，涉及世界观、神、创造等易经的哲学背景概念。
+- p09 65:00 `keyframes_model_selected/p09/frame_0066.jpg` 卦画 内卦 外卦 三才 板书更新为完整的单卦及六爻结构，标示了内外卦以及天人地三才。
+- p09 71:00 `keyframes_model_selected/p09/frame_0072.jpg` 爻位 中正 乘承比应 在六爻结构旁补充了分析爻位关系的重要术语，如中、正、乘、承、比、应。
+- p09 77:00 `keyframes_model_selected/p09/frame_0078.jpg` 吉凶悔吝 无咎 占断辞 板书增加了易经的占断辞层级，如吉、凶、悔、吝、无咎。
+- p09 83:00 `keyframes_model_selected/p09/frame_0084.jpg` 结构图 易理关系 讲者在黑板右侧开始绘制新的方形结构图，用于讲解其他维度的易理关系。
+- p09 88:00 `keyframes_model_selected/p09/frame_0089.jpg` 分析框架 综合应用 右侧结构图和相关文字进一步丰富，展示综合的分析框架。
+- p09 92:00 `keyframes_model_selected/p09/frame_0093.jpg` 板书全貌 综合总结 该阶段板书的最终完整状态，包含了六爻结构、爻位关系、占断辞及补充图解的所有内容，讲者未遮挡。
+- p10 02:00 `keyframes_model_selected/p10/frame_0003.jpg` 筮 卦 爻 元亨利贞 建立基础的“筮-卦-爻”流程及“元亨利贞”等核心概念。
+- p10 07:00 `keyframes_model_selected/p10/frame_0008.jpg` 经 传 结构 板书增加“经”与“传”的结构关系及连线，展示经传架构。
+- p10 13:00 `keyframes_model_selected/p10/frame_0014.jpg` 十翼 彖 象 辞 补充“十翼”、“彖”、“象”、“辞”等《易传》细节内容。
+- p10 19:00 `keyframes_model_selected/p10/frame_0020.jpg` 示意图 圆图 讲者在黑板右侧完成圆形示意图的绘制。
+- p10 26:00 `keyframes_model_selected/p10/frame_0027.jpg` 象数 方圆图解 增加方形与圆形的“象数”图解结构，丰富理论框架。
+- p10 32:00 `keyframes_model_selected/p10/frame_0033.jpg` 言 动 制器 卜筮 板书列出《易经》的四大应用：“言”、“动”、“制器”、“卜筮”。
+- p10 37:00 `keyframes_model_selected/p10/frame_0038.jpg` 神 大衍之数 右侧进一步补充“神”与“大衍之数”等相关概念。
+- p10 42:00 `keyframes_model_selected/p10/frame_0043.jpg` 板书全景 知 在黑板最左侧补充内容，呈现擦除前最完整、信息量最大的板书全貌。
+- p10 49:00 `keyframes_model_selected/p10/frame_0050.jpg` 天人地 三才 思想 讲者指引讲解左侧'天人地'与思想、意志等对应关系的板书
+- p10 63:00 `keyframes_model_selected/p10/frame_0064.jpg` 爻位 三才 六爻 讲者指示中间板书，清晰展示六爻爻位与三才的对应结构
+- p10 71:00 `keyframes_model_selected/p10/frame_0072.jpg` 图示 板书 讲者指向黑板右侧，讲解相关的图示与文字
+- p10 95:00 `keyframes_model_selected/p10/frame_0096.jpg` 板书全景 爻位 三才 讲者位于边缘，完整呈现满版板书全局，涵盖爻位、三才等核心概念
+- p10 96:00 `keyframes_model_selected/p10/frame_0097.jpg` 六爻 乾卦 坤卦 卦解 黑板上展示了完整的六爻卦画及乾坤等卦解板书，讲者无明显遮挡，信息丰富。
+- p11 11:00 `keyframes_model_selected/p11/frame_0012.jpg` 上下 位 始终 开始板书，出现上下、位、始、终等基本概念
+- p11 15:00 `keyframes_model_selected/p11/frame_0016.jpg` 爻位 得位 初上 详细标出六爻位置（初、二、三、四、五、上）及得位概念
+- p11 23:00 `keyframes_model_selected/p11/frame_0024.jpg` 相应 失位 卦爻关系 板书增加相应、失位等卦爻关系分析
+- p11 30:00 `keyframes_model_selected/p11/frame_0031.jpg` 三才 天人地 明确列出三才（天、人、地）与爻位的对应关系
+- p11 40:00 `keyframes_model_selected/p11/frame_0041.jpg` 综合图解 卦爻位 擦除前第一部分板书的最完整状态，包含所有卦爻位图解
+- p11 45:00 `keyframes_model_selected/p11/frame_0046.jpg` 乾卦 龙 擦黑板后开始新主题，板书乾卦与龙的意象
+- p11 47:00 `keyframes_model_selected/p11/frame_0048.jpg` 乾卦 卦画 九 进一步展开乾卦，画出卦画并讲解
+- p11 50:00 `keyframes_model_selected/p11/frame_0051.jpg` 六爻 爻位 三才 天地人 完整展示易经六爻位结构与天地人三才对应的核心板书图解
+- p11 93:00 `keyframes_model_selected/p11/frame_0094.jpg` 进退 讲者在板书左下方新增补充了关于“进退”等动态变化的文字说明
+- p12 07:00 `keyframes_model_selected/p12/frame_0008.jpg` 易 变易 理象数 板书呈现了易学的基本概念架构，包括“易”的三义（变易、简易、不易）以及“理象数”三大要素。
+- p12 12:00 `keyframes_model_selected/p12/frame_0013.jpg` 理象数 造化 阴阳 在原有基础上增加了更详细的衍生概念，板书左侧第一板块关于易的定义与组成内容基本完整。
+- p12 20:00 `keyframes_model_selected/p12/frame_0021.jpg` 天人关系 命 性 开始绘制“天”与“人”关系的结构图，引入“命”与“性”等核心哲学概念，是新的重要知识点。
+- p12 24:00 `keyframes_model_selected/p12/frame_0025.jpg` 天人物 理气 天命 左侧“天-人-物”的哲学架构图板书完整清晰，展示了理、气、命、性、情等概念的层级与推演关系。
+- p12 31:00 `keyframes_model_selected/p12/frame_0032.jpg` 乾卦 元亨利贞 循环图 板书右侧出现了易经核心概念“乾”卦的四德“元亨利贞”，并配以循环图示解释其周期对应关系，此阶段全板信息量最丰富。
+- p12 47:00 `keyframes_model_selected/p12/frame_0048.jpg` 时 位 解卦维度 黑板清空后开启全新主题，讲者开始板书“时”与“位”，这是易经六爻解卦的两个最核心维度。
+- p12 58:00 `keyframes_model_selected/p12/frame_0059.jpg` 时 位 守得住 板书呈现“时”、“位”、“守得住”等核心概念
+- p12 67:00 `keyframes_model_selected/p12/frame_0068.jpg` 关系图 概念联系 右侧开始绘制复杂的概念关系箭头图
+- p12 75:00 `keyframes_model_selected/p12/frame_0076.jpg` 太极 两仪 四象 左侧补充了“太极”、“两仪”、“四象”等宇宙观概念
+- p12 84:00 `keyframes_model_selected/p12/frame_0085.jpg` 乾健 左上角补充了“乾健”概念
+- p12 90:00 `keyframes_model_selected/p12/frame_0091.jpg` 失道 凶 左上角补充“失道凶”，右侧关系图进一步完善
+- p12 93:00 `keyframes_model_selected/p12/frame_0094.jpg` 卦画 六爻 右侧绘制了完整的六爻卦画
+- p13 27:00 `keyframes_model_selected/p13/frame_0028.jpg` 辨 净 中 板书初始成型，出现核心概念字眼
+- p13 31:00 `keyframes_model_selected/p13/frame_0032.jpg` 卦画 三才 天地 画出六爻卦画，并标注天地等三才概念
+- p13 37:00 `keyframes_model_selected/p13/frame_0038.jpg` 爻位 六爻 概念连线 卦画旁补充完整的爻位及相关概念连线图
+- p13 43:00 `keyframes_model_selected/p13/frame_0044.jpg` 卦象分析 红笔标注 使用红笔在卦画上标注特定结构，内容发生显著增加
+- p13 47:00 `keyframes_model_selected/p13/frame_0048.jpg` 爻 板书完整 黑板左侧补充关于“爻”的定义板书，为当前最完整画面
+- p13 50:00 `keyframes_model_selected/p13/frame_0051.jpg` 三才 爻位 板书展示了代表三才的‘天、人、地’与卦爻位置的对应关系。
+- p13 65:00 `keyframes_model_selected/p13/frame_0066.jpg` 太极 两仪 八卦 板书出现了‘太极生两仪，两仪生四象，四象生八卦’的经典易传语句及阴阳分支图雏形。
+- p13 70:00 `keyframes_model_selected/p13/frame_0071.jpg` 太极图 阴阳分化 完成了包含太极圆圈及阴阳不断分化的树状结构图解。
+- p13 77:00 `keyframes_model_selected/p13/frame_0078.jpg` 理气象数 占筮 板书系统地列出了‘理、气、象、数、占’等核心易学概念及其关联体系。
+- p13 89:00 `keyframes_model_selected/p13/frame_0090.jpg` 循环图解 易理架构 在黑板右侧新增了一个代表循环或整体易理的大圆圈图解。
+- p13 94:00 `keyframes_model_selected/p13/frame_0095.jpg` 综合图解 易经体系 展示了本节课最完整的黑板板书，包含所有概念的综合关联与复杂图解。
+- p13 96:00 `keyframes_model_selected/p13/frame_0097.jpg` 中 道 天地 健 黑板上有关于'中'、'道'、'天地'等概念的板书，讲者在讲解，板书清晰度较高。
+- p13 97:00 `keyframes_model_selected/p13/frame_0098.jpg` 大健 中 道 天地 相比上一帧，黑板左侧新增了'大健'等板书，板书内容有变化且较为清晰。
+- p14 17:00 `keyframes_model_selected/p14/frame_0018.jpg` 人文 春 仁 讲者开始进行实质性板书，出现“人”、“文”、“春”、“仁”等基础概念
+- p14 24:00 `keyframes_model_selected/p14/frame_0025.jpg` 天地人 三才 太极 板书内容扩展，明确画出三才“天、地、人”架构及包含“极”字的圆圈
+- p14 27:00 `keyframes_model_selected/p14/frame_0028.jpg` 生生之谓易 系辞传 左侧黑板出现《系辞传》重要命题“生生之谓易”的清晰板书
+- p14 31:00 `keyframes_model_selected/p14/frame_0032.jpg` 生生之谓易 易 神 概念结构 板书逻辑进一步完善，通过箭头将“生生之谓易”、“易”、“神”等概念建立结构性联系
+- p14 42:00 `keyframes_model_selected/p14/frame_0043.jpg` 元亨利贞 春夏秋冬 天地人 系统架构 展示了高度完整的全景板书，系统整合了“生生之谓易”、三才架构与“元亨利贞”、“春夏秋冬”的对应关系
+- p14 47:00 `keyframes_model_selected/p14/frame_0048.jpg` 圆形图示 太极 卦气 黑板最右侧新增了疑似太极图或卦气图的圆形图示，提供了新的视觉证据
+- p14 50:00 `keyframes_model_selected/p14/frame_0051.jpg` 乾元 正体 全景板书 展现全景板书，包含乾元、正体等核心概念，讲者未遮挡
+- p14 66:00 `keyframes_model_selected/p14/frame_0067.jpg` 太极 两仪 四象 八卦 镜头右移，展现太极、两仪、四象、八卦的宇宙生成论板书
+- p14 76:00 `keyframes_model_selected/p14/frame_0077.jpg` 板书新增 图示 正体 讲者在左侧板书‘正体’下方新增圆形图示并进行讲解
+- p14 91:00 `keyframes_model_selected/p14/frame_0092.jpg` 明大 正体 局部特写 镜头拉近左侧板书，清晰展示‘明大’、‘正体’及新增图示的细节
+- p14 96:00 `keyframes_model_selected/p14/frame_0097.jpg` 太极图 元 亨 利 贞 展示了太极图和相关的板书，内容丰富，是《易经》课程的核心概念图示。
+
+## JSON/Manifest 层
+- `transcripts/p01_audio_transcript.json`
+- `transcripts/p02_audio_transcript.json`
+- `transcripts/p03_audio_transcript.json`
+- `transcripts/p04_audio_transcript.json`
+- `transcripts/p05_audio_transcript.json`
+- `transcripts/p06_audio_transcript.json`
+- `transcripts/p07_audio_transcript.json`
+- `transcripts/p08_audio_transcript.json`
+- `transcripts/p09_audio_transcript.json`
+- `transcripts/p10_audio_transcript.json`
+- `transcripts/p11_audio_transcript.json`
+- `transcripts/p12_audio_transcript.json`
+- `transcripts/p13_audio_transcript.json`
+- `transcripts/p14_audio_transcript.json`
+- `lesson_summaries.json`
+- `deep_distillation/linyizheng_deep_distillation.json`
+- `visual_analysis/p04_visual_manifest.json` | lesson=p04
+- `visual_analysis/p11_visual_manifest.json` | lesson=p11
+- `visual_analysis_filtered/p01_filtered_visual_manifest.json` | lesson=p01
+- `visual_analysis_filtered/p02_filtered_visual_manifest.json` | lesson=p02
+- `visual_analysis_filtered/p03_filtered_visual_manifest.json` | lesson=p03
+- `visual_analysis_filtered/p04_filtered_visual_manifest.json` | lesson=p04
+- `visual_analysis_filtered/p05_filtered_visual_manifest.json` | lesson=p05
+- `visual_analysis_filtered/p06_filtered_visual_manifest.json` | lesson=p06
+- `visual_analysis_filtered/p07_filtered_visual_manifest.json` | lesson=p07
+- `visual_analysis_filtered/p08_filtered_visual_manifest.json` | lesson=p08
+- `visual_analysis_filtered/p09_filtered_visual_manifest.json` | lesson=p09
+- `visual_analysis_filtered/p10_filtered_visual_manifest.json` | lesson=p10
+- `visual_analysis_filtered/p11_filtered_visual_manifest.json` | lesson=p11
+- `visual_analysis_filtered/p12_filtered_visual_manifest.json` | lesson=p12
+- `visual_analysis_filtered/p13_filtered_visual_manifest.json` | lesson=p13
+- `visual_analysis_filtered/p14_filtered_visual_manifest.json` | lesson=p14
+- `visual_frame_manifests/frame_extraction_index.json`
+- `visual_frame_manifests/frame_filter_index.json`
+- `visual_frame_manifests/p01_frame_filter_manifest.json` | lesson=p01 | kept=30/38
+- `visual_frame_manifests/p02_frame_filter_manifest.json` | lesson=p02 | kept=35/40
+- `visual_frame_manifests/p03_frame_filter_manifest.json` | lesson=p03 | kept=57/73
+- `visual_frame_manifests/p04_frame_filter_manifest.json` | lesson=p04 | kept=31/42
+- `visual_frame_manifests/p05_frame_filter_manifest.json` | lesson=p05 | kept=48/48
+- `visual_frame_manifests/p06_frame_filter_manifest.json` | lesson=p06 | kept=43/43
+- `visual_frame_manifests/p07_frame_filter_manifest.json` | lesson=p07 | kept=34/40
+- `visual_frame_manifests/p08_frame_filter_manifest.json` | lesson=p08 | kept=48/49
+- `visual_frame_manifests/p09_frame_filter_manifest.json` | lesson=p09 | kept=44/47
+- `visual_frame_manifests/p10_frame_filter_manifest.json` | lesson=p10 | kept=48/48
+- `visual_frame_manifests/p11_frame_filter_manifest.json` | lesson=p11 | kept=45/48
+- `visual_frame_manifests/p12_frame_filter_manifest.json` | lesson=p12 | kept=46/47
+- `visual_frame_manifests/p13_frame_filter_manifest.json` | lesson=p13 | kept=40/51
+- `visual_frame_manifests/p14_frame_filter_manifest.json` | lesson=p14 | kept=45/48
+- `keyframe_selection/candidate_extraction_manifest.json`
+- `keyframe_selection/model_keyframe_index.json`
+- `keyframe_selection/p01_model_keyframes_manifest.json` | lesson=p01
+- `keyframe_selection/p02_model_keyframes_manifest.json` | lesson=p02
+- `keyframe_selection/p03_model_keyframes_manifest.json` | lesson=p03
+- `keyframe_selection/p04_model_keyframes_manifest.json` | lesson=p04
+- `keyframe_selection/p05_model_keyframes_manifest.json` | lesson=p05
+- `keyframe_selection/p06_model_keyframes_manifest.json` | lesson=p06
+- `keyframe_selection/p07_model_keyframes_manifest.json` | lesson=p07
+- `keyframe_selection/p08_model_keyframes_manifest.json` | lesson=p08
+- `keyframe_selection/p09_model_keyframes_manifest.json` | lesson=p09
+- `keyframe_selection/p10_model_keyframes_manifest.json` | lesson=p10
+- `keyframe_selection/p11_model_keyframes_manifest.json` | lesson=p11
+- `keyframe_selection/p12_model_keyframes_manifest.json` | lesson=p12
+- `keyframe_selection/p13_model_keyframes_manifest.json` | lesson=p13
+- `keyframe_selection/p14_model_keyframes_manifest.json` | lesson=p14
+- `keyframe_selection/p01/p01_sheet_01_selection.json`
+- `keyframe_selection/p01/p01_sheet_02_selection.json`
+- `keyframe_selection/p02/p02_sheet_01_selection.json`
+- `keyframe_selection/p02/p02_sheet_02_selection.json`
+- `keyframe_selection/p03/p03_sheet_01_selection.json`
+- `keyframe_selection/p03/p03_sheet_02_selection.json`
+- `keyframe_selection/p03/p03_sheet_03_selection.json`
+- `keyframe_selection/p03/p03_sheet_04_selection.json`
+- `keyframe_selection/p04/p04_sheet_01_selection.json`
+- `keyframe_selection/p04/p04_sheet_02_selection.json`
+- `keyframe_selection/p05/p05_sheet_01_selection.json`
+- `keyframe_selection/p05/p05_sheet_02_selection.json`
+- `keyframe_selection/p06/p06_sheet_01_selection.json`
+- `keyframe_selection/p06/p06_sheet_02_selection.json`
+- `keyframe_selection/p07/p07_sheet_01_selection.json`
+- `keyframe_selection/p07/p07_sheet_02_selection.json`
+- `keyframe_selection/p08/p08_sheet_01_selection.json`
+- `keyframe_selection/p08/p08_sheet_02_selection.json`
+- `keyframe_selection/p08/p08_sheet_03_selection.json`
+- `keyframe_selection/p09/p09_sheet_01_selection.json`
+- `keyframe_selection/p09/p09_sheet_02_selection.json`
+- `keyframe_selection/p10/p10_sheet_01_selection.json`
+- `keyframe_selection/p10/p10_sheet_02_selection.json`
+- `keyframe_selection/p10/p10_sheet_03_selection.json`
+- `keyframe_selection/p11/p11_sheet_01_selection.json`
+- `keyframe_selection/p11/p11_sheet_02_selection.json`
+- `keyframe_selection/p12/p12_sheet_01_selection.json`
+- `keyframe_selection/p12/p12_sheet_02_selection.json`
+- `keyframe_selection/p13/p13_sheet_01_selection.json`
+- `keyframe_selection/p13/p13_sheet_02_selection.json`
+- `keyframe_selection/p13/p13_sheet_03_selection.json`
+- `keyframe_selection/p14/p14_sheet_01_selection.json`
+- `keyframe_selection/p14/p14_sheet_02_selection.json`
+- `keyframe_selection/p14/p14_sheet_03_selection.json`
+- `manifests/official_course_manifest.json`
+- `bilibili/view_BV12U4y1F7tD.json` | title=台湾大学公开课《易经》解读
+- `bilibili/pagelist.json`

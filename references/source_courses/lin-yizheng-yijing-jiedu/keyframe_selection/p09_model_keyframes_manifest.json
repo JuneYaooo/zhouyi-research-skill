@@ -1,0 +1,299 @@
+{
+  "lesson": "p09",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 93,
+  "selected_count": 13,
+  "selected_dir": "keyframes_model_selected/p09",
+  "selected": [
+    {
+      "frame": "frame_0012.jpg",
+      "timestamp": "11:00",
+      "reason": "第一阶段板书初步成型，讲解“生”、“正”与“造化”等基础概念",
+      "keywords": [
+        "生",
+        "正",
+        "造化"
+      ],
+      "selected_path": "keyframes_model_selected/p09/frame_0012.jpg"
+    },
+    {
+      "frame": "frame_0022.jpg",
+      "timestamp": "21:00",
+      "reason": "第一阶段板书完整呈现，展示天、地、人三才及性情心命等概念的复杂关系图",
+      "keywords": [
+        "天道",
+        "地道",
+        "人道",
+        "性",
+        "情"
+      ],
+      "selected_path": "keyframes_model_selected/p09/frame_0022.jpg"
+    },
+    {
+      "frame": "frame_0031.jpg",
+      "timestamp": "30:00",
+      "reason": "清屏后开启新板块，板书《系辞》核心命题“一阴一阳之谓道”",
+      "keywords": [
+        "易",
+        "一阴一阳",
+        "道"
+      ],
+      "selected_path": "keyframes_model_selected/p09/frame_0031.jpg"
+    },
+    {
+      "frame": "frame_0035.jpg",
+      "timestamp": "34:00",
+      "reason": "在“道”的基础上，板书扩展出“形而上”、“形而下”及“器”的概念层级划分",
+      "keywords": [
+        "形而上",
+        "形而下",
+        "器"
+      ],
+      "selected_path": "keyframes_model_selected/p09/frame_0035.jpg"
+    },
+    {
+      "frame": "frame_0043.jpg",
+      "timestamp": "42:00",
+      "reason": "板书体系进一步丰富，左侧加入“先天”、“后天”，右侧补充“体”、“用”的分析维度",
+      "keywords": [
+        "先天",
+        "后天",
+        "体",
+        "用"
+      ],
+      "selected_path": "keyframes_model_selected/p09/frame_0043.jpg"
+    },
+    {
+      "frame": "frame_0048.jpg",
+      "timestamp": "47:00",
+      "reason": "第二阶段复杂概念结构图最终完成，并加入了“世间”、“出世间”等概念，展现完整的易学哲学框架",
+      "keywords": [
+        "世间",
+        "出世间",
+        "概念结构"
+      ],
+      "selected_path": "keyframes_model_selected/p09/frame_0048.jpg"
+    },
+    {
+      "frame": "frame_0055.jpg",
+      "timestamp": "54:00",
+      "reason": "展示最初的板书，涉及世界观、神、创造等易经的哲学背景概念。",
+      "keywords": [
+        "世界观",
+        "第一原理",
+        "哲学背景"
+      ],
+      "selected_path": "keyframes_model_selected/p09/frame_0055.jpg"
+    },
+    {
+      "frame": "frame_0066.jpg",
+      "timestamp": "65:00",
+      "reason": "板书更新为完整的单卦及六爻结构，标示了内外卦以及天人地三才。",
+      "keywords": [
+        "卦画",
+        "内卦",
+        "外卦",
+        "三才"
+      ],
+      "selected_path": "keyframes_model_selected/p09/frame_0066.jpg"
+    },
+    {
+      "frame": "frame_0072.jpg",
+      "timestamp": "71:00",
+      "reason": "在六爻结构旁补充了分析爻位关系的重要术语，如中、正、乘、承、比、应。",
+      "keywords": [
+        "爻位",
+        "中正",
+        "乘承比应"
+      ],
+      "selected_path": "keyframes_model_selected/p09/frame_0072.jpg"
+    },
+    {
+      "frame": "frame_0078.jpg",
+      "timestamp": "77:00",
+      "reason": "板书增加了易经的占断辞层级，如吉、凶、悔、吝、无咎。",
+      "keywords": [
+        "吉凶悔吝",
+        "无咎",
+        "占断辞"
+      ],
+      "selected_path": "keyframes_model_selected/p09/frame_0078.jpg"
+    },
+    {
+      "frame": "frame_0084.jpg",
+      "timestamp": "83:00",
+      "reason": "讲者在黑板右侧开始绘制新的方形结构图，用于讲解其他维度的易理关系。",
+      "keywords": [
+        "结构图",
+        "易理关系"
+      ],
+      "selected_path": "keyframes_model_selected/p09/frame_0084.jpg"
+    },
+    {
+      "frame": "frame_0089.jpg",
+      "timestamp": "88:00",
+      "reason": "右侧结构图和相关文字进一步丰富，展示综合的分析框架。",
+      "keywords": [
+        "分析框架",
+        "综合应用"
+      ],
+      "selected_path": "keyframes_model_selected/p09/frame_0089.jpg"
+    },
+    {
+      "frame": "frame_0093.jpg",
+      "timestamp": "92:00",
+      "reason": "该阶段板书的最终完整状态，包含了六爻结构、爻位关系、占断辞及补充图解的所有内容，讲者未遮挡。",
+      "keywords": [
+        "板书全貌",
+        "综合总结"
+      ],
+      "selected_path": "keyframes_model_selected/p09/frame_0093.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0012.jpg",
+          "timestamp": "11:00",
+          "reason": "第一阶段板书初步成型，讲解“生”、“正”与“造化”等基础概念",
+          "keywords": [
+            "生",
+            "正",
+            "造化"
+          ]
+        },
+        {
+          "frame": "frame_0022.jpg",
+          "timestamp": "21:00",
+          "reason": "第一阶段板书完整呈现，展示天、地、人三才及性情心命等概念的复杂关系图",
+          "keywords": [
+            "天道",
+            "地道",
+            "人道",
+            "性",
+            "情"
+          ]
+        },
+        {
+          "frame": "frame_0031.jpg",
+          "timestamp": "30:00",
+          "reason": "清屏后开启新板块，板书《系辞》核心命题“一阴一阳之谓道”",
+          "keywords": [
+            "易",
+            "一阴一阳",
+            "道"
+          ]
+        },
+        {
+          "frame": "frame_0035.jpg",
+          "timestamp": "34:00",
+          "reason": "在“道”的基础上，板书扩展出“形而上”、“形而下”及“器”的概念层级划分",
+          "keywords": [
+            "形而上",
+            "形而下",
+            "器"
+          ]
+        },
+        {
+          "frame": "frame_0043.jpg",
+          "timestamp": "42:00",
+          "reason": "板书体系进一步丰富，左侧加入“先天”、“后天”，右侧补充“体”、“用”的分析维度",
+          "keywords": [
+            "先天",
+            "后天",
+            "体",
+            "用"
+          ]
+        },
+        {
+          "frame": "frame_0048.jpg",
+          "timestamp": "47:00",
+          "reason": "第二阶段复杂概念结构图最终完成，并加入了“世间”、“出世间”等概念，展现完整的易学哲学框架",
+          "keywords": [
+            "世间",
+            "出世间",
+            "概念结构"
+          ]
+        }
+      ],
+      "dropped_summary": "未选帧主要为板书书写过程中的过渡态、讲者走动但板书无实质增加的重复画面，或存在讲者遮挡核心文字的帧。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0055.jpg",
+          "timestamp": "54:00",
+          "reason": "展示最初的板书，涉及世界观、神、创造等易经的哲学背景概念。",
+          "keywords": [
+            "世界观",
+            "第一原理",
+            "哲学背景"
+          ]
+        },
+        {
+          "frame": "frame_0066.jpg",
+          "timestamp": "65:00",
+          "reason": "板书更新为完整的单卦及六爻结构，标示了内外卦以及天人地三才。",
+          "keywords": [
+            "卦画",
+            "内卦",
+            "外卦",
+            "三才"
+          ]
+        },
+        {
+          "frame": "frame_0072.jpg",
+          "timestamp": "71:00",
+          "reason": "在六爻结构旁补充了分析爻位关系的重要术语，如中、正、乘、承、比、应。",
+          "keywords": [
+            "爻位",
+            "中正",
+            "乘承比应"
+          ]
+        },
+        {
+          "frame": "frame_0078.jpg",
+          "timestamp": "77:00",
+          "reason": "板书增加了易经的占断辞层级，如吉、凶、悔、吝、无咎。",
+          "keywords": [
+            "吉凶悔吝",
+            "无咎",
+            "占断辞"
+          ]
+        },
+        {
+          "frame": "frame_0084.jpg",
+          "timestamp": "83:00",
+          "reason": "讲者在黑板右侧开始绘制新的方形结构图，用于讲解其他维度的易理关系。",
+          "keywords": [
+            "结构图",
+            "易理关系"
+          ]
+        },
+        {
+          "frame": "frame_0089.jpg",
+          "timestamp": "88:00",
+          "reason": "右侧结构图和相关文字进一步丰富，展示综合的分析框架。",
+          "keywords": [
+            "分析框架",
+            "综合应用"
+          ]
+        },
+        {
+          "frame": "frame_0093.jpg",
+          "timestamp": "92:00",
+          "reason": "该阶段板书的最终完整状态，包含了六爻结构、爻位关系、占断辞及补充图解的所有内容，讲者未遮挡。",
+          "keywords": [
+            "板书全貌",
+            "综合总结"
+          ]
+        }
+      ],
+      "dropped_summary": "剔除了板书内容无实质增加、讲者仅有站位或动作变化的冗余过渡帧。",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "93 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

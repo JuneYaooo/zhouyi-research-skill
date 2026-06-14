@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 55,
+  "name": "豐",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/055_豐.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/055_豐.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/055_豐.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_011.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_011.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷11",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 375,
+      "char_count": 373,
+      "line_count": 39,
+      "preview": "䷧(離下/震上)豐亨虞翻曰此卦三隂三陽之例當從泰二之四而豐三從噬嗑上來之三折四於五獄中而成豐故君子以折獄致刑隂陽交故通噬嗑所謂利用獄者此卦之謂也王假之虞翻曰乾為王假至也謂四宜上至五動之正成乾故"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰豐大也眀以動故豐",
+      "start_char": 375,
+      "end_char": 761,
+      "char_count": 384,
+      "line_count": 45,
+      "preview": "彖曰豐大也眀以動故豐崔憬曰離下震上眀以動之象眀則見微動則成務故能大矣王假之尚大也姚信曰四體震王假大也四上之五得其盛位謂之大勿憂宜日中九家易曰震動而上故勿憂也日者君中者五君宜居五也謂隂處五日中之"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雷電皆至豐",
+      "start_char": 761,
+      "end_char": 896,
+      "char_count": 133,
+      "line_count": 15,
+      "preview": "象曰雷電皆至豐荀爽曰豐者隂據不正奪陽之位而行以豐故折獄致刑以討除之也君子以折獄致刑虞翻曰君子謂三噬嗑四失正繫在坎獄中故上之三折四入大過死象故以折獄致刑兌折為刑賁三得正故无敢折獄也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九遇其配主",
+      "start_char": 896,
+      "end_char": 1036,
+      "char_count": 138,
+      "line_count": 17,
+      "preview": "初九遇其配主虞翻曰妃嬪謂四也四失位在震為主五動體姤遇故遇其配主也雖旬无咎往有尚虞翻曰謂四失位變成坤應初坤數十四上而之五成離離為日象曰雖旬无咎過旬災也虞翻曰體大過故過旬災四上之五坎為災也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二豐其蔀日中見斗往得疑疾",
+      "start_char": 1036,
+      "end_char": 1303,
+      "char_count": 265,
+      "line_count": 27,
+      "preview": "六二豐其蔀日中見斗往得疑疾虞翻曰日蔽雲中稱蔀蔀小也謂四二利四之五故豐其蔀噬嗑離為見象在上為日中艮為斗斗七星也噬嗑艮為星為止坎為北中巽為髙舞星上於中而舞者北斗之象也離上之三隱坎雲下故日中見斗四往"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三豐其沛日中見沬",
+      "start_char": 1303,
+      "end_char": 1510,
+      "char_count": 205,
+      "line_count": 23,
+      "preview": "九三豐其沛日中見沬虞翻曰日在雲下稱沛沛不眀也沬小星也噬嗑離為日艮為沬故日中見沬上之三日入坎雲下故見沬也○九家易曰大暗謂之沛沬斗杓後小星也折其右肱无咎虞翻曰兊為折為右噬嗑艮為肱上來之三折艮入兊故"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四豐其蔀",
+      "start_char": 1510,
+      "end_char": 1826,
+      "char_count": 314,
+      "line_count": 37,
+      "preview": "九四豐其蔀虞翻曰蔀蔽也噬嗑離日之坎雲中故豐其蔀象曰位不當也日中見斗虞翻曰噬嗑日在上為中上之三為巽巽為入日入坎雲下幽伏不眀故日中見斗象曰幽不眀是其義也遇其夷主吉虞翻曰震為主四行之正成眀夷則三體震"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五來章有慶譽吉",
+      "start_char": 1826,
+      "end_char": 1933,
+      "char_count": 105,
+      "line_count": 11,
+      "preview": "六五來章有慶譽吉虞翻曰在内稱來章顯也慶謂五陽出稱慶也譽謂二二多譽五發得正則來應二故來章有慶譽吉也象曰六五之吉有慶也虞翻曰動而成乾乾為慶"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六豐其屋蔀其家",
+      "start_char": 1933,
+      "end_char": 2516,
+      "char_count": 583,
+      "line_count": 59,
+      "preview": "上六豐其屋蔀其家虞翻曰豐大蔀小也三至上體大壯屋象故豐其屋謂四五已變上動成家人大屋見則家人懷故蔀其家與泰二同義故象曰天降祥眀以大壯為屋象故也闚其戸闃其无人三歲不覿凶虞翻曰謂從外闚三應闃空也四動時"
+    }
+  ]
+}

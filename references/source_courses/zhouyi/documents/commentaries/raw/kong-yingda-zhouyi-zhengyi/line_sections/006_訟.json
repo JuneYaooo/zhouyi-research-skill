@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 6,
+  "name": "訟",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/006_訟.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/006_訟.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/006_訟.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_014.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_014.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/06訟",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 300,
+      "char_count": 298,
+      "line_count": 17,
+      "preview": "䷅(坎下/乾上)訟有孚窒惕中吉注窒謂窒塞也能惕然後可以𫉬中吉終凶利見大人不利涉大川音義(訟才用反爭也言/之於公也鄭云辯)(財曰訟離宫遊魂卦窒張栗反徐得悉反人得失反馬/作咥云讀爲躓猶止也鄭云咥覺"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰訟上剛下險險而健訟訟有孚窒惕中吉剛來而",
+      "start_char": 300,
+      "end_char": 1158,
+      "char_count": 856,
+      "line_count": 47,
+      "preview": "彖曰訟上剛下險險而健訟訟有孚窒惕中吉剛來而得中也終凶訟不可成也利見大人尚中正也不利涉大川入于淵也注凡不和而訟无施而可涉難特甚焉唯有信而見塞懼者乃可以得吉也猶復不可終中乃吉也不閉其源使訟不至雖每"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天與水違行訟君子以作事謀始注聽訟吾猶人",
+      "start_char": 1158,
+      "end_char": 1525,
+      "char_count": 365,
+      "line_count": 21,
+      "preview": "象曰天與水違行訟君子以作事謀始注聽訟吾猶人也必也使無訟乎无訟在於謀始謀始在於作制契之不明訟之所以生也物有其分職不相濫爭何由興訟之所以起契之過也故有德司契而不責於人音義(契/苦)(計反下同分符問"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六不永所事小有言終吉注處訟之始訟不可終故",
+      "start_char": 1525,
+      "end_char": 1881,
+      "char_count": 354,
+      "line_count": 21,
+      "preview": "初六不永所事小有言終吉注處訟之始訟不可終故不永所事然後乃吉凡陽唱而陰和陰非先唱者也四召而應見犯乃訟處訟之始不爲訟先雖不能不訟而了訟必辯明也象曰不永所事訟不可長也雖小有言其辯明也音義(和胡/臥反"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二不克訟歸而逋其邑人三百户无眚注以剛處訟",
+      "start_char": 1881,
+      "end_char": 2466,
+      "char_count": 583,
+      "line_count": 31,
+      "preview": "九二不克訟歸而逋其邑人三百户无眚注以剛處訟不能下物自下訟上宜其不克若能以懼歸竄其邑乃可以免災邑過三百非爲竄也竄而據强災未免也象曰不克訟歸逋竄也自下訟上患至掇也音義(逋補吳/反徐方)(吳反眚生領"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三食舊德貞厲終吉或從王事无成注體夫柔弱以",
+      "start_char": 2466,
+      "end_char": 2801,
+      "char_count": 333,
+      "line_count": 21,
+      "preview": "六三食舊德貞厲終吉或從王事无成注體夫柔弱以順於上不爲九二自下訟上不見侵奪保全其有故得食其舊德而不失也居爭訟之時處兩剛之間而皆近不相得故曰貞厲柔體不爭繫應在上衆莫能傾故曰終吉上壯爭勝難可忤也故或"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四不克訟注初辯明也復卽命渝安貞吉注處上訟",
+      "start_char": 2801,
+      "end_char": 3276,
+      "char_count": 473,
+      "line_count": 25,
+      "preview": "九四不克訟注初辯明也復卽命渝安貞吉注處上訟下可以改變者也故其咎不大若能反從本理變前之命安貞不犯不失其道爲仁由己故吉從之象曰復卽命渝安貞不失也音義(復音服後同者更不音渝以/朱反變也馬同鄭曰然也)"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五訟元吉注處得尊位爲訟之主用其中正以斷枉",
+      "start_char": 3276,
+      "end_char": 4044,
+      "char_count": 766,
+      "line_count": 37,
+      "preview": "九五訟元吉注處得尊位爲訟之主用其中正以斷枉直中則不過正則不邪剛无所溺公无所偏故訟元吉象曰訟元吉以中正也音義(邪似/嗟反)疏(正義曰處得尊位/中而且正以斷獄)(訟故得元吉也象曰以中正也者釋元吉之"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九或錫之鞶帶終朝三禠之注處訟之極以剛居上",
+      "start_char": 4044,
+      "end_char": 4515,
+      "char_count": 471,
+      "line_count": 45,
+      "preview": "上九或錫之鞶帶終朝三禠之注處訟之極以剛居上訟而得勝者也以訟受錫榮何可保故終朝之閒禠帶者三也象曰以訟受服亦不足敬也音義(錫星歴反又/星自反賜也)(鞶步干反馬云大也徐云王肅作槃馬云旦至食時爲/終朝"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 24,
+  "name": "復",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/024_復.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/024_復.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/024_復.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_020.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_020.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/24復",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 260,
+      "char_count": 258,
+      "line_count": 15,
+      "preview": "䷗(震下/坤上)復亨出入无疾朋來无咎反復其道七日來復利有攸往音義(復音服反也還也坤宮一世卦朋如字京作崩/復芳福反劉本同本又作覆彖并注反復皆同)疏(正義曰復亨者陽氣反復而得亨通故云復亨也出/入无"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰復亨剛反動而以順行是以出入无疾注入則為",
+      "start_char": 260,
+      "end_char": 1730,
+      "char_count": 1468,
+      "line_count": 75,
+      "preview": "彖曰復亨剛反動而以順行是以出入无疾注入則為反出則剛長故无疾疾猶病也朋來无咎注朋謂陽也反復其道七日來復注陽氣始剝盡至來復時凡七日天行也注以天之行反復不過七日復之不可遠也利有攸往剛長也注往則小人道"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雷在地中復先王以至日閉關商旅不行后不省",
+      "start_char": 1730,
+      "end_char": 2111,
+      "char_count": 379,
+      "line_count": 21,
+      "preview": "象曰雷在地中復先王以至日閉關商旅不行后不省方注方事也冬至陰之復也夏至陽之復也故為復則至於寂然大静先王則天地而行者也動復則静行復則止事復則无事也音義(商旅鄭云資貨而/行曰商旅客也)疏(正義曰/雷"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九不遠復无祗悔元吉注最處復初始復者也復之",
+      "start_char": 2111,
+      "end_char": 2388,
+      "char_count": 275,
+      "line_count": 15,
+      "preview": "初九不遠復无祗悔元吉注最處復初始復者也復之不速遂至迷凶不遠而復幾悔而反以此修身患難遠矣錯之於事其殆庶幾乎故元吉也象曰不遠之復以脩身也音義(祗音支辭也馬同音之是反韓伯祁支反/云大也鄭云病也王肅作"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二休復吉注得位處中最比於初上无陽爻以疑其",
+      "start_char": 2388,
+      "end_char": 2596,
+      "char_count": 206,
+      "line_count": 13,
+      "preview": "六二休復吉注得位處中最比於初上无陽爻以疑其親陽為仁行在初之上而附順之下仁之謂也既處中位親仁善鄰復之休也象曰休復之吉以下仁也音義(休虚虬反比毗志反行下孟反下遐嫁反/象下仁如字王肅云下附於仁徐户嫁"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三頻復厲无咎注頻頻蹙之貌也處下體之終雖愈",
+      "start_char": 2596,
+      "end_char": 2886,
+      "char_count": 288,
+      "line_count": 17,
+      "preview": "六三頻復厲无咎注頻頻蹙之貌也處下體之終雖愈於上六之迷已去復遠矣是以蹙也蹙而求復未至於迷故雖危无咎也復道宜速蹙而乃復義雖无咎它來難保象曰頻復之厲義无咎也音義(頻如字本又作嚬/嚬眉也鄭作顰音)(同"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四中行獨復注四上下各有二陰而處厥中履得其",
+      "start_char": 2886,
+      "end_char": 3009,
+      "char_count": 121,
+      "line_count": 7,
+      "preview": "六四中行獨復注四上下各有二陰而處厥中履得其位而應於初獨得所復順道而反物莫之犯故曰中行獨復也象曰中行獨復以從道也疏(正義曰中行獨復/者處於上卦之下)(上下各有二陰已獨應初居在衆陰之中故云中行/獨"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五敦復无悔注居厚而履中居厚則无怨履中則可",
+      "start_char": 3009,
+      "end_char": 3207,
+      "char_count": 196,
+      "line_count": 11,
+      "preview": "六五敦復无悔注居厚而履中居厚則无怨履中則可以自考雖不足以及休復之吉守厚以復悔可免也象曰敦復无悔中以自考也音義(鄭云考成也/向云察也)疏(正義曰/敦復无)(悔者處坤之中是敦厚於復故云敦復既能履中"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六迷復凶有災眚用行師終有大敗以其國君凶至",
+      "start_char": 3207,
+      "end_char": 3560,
+      "char_count": 353,
+      "line_count": 21,
+      "preview": "上六迷復凶有災眚用行師終有大敗以其國君凶至于十年不克征注最處復後是迷者也以迷求復故曰迷復也用之行師難用有克也終必大敗用之於國則反乎君道也大敗乃復量斯勢也雖復十年脩之猶未能征也象曰迷復之凶反君道"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "lesson": "p13",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 102,
+  "selected_count": 13,
+  "selected_dir": "keyframes_model_selected/p13",
+  "selected": [
+    {
+      "frame": "frame_0028.jpg",
+      "timestamp": "27:00",
+      "reason": "板书初始成型，出现核心概念字眼",
+      "keywords": [
+        "辨",
+        "净",
+        "中"
+      ],
+      "selected_path": "keyframes_model_selected/p13/frame_0028.jpg"
+    },
+    {
+      "frame": "frame_0032.jpg",
+      "timestamp": "31:00",
+      "reason": "画出六爻卦画，并标注天地等三才概念",
+      "keywords": [
+        "卦画",
+        "三才",
+        "天地"
+      ],
+      "selected_path": "keyframes_model_selected/p13/frame_0032.jpg"
+    },
+    {
+      "frame": "frame_0038.jpg",
+      "timestamp": "37:00",
+      "reason": "卦画旁补充完整的爻位及相关概念连线图",
+      "keywords": [
+        "爻位",
+        "六爻",
+        "概念连线"
+      ],
+      "selected_path": "keyframes_model_selected/p13/frame_0038.jpg"
+    },
+    {
+      "frame": "frame_0044.jpg",
+      "timestamp": "43:00",
+      "reason": "使用红笔在卦画上标注特定结构，内容发生显著增加",
+      "keywords": [
+        "卦象分析",
+        "红笔标注"
+      ],
+      "selected_path": "keyframes_model_selected/p13/frame_0044.jpg"
+    },
+    {
+      "frame": "frame_0048.jpg",
+      "timestamp": "47:00",
+      "reason": "黑板左侧补充关于“爻”的定义板书，为当前最完整画面",
+      "keywords": [
+        "爻",
+        "板书完整"
+      ],
+      "selected_path": "keyframes_model_selected/p13/frame_0048.jpg"
+    },
+    {
+      "frame": "frame_0051.jpg",
+      "timestamp": "50:00",
+      "reason": "板书展示了代表三才的‘天、人、地’与卦爻位置的对应关系。",
+      "keywords": [
+        "三才",
+        "爻位"
+      ],
+      "selected_path": "keyframes_model_selected/p13/frame_0051.jpg"
+    },
+    {
+      "frame": "frame_0066.jpg",
+      "timestamp": "65:00",
+      "reason": "板书出现了‘太极生两仪，两仪生四象，四象生八卦’的经典易传语句及阴阳分支图雏形。",
+      "keywords": [
+        "太极",
+        "两仪",
+        "八卦"
+      ],
+      "selected_path": "keyframes_model_selected/p13/frame_0066.jpg"
+    },
+    {
+      "frame": "frame_0071.jpg",
+      "timestamp": "70:00",
+      "reason": "完成了包含太极圆圈及阴阳不断分化的树状结构图解。",
+      "keywords": [
+        "太极图",
+        "阴阳分化"
+      ],
+      "selected_path": "keyframes_model_selected/p13/frame_0071.jpg"
+    },
+    {
+      "frame": "frame_0078.jpg",
+      "timestamp": "77:00",
+      "reason": "板书系统地列出了‘理、气、象、数、占’等核心易学概念及其关联体系。",
+      "keywords": [
+        "理气象数",
+        "占筮"
+      ],
+      "selected_path": "keyframes_model_selected/p13/frame_0078.jpg"
+    },
+    {
+      "frame": "frame_0090.jpg",
+      "timestamp": "89:00",
+      "reason": "在黑板右侧新增了一个代表循环或整体易理的大圆圈图解。",
+      "keywords": [
+        "循环图解",
+        "易理架构"
+      ],
+      "selected_path": "keyframes_model_selected/p13/frame_0090.jpg"
+    },
+    {
+      "frame": "frame_0095.jpg",
+      "timestamp": "94:00",
+      "reason": "展示了本节课最完整的黑板板书，包含所有概念的综合关联与复杂图解。",
+      "keywords": [
+        "综合图解",
+        "易经体系"
+      ],
+      "selected_path": "keyframes_model_selected/p13/frame_0095.jpg"
+    },
+    {
+      "frame": "frame_0097.jpg",
+      "timestamp": "96:00",
+      "reason": "黑板上有关于'中'、'道'、'天地'等概念的板书，讲者在讲解，板书清晰度较高。",
+      "keywords": [
+        "中",
+        "道",
+        "天地",
+        "健"
+      ],
+      "selected_path": "keyframes_model_selected/p13/frame_0097.jpg"
+    },
+    {
+      "frame": "frame_0098.jpg",
+      "timestamp": "97:00",
+      "reason": "相比上一帧，黑板左侧新增了'大健'等板书，板书内容有变化且较为清晰。",
+      "keywords": [
+        "大健",
+        "中",
+        "道",
+        "天地"
+      ],
+      "selected_path": "keyframes_model_selected/p13/frame_0098.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0028.jpg",
+          "timestamp": "27:00",
+          "reason": "板书初始成型，出现核心概念字眼",
+          "keywords": [
+            "辨",
+            "净",
+            "中"
+          ]
+        },
+        {
+          "frame": "frame_0032.jpg",
+          "timestamp": "31:00",
+          "reason": "画出六爻卦画，并标注天地等三才概念",
+          "keywords": [
+            "卦画",
+            "三才",
+            "天地"
+          ]
+        },
+        {
+          "frame": "frame_0038.jpg",
+          "timestamp": "37:00",
+          "reason": "卦画旁补充完整的爻位及相关概念连线图",
+          "keywords": [
+            "爻位",
+            "六爻",
+            "概念连线"
+          ]
+        },
+        {
+          "frame": "frame_0044.jpg",
+          "timestamp": "43:00",
+          "reason": "使用红笔在卦画上标注特定结构，内容发生显著增加",
+          "keywords": [
+            "卦象分析",
+            "红笔标注"
+          ]
+        },
+        {
+          "frame": "frame_0048.jpg",
+          "timestamp": "47:00",
+          "reason": "黑板左侧补充关于“爻”的定义板书，为当前最完整画面",
+          "keywords": [
+            "爻",
+            "板书完整"
+          ]
+        }
+      ],
+      "dropped_summary": "大量前期的纯讲者画面、板书构建过程中的未完成帧以及与选中帧高度重复的画面被剔除",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0051.jpg",
+          "timestamp": "50:00",
+          "reason": "板书展示了代表三才的‘天、人、地’与卦爻位置的对应关系。",
+          "keywords": [
+            "三才",
+            "爻位"
+          ]
+        },
+        {
+          "frame": "frame_0066.jpg",
+          "timestamp": "65:00",
+          "reason": "板书出现了‘太极生两仪，两仪生四象，四象生八卦’的经典易传语句及阴阳分支图雏形。",
+          "keywords": [
+            "太极",
+            "两仪",
+            "八卦"
+          ]
+        },
+        {
+          "frame": "frame_0071.jpg",
+          "timestamp": "70:00",
+          "reason": "完成了包含太极圆圈及阴阳不断分化的树状结构图解。",
+          "keywords": [
+            "太极图",
+            "阴阳分化"
+          ]
+        },
+        {
+          "frame": "frame_0078.jpg",
+          "timestamp": "77:00",
+          "reason": "板书系统地列出了‘理、气、象、数、占’等核心易学概念及其关联体系。",
+          "keywords": [
+            "理气象数",
+            "占筮"
+          ]
+        },
+        {
+          "frame": "frame_0090.jpg",
+          "timestamp": "89:00",
+          "reason": "在黑板右侧新增了一个代表循环或整体易理的大圆圈图解。",
+          "keywords": [
+            "循环图解",
+            "易理架构"
+          ]
+        },
+        {
+          "frame": "frame_0095.jpg",
+          "timestamp": "94:00",
+          "reason": "展示了本节课最完整的黑板板书，包含所有概念的综合关联与复杂图解。",
+          "keywords": [
+            "综合图解",
+            "易经体系"
+          ]
+        }
+      ],
+      "dropped_summary": "未选帧主要为讲者位置移动、板书书写过程中的不完整中间状态，或板书内容无明显实质性增加的高度重复画面。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0097.jpg",
+          "timestamp": "96:00",
+          "reason": "黑板上有关于'中'、'道'、'天地'等概念的板书，讲者在讲解，板书清晰度较高。",
+          "keywords": [
+            "中",
+            "道",
+            "天地",
+            "健"
+          ]
+        },
+        {
+          "frame": "frame_0098.jpg",
+          "timestamp": "97:00",
+          "reason": "相比上一帧，黑板左侧新增了'大健'等板书，板书内容有变化且较为清晰。",
+          "keywords": [
+            "大健",
+            "中",
+            "道",
+            "天地"
+          ]
+        }
+      ],
+      "dropped_summary": "其余帧与入选帧的板书内容高度重复，仅讲者姿态或位置发生变化，没有提供新的核心信息。",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "102 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

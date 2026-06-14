@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 44,
+  "name": "姤",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/044_姤.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/044_姤.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/044_姤.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_026.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_026.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/44姤",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 134,
+      "char_count": 132,
+      "line_count": 9,
+      "preview": "䷫(巽下/乾上)姤女壯勿用取女音義(姤古豆反薛云古文作遘鄭同/序卦及彖皆云遇也乾宫一世)卦疏(正義曰姤遇也此卦一柔而遇五剛故名為姤施/之於人則是一女而遇五男為壯至甚故戒之曰)(此女壯甚勿/用取"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰姤遇也柔遇剛也注施之於人即女遇男也一女",
+      "start_char": 134,
+      "end_char": 690,
+      "char_count": 554,
+      "line_count": 29,
+      "preview": "彖曰姤遇也柔遇剛也注施之於人即女遇男也一女而遇五男為壯至甚故不可取也勿用取女不可與長也天地相遇品物咸章也注正乃功成也剛遇中正天下大行也注化乃大行也姤之時義大矣哉注凡言義者不盡於所見中有意謂者也"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰天下有風姤后以施命誥四方音義(誥李古報反/鄭作詰起一)",
+      "start_char": 690,
+      "end_char": 813,
+      "char_count": 121,
+      "line_count": 7,
+      "preview": "象曰天下有風姤后以施命誥四方音義(誥李古報反/鄭作詰起一)(反止也/王肅同)疏(正義曰風行天下則无物不遇故為遇象后/以施命誥四方者風行草偃天之威令故人)(君法此以施教/命誥於四方也)"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六繫于金柅貞吉有攸往見凶羸豕孚蹢躅注金者",
+      "start_char": 813,
+      "end_char": 1486,
+      "char_count": 671,
+      "line_count": 39,
+      "preview": "初六繫于金柅貞吉有攸往見凶羸豕孚蹢躅注金者堅剛之物柅者制動之主謂九四也初六處遇之始以一柔而承五剛體夫躁質得遇而通散而無主自縱者也柔之為物不可以不牽臣妾之道不可以不貞故必繫于正應乃得貞吉也若不牽"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二包有魚无咎不利賓注初隂而窮下故稱魚不正",
+      "start_char": 1486,
+      "end_char": 1771,
+      "char_count": 283,
+      "line_count": 17,
+      "preview": "九二包有魚无咎不利賓注初隂而窮下故稱魚不正之隂處遇之始不能逆近者也初自樂來應已之厨非為犯奪故无咎也擅人之物以為已惠義所不為故不利賓也象曰包有魚義不及賓也音義(包本亦作庖同/白交反下同鄭)(百交"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三臀无膚其行次且厲无大咎注處下體之極而二",
+      "start_char": 1771,
+      "end_char": 2036,
+      "char_count": 263,
+      "line_count": 17,
+      "preview": "九三臀无膚其行次且厲无大咎注處下體之極而二據於初不為已乗居不獲安行无其應不能牽據以固所處故曰臀无膚其行次且也然履得其位非為妄處不遇其時故使危厲災非已招是以无大咎也象曰其行次且行未牽也疏(正義曰"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四包无魚起凶注二有其魚故失之也无民而動失",
+      "start_char": 2036,
+      "end_char": 2162,
+      "char_count": 124,
+      "line_count": 7,
+      "preview": "九四包无魚起凶注二有其魚故失之也无民而動失應而作是以凶也象曰无魚之凶逺民也音義(逺袁/萬反)疏(正義曰庖無魚者二擅其應故曰庖無魚也庖之无魚/則是无民之義也起凶者起動也无民而動失應而作)(是以凶"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五以杞包瓜含章有隕自天注杞之為物生於肥地",
+      "start_char": 2162,
+      "end_char": 2690,
+      "char_count": 526,
+      "line_count": 29,
+      "preview": "九五以杞包瓜含章有隕自天注杞之為物生於肥地者也包瓜為物繫而不食者也九五履得尊位而不遇其應得地而不食含章而未發不遇其應命未流行然處得其所體剛居中志不舍命不可傾隕故曰有隕自天也象曰九五含章中正也有"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九姤其角吝无咎注進之於極无所復遇遇角而已",
+      "start_char": 2690,
+      "end_char": 2900,
+      "char_count": 210,
+      "line_count": 13,
+      "preview": "上九姤其角吝无咎注進之於極无所復遇遇角而已故曰姤其角也進而无遇獨恨而已不與物爭其道不害故无凶咎也象曰姤其角上窮吝也音義(復扶又反/爭爭鬬之)(爭下/卦同)疏(正義曰姤其角者角者最處體上上九進之"
+    }
+  ]
+}

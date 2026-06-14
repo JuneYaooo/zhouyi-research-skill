@@ -1,0 +1,16 @@
+{
+  "lesson": "p12",
+  "output_lesson": "p12_filtered",
+  "frames_root": "visual_frames_filtered",
+  "frame_count": 46,
+  "frame_interval_seconds": 120,
+  "outputs": [
+    "visual_analysis_filtered/p12_filtered_frames_01.md",
+    "visual_analysis_filtered/p12_filtered_frames_02.md",
+    "visual_analysis_filtered/p12_filtered_frames_03.md",
+    "visual_analysis_filtered/p12_filtered_frames_04.md",
+    "visual_analysis_filtered/p12_filtered_frames_05.md",
+    "visual_analysis_filtered/p12_filtered_frames_06.md"
+  ],
+  "combined": "visual_analysis_filtered/p12_filtered_visual_analysis.md"
+}

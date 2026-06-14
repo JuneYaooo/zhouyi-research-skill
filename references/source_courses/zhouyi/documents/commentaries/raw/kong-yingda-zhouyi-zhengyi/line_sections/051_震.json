@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 51,
+  "name": "震",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/051_震.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/051_震.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/051_震.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_028.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_028.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/51震",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 891,
+      "char_count": 889,
+      "line_count": 47,
+      "preview": "䷲(震下/震上)震亨注懼以成則是以亨震來虩虩笑言啞啞注震之爲義威至而後乃懼也故曰震來虩虩恐懼之貎也震者驚駭怠惰以肅解慢者也故震來虩虩恐致福也笑言啞啞後有則也震驚百里不喪匕鬯注威震驚乎百里則是可"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰震亨震來虩虩恐致福也笑言啞啞後有則也震",
+      "start_char": 891,
+      "end_char": 1258,
+      "char_count": 365,
+      "line_count": 21,
+      "preview": "彖曰震亨震來虩虩恐致福也笑言啞啞後有則也震驚百里驚逺而懼邇也注威震驚乎百里則惰者懼於近也出可以守宗廟社稷以爲祭主也注明所以堪長子之義也不喪匕鬯則已出可以守宗廟音義(長之丈/反已音)(紀/)疏("
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰洊雷震君子以恐懼脩省音義(洊在薦反徐/又在悶反)疏(正/義)",
+      "start_char": 1258,
+      "end_char": 1382,
+      "char_count": 122,
+      "line_count": 5,
+      "preview": "象曰洊雷震君子以恐懼脩省音義(洊在薦反徐/又在悶反)疏(正/義)(曰洊雷震者洊者重也因仍也雷相因仍乃為威震也/此是重震之卦故曰洊雷震也君子以恐懼脩省者君)(子恒自戰戰兢兢不敢懈惰今見天之怒畏雷"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九震來虩虩後笑言啞啞吉注體夫剛德爲卦之先",
+      "start_char": 1382,
+      "end_char": 1660,
+      "char_count": 276,
+      "line_count": 15,
+      "preview": "初九震來虩虩後笑言啞啞吉注體夫剛德爲卦之先能以恐懼脩其德也象曰震來虩虩恐致福也笑言啞啞後有則也疏(正義曰初九剛陽之徳為一卦之先剛/則不闇於幾先則能有前識故處震驚)(之始能以恐懼自脩而𫉬其吉故曰"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二震來厲億喪貝躋于九陵勿逐七日得注震之為",
+      "start_char": 1660,
+      "end_char": 2139,
+      "char_count": 477,
+      "line_count": 29,
+      "preview": "六二震來厲億喪貝躋于九陵勿逐七日得注震之為義威駭怠解肅整惰慢者也初幹其任而二乘之震來則危喪其資貨亡其所處矣故曰震來厲億喪貝億辭也貝資貨糧用之屬也犯逆受戮无應而行行无所舎威嚴大行物莫之納无糧而走"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三震蘇蘇震行无眚注不當其位位非所處故懼蘇",
+      "start_char": 2139,
+      "end_char": 2374,
+      "char_count": 233,
+      "line_count": 13,
+      "preview": "六三震蘇蘇震行无眚注不當其位位非所處故懼蘇蘇也而无乗剛之逆故可以懼行而无眚也象曰震蘇蘇位不當也音義(蘇蘇疑懼貌王肅云躁動貌鄭云不/安也馬云尸禄素餐貌眚生領反)疏(正義曰蘇蘇畏懼不安之貌六三居不"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四震遂泥注處四隂之中居恐懼之時為衆隂之主",
+      "start_char": 2374,
+      "end_char": 2573,
+      "char_count": 197,
+      "line_count": 11,
+      "preview": "九四震遂泥注處四隂之中居恐懼之時為衆隂之主宜勇其身以安於衆若其震也遂困難矣履夫不正不能除恐使物安已德未光也象曰震遂泥未光也音義(泥乃計反下同荀夲遂作/隊泥音乃低反難乃旦反)疏(正義曰九四處四隂"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五震徃來厲億无喪有事注徃則无應來則乘剛恐",
+      "start_char": 2573,
+      "end_char": 2849,
+      "char_count": 274,
+      "line_count": 17,
+      "preview": "六五震徃來厲億无喪有事注徃則无應來則乘剛恐而徃來不免於危夫處震之時而得尊位斯乃有事之機也而懼徃來將喪其事故曰億无喪有事也象曰震徃來厲危行也其事在中大无喪也注大則无喪徃來乃危也疏(正義曰震徃來厲"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六震索索視矍矍征凶震不于其躬于其鄰无咎㛰",
+      "start_char": 2849,
+      "end_char": 3325,
+      "char_count": 476,
+      "line_count": 27,
+      "preview": "上六震索索視矍矍征凶震不于其躬于其鄰无咎㛰媾有言注處震之極極震者也居震之極求中未得故懼而索索視而矍矍无所安親也已處動極而復征焉凶其宜也若恐非已造彼動故懼懼鄰而戒合於備豫故无咎也極懼相疑故雖㛰媾"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 24,
+  "name": "復",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/024_復.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/024_復.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/024_復.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_005.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_005.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷05",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 445,
+      "char_count": 443,
+      "line_count": 41,
+      "preview": "䷗(震下/坤上)復亨何妥曰復者歸本之名羣隂剥陽至於幾盡一陽來下故稱反復陽氣復反而得交通故云復亨也出入无疾朋來无咎虞翻曰謂出震成乾入巽成坤坎為疾十二消息不見坎象故出入无疾兌為朋在内稱來五隂從初初"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰復亨",
+      "start_char": 445,
+      "end_char": 950,
+      "char_count": 503,
+      "line_count": 53,
+      "preview": "彖曰復亨虞翻曰陽息坤與姤旁通剛反交初故亨剛反動而以順行虞翻曰剛從艮入坤從反震故曰反動坤順震行故而以順行陽不從上來反初故不言剛自外來是以眀不遠之復入坤出震義也是以出入无疾朋來无咎侯果曰陽上出君子"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雷在地中復先王以至日閉關商旅不行后不省",
+      "start_char": 950,
+      "end_char": 1174,
+      "char_count": 222,
+      "line_count": 21,
+      "preview": "象曰雷在地中復先王以至日閉關商旅不行后不省方虞翻曰先王謂乾初至日冬至之日坤闔為閉關巽為商旅為近利市三倍姤巽伏初故商旅不行姤象曰后以施命誥四方今隱復下故后不省方復為陽始姤則隂始天地之始隂陽之首已"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九不遠復无祇悔元吉",
+      "start_char": 1174,
+      "end_char": 1291,
+      "char_count": 115,
+      "line_count": 13,
+      "preview": "初九不遠復无祇悔元吉崔憬曰從坤反震而變此爻不遠復也復而有應故獲元吉也象曰不遠之復以修身也侯果曰祇大也往被隂剥所以有悔覺非遠復故无大咎以此修身顔子之分矣"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二休復吉象曰休復之吉以下仁也",
+      "start_char": 1291,
+      "end_char": 1346,
+      "char_count": 53,
+      "line_count": 5,
+      "preview": "六二休復吉象曰休復之吉以下仁也王弼曰得位居中比初之上而附順之下仁之謂也旣處中位親仁善鄰復之休也"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三頻復厲无咎",
+      "start_char": 1346,
+      "end_char": 1454,
+      "char_count": 106,
+      "line_count": 13,
+      "preview": "六三頻復厲无咎虞翻曰頻蹙也三失位故頻復厲動而之正故无咎也象曰頻復之厲義无咎也侯果曰處震之極以隂居陽懼其將危頻蹙而復履危反道義亦无咎也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四中行獨復象曰中行獨復以從道也",
+      "start_char": 1454,
+      "end_char": 1549,
+      "char_count": 93,
+      "line_count": 9,
+      "preview": "六四中行獨復象曰中行獨復以從道也虞翻曰中謂初震為行初一陽爻故稱獨四得正應初故曰中行獨復以從道也俗説以四位在五隂之中而獨應復非也四在外體又非内象不在二五何得稱中行耳"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五敦復无悔象曰敦復无悔中以自考也",
+      "start_char": 1549,
+      "end_char": 1636,
+      "char_count": 85,
+      "line_count": 7,
+      "preview": "六五敦復无悔象曰敦復无悔中以自考也侯果曰坤為厚載故曰敦復體柔居剛无應失位所以有悔能自考省動不失中故曰无悔矣"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六迷復凶有災眚",
+      "start_char": 1636,
+      "end_char": 2079,
+      "char_count": 443,
+      "line_count": 47,
+      "preview": "上六迷復凶有災眚虞翻曰坤㝠為迷高而无應故凶五變正時坎為災眚故有災眚也用行師終有大敗以其國君凶虞翻曰三復位時而體師象故用行師隂逆不順坤為死喪坎流血故終有大敗姤乾為君滅藏於坤坤為異邦故國君凶矣○荀"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 3,
+  "name": "屯",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/003_屯.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/003_屯.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/003_屯.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_014.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_014.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/03屯",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 299,
+      "char_count": 297,
+      "line_count": 17,
+      "preview": "䷂(震下/坎上)屯元亨利貞注剛柔始交是以屯也不交則否故屯乃大亨也大亨則无險故利貞勿用有攸徃注徃益屯也利建侯注得主則定音義(屯張倫反難也盈也坎宫二/世卦否備鄙反定本亦作寧)疏(正義曰屯難也剛柔始"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰屯剛柔始交而難生動乎險中大亨貞注始於險",
+      "start_char": 299,
+      "end_char": 1130,
+      "char_count": 829,
+      "line_count": 43,
+      "preview": "彖曰屯剛柔始交而難生動乎險中大亨貞注始於險難至於大亨而後全正故曰屯元亨利貞雷雨之動滿盈注雷雨之動乃得滿盈皆剛柔始交之所爲天造草昧宜建侯而不寧注屯體不寧故利建侯也屯者天地造始之時也造物之始始於㝠"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雲雷屯君子以經綸注君子經綸之時疏(正義曰/經謂經)",
+      "start_char": 1130,
+      "end_char": 1265,
+      "char_count": 133,
+      "line_count": 7,
+      "preview": "象曰雲雷屯君子以經綸注君子經綸之時疏(正義曰/經謂經)(緯綸謂繩綸言君子法此屯象有爲之時以經綸天下/約束於物故云君子以經綸也姚信云綸謂緯也以織)(綜經緯此君子之事非其義也劉表/鄭𤣥云以綸爲論字"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九磐桓利居貞利建侯注處屯之初動則難生不可",
+      "start_char": 1265,
+      "end_char": 1821,
+      "char_count": 554,
+      "line_count": 33,
+      "preview": "初九磐桓利居貞利建侯注處屯之初動則難生不可以進故磐桓也處此時也其利安在不唯居貞建侯乎夫息亂以靜守靜以侯安民在正𢎞正在謙屯難之世陰求於陽弱求於强民思其主之時也初處其首而又下焉爻備斯義宜其得民也象"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二屯如邅如乘馬班如匪宼婚媾女子貞不字十年",
+      "start_char": 1821,
+      "end_char": 2596,
+      "char_count": 773,
+      "line_count": 43,
+      "preview": "六二屯如邅如乘馬班如匪宼婚媾女子貞不字十年乃字注志在乎五不從於初屯難之時正道未行與初相近而不相得困於侵害故屯邅也時方屯難正道未通渉逺而行難可以進故曰乘馬班如也宼謂初也无初之難則與五婚矣故曰匪宼"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三卽鹿无虞惟入于林中君子幾不如舍徃吝注三",
+      "start_char": 2596,
+      "end_char": 3310,
+      "char_count": 712,
+      "line_count": 39,
+      "preview": "六三卽鹿无虞惟入于林中君子幾不如舍徃吝注三既近五而无宼難四雖比五其志在初不妨已路可以進而无屯邅也見路之易不揆其志五應在二徃必不納何異无虞以從禽乎雖見其禽而无其虞徒入于林中其可𫉬乎幾辭也夫君子之"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四乘馬班如求婚媾徃吉无不利注二雖比初執貞",
+      "start_char": 3310,
+      "end_char": 3514,
+      "char_count": 202,
+      "line_count": 13,
+      "preview": "六四乘馬班如求婚媾徃吉无不利注二雖比初執貞不從不害已志者也求與合好徃必見納矣故曰徃吉无不利象曰求而徃明也注見彼之情状也音義(好呼/報反)(下/同)疏(正義曰六四應初故乘馬也慮二妨巳路故初時/班"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五屯其膏小貞吉大貞凶注處屯難之時居尊位之",
+      "start_char": 3514,
+      "end_char": 3807,
+      "char_count": 291,
+      "line_count": 17,
+      "preview": "九五屯其膏小貞吉大貞凶注處屯難之時居尊位之上不能恢𢎞博施无物不與拯濟㣲滯亨于羣小而繫應在二屯難其膏非能光其施者也固志同好不容他問小貞之吉大貞之凶象曰屯其膏施未光也音義(恢/苦)(回反大也施式支"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六乘馬班如泣血漣如注處險難之極下无應援進",
+      "start_char": 3807,
+      "end_char": 4036,
+      "char_count": 229,
+      "line_count": 13,
+      "preview": "上六乘馬班如泣血漣如注處險難之極下无應援進无所適雖比於五五屯其膏不與相得居不獲安行无所適窮困闉厄无所委仰故泣血漣如象曰泣血漣如何可長也音義(漣音連說文云泣下也援于眷反又音/袁闉音因塞也春秋傳云"
+    }
+  ]
+}

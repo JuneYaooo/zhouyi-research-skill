@@ -1,0 +1,48 @@
+{
+  "courses": [
+    {
+      "id": "course-001",
+      "name": "周易",
+      "quality": {
+        "counts": {
+          "lessons": 6,
+          "concepts": 10,
+          "topics": 4,
+          "methods": 5,
+          "quotes": 0,
+          "evidence": 388,
+          "study_paths": 6,
+          "boundaries": 5
+        },
+        "missing_recommended_fields": [
+          "quotes"
+        ],
+        "status": "usable"
+      }
+    },
+    {
+      "id": "course-002",
+      "name": "林義正《易經》解讀",
+      "quality": {
+        "counts": {
+          "lessons": 14,
+          "concepts": 0,
+          "topics": 0,
+          "methods": 0,
+          "quotes": 0,
+          "evidence": 200,
+          "study_paths": 0,
+          "boundaries": 0
+        },
+        "missing_recommended_fields": [
+          "concepts",
+          "topics",
+          "methods",
+          "quotes",
+          "study_paths"
+        ],
+        "status": "usable"
+      }
+    }
+  ]
+}

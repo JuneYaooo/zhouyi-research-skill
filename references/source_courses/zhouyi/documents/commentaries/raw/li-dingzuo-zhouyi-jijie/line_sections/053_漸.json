@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 53,
+  "name": "漸",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/053_漸.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/053_漸.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/053_漸.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_011.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_011.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷11",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 96,
+      "char_count": 94,
+      "line_count": 9,
+      "preview": "䷴(艮下/巽上)漸女歸吉利貞虞翻曰否三之四女謂四歸嫁也坤三之四承五進得位往有功反成歸妹兊女歸吉初上失位故利貞可以正邦也"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰漸之進也女歸吉也",
+      "start_char": 96,
+      "end_char": 338,
+      "char_count": 240,
+      "line_count": 25,
+      "preview": "彖曰漸之進也女歸吉也虞翻曰三進四得位隂陽體正故吉也進得位往有功也虞翻曰功謂五四進承五故往有功巽為進也進以正可以正邦也其位剛得中也虞翻曰謂初已變為家人四進已正而上不正三動成坤為邦上來反三故進以正"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰山上有木漸君子以居賢德善俗",
+      "start_char": 338,
+      "end_char": 427,
+      "char_count": 87,
+      "line_count": 7,
+      "preview": "象曰山上有木漸君子以居賢德善俗虞翻曰君子謂否乾乾為賢德坤隂小人柔弱為俗乾四之坤為艮為居以陽善隂故以居賢德善俗也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六鴻漸于干小子厲有言无咎",
+      "start_char": 427,
+      "end_char": 575,
+      "char_count": 146,
+      "line_count": 15,
+      "preview": "初六鴻漸于干小子厲有言无咎虞翻曰鴻大鴈也離五鴻漸進也小水從山流下稱干艮為山為小徑坎水流下山故鴻漸于干也艮為小子初失位故厲變得正三動受上成震震為言故小子厲有言无咎也象曰小子之厲義无咎也虞翻曰動而"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二鴻漸于磐飲食衎衎吉",
+      "start_char": 575,
+      "end_char": 667,
+      "char_count": 90,
+      "line_count": 11,
+      "preview": "六二鴻漸于磐飲食衎衎吉虞翻曰艮為山石坎為聚聚石稱磐初已之正體噬嗑食坎水陽物竝在頤中故飲食衎衎得正應五故吉象曰飲食衎衎不素飽也虞翻曰素空也承三應五故不素飽"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三鴻漸于陸",
+      "start_char": 667,
+      "end_char": 1023,
+      "char_count": 354,
+      "line_count": 43,
+      "preview": "九三鴻漸于陸虞翻曰高平稱陸謂初已變坎水為平三動之坤故鴻漸于陸夫征不復虞翻曰謂初已之正三動成震震為征為夫而體復象坎陽死坤中坎象不見故夫征不復也婦孕不育凶虞翻曰孕妊娠也育生也巽為婦離為孕三動成坤離"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四鴻漸于木或得其桷无咎",
+      "start_char": 1023,
+      "end_char": 1234,
+      "char_count": 209,
+      "line_count": 21,
+      "preview": "六四鴻漸于木或得其桷无咎虞翻曰巽為木桷椽也方者謂之桷巽為交為長木艮為小木坎為脊離為麗小木麗長木巽繩束之象脊之形椽桷象也故或得其桷得位順五故无咎四已承五又顧得三故或得其桷也矣象曰或得其桷順以巽也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五鴻漸于陵婦三歲不孕",
+      "start_char": 1234,
+      "end_char": 1403,
+      "char_count": 167,
+      "line_count": 19,
+      "preview": "九五鴻漸于陵婦三歲不孕虞翻曰陵丘婦謂四也三動受上時而四體半艮山故稱陵巽為婦離為孕坎為歲三動離壞故婦三歲不孕終莫之勝吉虞翻曰莫无勝陵也得正居中故莫之勝吉上終變之三成旣濟定坎為心故象曰得所願也象曰"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九鴻漸于陸",
+      "start_char": 1403,
+      "end_char": 1754,
+      "char_count": 351,
+      "line_count": 37,
+      "preview": "上九鴻漸于陸虞翻曰陸謂三也三坎為平變而成坤故稱陸也其羽可用為儀吉虞翻曰謂三變受成旣濟與家人彖同義上之二得正離為鳥故其羽可用為儀吉三動失位坎為亂乾四止坤象曰不可亂彖曰進以正邦為此爻發也三已得位又"
+    }
+  ]
+}

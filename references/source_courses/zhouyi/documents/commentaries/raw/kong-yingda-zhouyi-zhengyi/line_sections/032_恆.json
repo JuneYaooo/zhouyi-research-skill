@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 32,
+  "name": "恆",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/032_恆.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/032_恆.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/032_恆.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_022.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_022.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/32恆",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 470,
+      "char_count": 468,
+      "line_count": 25,
+      "preview": "䷟(巽下/震上)恒亨无咎利貞注恒而亨以濟三事也恒之爲道亨乃无咎也恒通无咎乃利正也利有攸往注各得所恒脩其常道終則有始往而无違故利有攸往也音義(恒如/字久)(也震宫/三世卦)疏(正義曰恒亨无咎利貞"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰恒久也剛上而柔下注剛尊柔卑得其序也雷風",
+      "start_char": 470,
+      "end_char": 1490,
+      "char_count": 1018,
+      "line_count": 55,
+      "preview": "彖曰恒久也剛上而柔下注剛尊柔卑得其序也雷風相與注長陽長陰能相成也巽而動注動无違也剛柔皆應注不孤媲也恒注皆可久之道恒亨无咎利貞久於其道也注道得所久則常通无咎而利正也天地之道恒久而不巳也注得其所久"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰雷風恒注長陽長陰合而相與可久之道也君子",
+      "start_char": 1490,
+      "end_char": 1605,
+      "char_count": 113,
+      "line_count": 7,
+      "preview": "象曰雷風恒注長陽長陰合而相與可久之道也君子以立不易方注得其所久故不易也疏(正義曰雷風相/與爲恒已如彖)(釋君子以立不易方者君子立身得其/恒久之道故不改易其方方猶道也)"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六浚恒貞凶无攸利注處恒之初最處卦底始求深",
+      "start_char": 1605,
+      "end_char": 1851,
+      "char_count": 244,
+      "line_count": 15,
+      "preview": "初六浚恒貞凶无攸利注處恒之初最處卦底始求深者也求深窮底令物无餘緼漸以至此物猶不堪而況始求深者乎以此爲恒凶正害德无施而利也象曰浚恒之凶始求深也音義(浚荀潤反深也鄭作濬令力/呈反縕紆粉反廣雅云積也"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二悔亡注雖失其位恒位於中可以消悔也象曰九",
+      "start_char": 1851,
+      "end_char": 1926,
+      "char_count": 73,
+      "line_count": 5,
+      "preview": "九二悔亡注雖失其位恒位於中可以消悔也象曰九二悔亡能久中也疏(正義曰失位故稱悔居中故悔亡/也象曰能久中者處恒故能久位)(在於中所/以消悔也)"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三不恒其德或承之羞貞吝注處三陽之中居下體",
+      "start_char": 1926,
+      "end_char": 2296,
+      "char_count": 368,
+      "line_count": 21,
+      "preview": "九三不恒其德或承之羞貞吝注處三陽之中居下體之上處上體之下上不全尊下不全卑中不在體體在乎恒而分无所定无恒者也德行无恒自相違錯不可致詰故或承之羞也施德於斯物莫之納鄙賤甚矣故曰貞吝也象曰不恒其德无所"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四田无禽注恒於非位雖勞无𫉬也象曰久非其位",
+      "start_char": 2296,
+      "end_char": 2429,
+      "char_count": 131,
+      "line_count": 7,
+      "preview": "九四田无禽注恒於非位雖勞无𫉬也象曰久非其位安得禽也疏(正義曰田者田獵也以譬有事也无禽者/田獵不𫉬以喩有事无功也恒於非位故)(勞而無功也象曰久非其位安得禽者在恒而/失位是久非其位田獵而无所𫉬是安"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五恒其德貞婦人吉夫子凶注居得尊位爲恒之主",
+      "start_char": 2429,
+      "end_char": 2652,
+      "char_count": 221,
+      "line_count": 13,
+      "preview": "六五恒其德貞婦人吉夫子凶注居得尊位爲恒之主不能制義而係應在二用心專貞從唱而已婦人之吉夫子之凶也象曰婦人貞吉從一而終也夫子制義從婦凶也疏(正義曰恒其德貞者六五係應在二不能傍/及他人是恒常貞一其德"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六振恒凶注夫靜爲躁君安爲動主故安者上之所",
+      "start_char": 2652,
+      "end_char": 2842,
+      "char_count": 190,
+      "line_count": 11,
+      "preview": "上六振恒凶注夫靜爲躁君安爲動主故安者上之所處也靜者可久之道也處卦之上居動之極以此爲恒无施而得也象曰振恒在上大无功也音義(振之刃反/馬云動也)(鄭云搖落也張/作震夫音扶)疏(正義曰振恒凶者振動也"
+    }
+  ]
+}

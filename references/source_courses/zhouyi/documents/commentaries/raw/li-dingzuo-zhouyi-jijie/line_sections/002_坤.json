@@ -1,0 +1,126 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 2,
+  "name": "坤",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/002_坤.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/002_坤.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/002_坤.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_002.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_002.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷02",
+  "section_count": 11,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 374,
+      "char_count": 372,
+      "line_count": 33,
+      "preview": "䷁(坤下/坤上)坤元亨利牝馬之貞干寳曰隂氣之始婦德之常故稱元與乾合德故稱亨行天者莫若龍行地者莫若馬故乾以龍繇坤以馬象也坤隂類故稱利牝馬之貞矣○虞翻曰謂隂極陽生乾流坤形坤含光大凝乾之元終於坤亥出"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰至哉坤元",
+      "start_char": 374,
+      "end_char": 1382,
+      "char_count": 1006,
+      "line_count": 115,
+      "preview": "彖曰至哉坤元九家易曰謂乾氣至坤萬物資受而以生也坤者純隂配乾生物亦善之始地之象也故又歎言至美萬物資生九家易曰謂萬一千五百二十策皆受始於乾由坤而生也策生於坤猶萬物成形出乎地也乃順承天劉瓛曰萬物資生"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰地勢坤",
+      "start_char": 1382,
+      "end_char": 1500,
+      "char_count": 116,
+      "line_count": 13,
+      "preview": "象曰地勢坤王弼曰地形不順矣○宋衷曰地有上下九等之差故以形勢言其性也君子以厚德載物虞翻曰勢力也君子謂乾陽為德動在坤下君子之德車故厚德載物老子曰勝人者有力也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六履霜堅冰至",
+      "start_char": 1500,
+      "end_char": 1854,
+      "char_count": 352,
+      "line_count": 33,
+      "preview": "初六履霜堅冰至干寳曰重隂故稱六剛柔相推故生變占變故有爻繋曰爻者言乎變者也故易繋辭皆稱九六也陽數奇隂數偶是以乾用一也坤用二也隂氣在初五月之時自姤來也隂氣始動乎三泉之下言隂氣動矣則必至於履霜履霜則"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二直方大",
+      "start_char": 1854,
+      "end_char": 2176,
+      "char_count": 320,
+      "line_count": 35,
+      "preview": "六二直方大荀爽曰大者陽也二應五五下動之則應陽出直布陽於四方不習无不利荀爽曰物唱乃和不敢先有所習陽之所唱從而和之无不利也○干寳曰隂氣在二六月之時自遯來也隂出地上佐陽成物臣道也妻道也臣之事君妻之事"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三含章可貞",
+      "start_char": 2176,
+      "end_char": 2539,
+      "char_count": 361,
+      "line_count": 39,
+      "preview": "六三含章可貞虞翻曰貞正也以隂包陽故含章三失位發得正故可貞也或從王事无成有終虞翻曰謂三已發成泰乾為主坤為事震為從故或從王事地道无成而有終故无成有終○干寳曰隂氣在三七月之時自否來也陽降在四三公位也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四括囊无咎无譽",
+      "start_char": 2539,
+      "end_char": 2728,
+      "char_count": 187,
+      "line_count": 19,
+      "preview": "六四括囊无咎无譽虞翻曰括結也謂泰反成否坤為囊艮為手巽為繩故括囊在外多咎也得位承五繋於包桑故无咎隂在二多譽而遠在四故无譽○干寳曰隂氣在四八月之時自觀來也天地將閉賢人必隱懷智茍容以觀時舋此蓋甯戚蘧"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五黃裳元吉",
+      "start_char": 2728,
+      "end_char": 2989,
+      "char_count": 259,
+      "line_count": 25,
+      "preview": "六五黃裳元吉干寳曰隂氣在五九月之時自剝來也剝者反常道也黃中之色裳下之飾元善之長也中美能黃上美為元下美則裳隂登於五柔居尊位若成昭之主周霍之臣也百官總已專斷萬幾雖情體信順而貌近僭疑周公其猶病諸言必"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六龍戰于野",
+      "start_char": 2989,
+      "end_char": 3434,
+      "char_count": 443,
+      "line_count": 43,
+      "preview": "上六龍戰于野荀爽曰消息之位坤在於亥下有伏乾為其兼於陽故稱龍也其血𤣥黃九家易曰實本坤體未離其類故稱血焉血以喻隂也𤣥黃天地之雜言乾坤合居也○侯果曰坤十月卦也乾位西北又當十月隂窮於亥窮隂薄陽所以戰也"
+    },
+    {
+      "section_id": "yong_liu",
+      "label": "用六",
+      "heading": "用六利永貞",
+      "start_char": 3434,
+      "end_char": 3581,
+      "char_count": 145,
+      "line_count": 15,
+      "preview": "用六利永貞干寳曰隂體其順臣守其柔所以秉義之和履貞之幹唯有推變終歸於正是周公始於負扆南面以先王道卒於復子眀辟以終臣節故曰利永貞也矣象曰用六永貞以大終也侯果曰用六妻道也臣道也利在長正矣不長正則不能"
+    },
+    {
+      "section_id": "wenyan",
+      "label": "文言传",
+      "heading": "文言曰",
+      "start_char": 3581,
+      "end_char": 5662,
+      "char_count": 2081,
+      "line_count": 233,
+      "preview": "文言曰何妥曰坤文言唯一章者以一心奉順於主也坤至柔荀爽曰純隂至順故柔也而動也剛九家易曰坤一變而成震隂動生陽故動也剛至靜而德方荀爽曰坤性至靜得陽而動布於四方也後得主而有常虞翻曰坤隂先迷後順得常陽出"
+    }
+  ]
+}

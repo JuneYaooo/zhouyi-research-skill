@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 52,
+  "name": "艮",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/052_艮.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/052_艮.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/052_艮.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_028.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_028.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/52艮",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 729,
+      "char_count": 727,
+      "line_count": 43,
+      "preview": "䷳(艮下/艮上)艮其背注目无患也不獲其身注所止在後故不得其身也行其庭不見其人注相背故也无咎注凡物對面而不相通否之道也艮者止而不相交通之卦也各止而不相與何得无咎唯不相見乃可也施止於背不隔物欲得其"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰艮止也時止則止時行則行動静不失其時其道",
+      "start_char": 729,
+      "end_char": 1279,
+      "char_count": 548,
+      "line_count": 31,
+      "preview": "彖曰艮止也時止則止時行則行動静不失其時其道光明注止道不可常用必施於不可以行適於其時道乃光明也艮其止止其所也注易背曰止以明背即止也施止不可於面施背乃可也施止於止不施止於行得其所矣故曰艮其止止其所"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰兼山艮君子以思不出其位注各止其所不侵害",
+      "start_char": 1279,
+      "end_char": 1387,
+      "char_count": 106,
+      "line_count": 5,
+      "preview": "象曰兼山艮君子以思不出其位注各止其所不侵害也疏(正義曰兼山艮者兩山兼重謂之兼山也直置一/山已能鎮止今兩山重疊止義彌大故曰兼山艮)(也君子以思不出其位者止之為義各止其所/故君子於此之時思慮所及不"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六艮其趾无咎利永貞注處止之初行无所之故止",
+      "start_char": 1387,
+      "end_char": 1576,
+      "char_count": 187,
+      "line_count": 11,
+      "preview": "初六艮其趾无咎利永貞注處止之初行无所之故止其趾乃得无咎至静而定故利永貞象曰艮其趾未失正也音義(趾如字/荀作止)疏(正義曰艮其趾无咎者趾足也初/處體下故謂之足居止之初行无)(所適止其足而不行乃得"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二艮其腓不拯其隨其心不快注隨謂趾也止其腓",
+      "start_char": 1576,
+      "end_char": 1866,
+      "char_count": 288,
+      "line_count": 17,
+      "preview": "六二艮其腓不拯其隨其心不快注隨謂趾也止其腓故其趾不拯也腓體躁而處止既不得拯其隨又不能退聴安静故其心不快也象曰不拯其隨未退聴也音義(腓符非反本又作肥義/與咸卦同快苦夬反)疏(正義曰艮其腓不極其隨"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三艮其限列其夤厲薰心注限身之中也三當兩象",
+      "start_char": 1866,
+      "end_char": 2317,
+      "char_count": 449,
+      "line_count": 27,
+      "preview": "九三艮其限列其夤厲薰心注限身之中也三當兩象之中故曰艮其限夤當中脊之肉也止加其身中體而分故列其夤而憂危薰心也艮之為義各止於其所上下不相與至中則列矣列加其夤危莫甚焉危亡之憂乃薰灼其心也施止體中其體"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四艮其身无咎注中上稱身履得其位止求諸身得",
+      "start_char": 2317,
+      "end_char": 2656,
+      "char_count": 337,
+      "line_count": 17,
+      "preview": "六四艮其身无咎注中上稱身履得其位止求諸身得其所處故不陷於咎也象曰艮其身止諸躬也注自止其躬不分全體疏(正義曰艮其身无咎者中上稱身六/四居止之時已入上體履得其位止)(求諸身不䧟於咎故曰艮其身无咎也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五艮其輔言有序悔亡注施止於輔以處於中故口",
+      "start_char": 2656,
+      "end_char": 2800,
+      "char_count": 142,
+      "line_count": 9,
+      "preview": "六五艮其輔言有序悔亡注施止於輔以處於中故口无擇言能亡其悔也象曰艮其輔以中正也注能用中正故言有序也疏(正義曰艮其輔言有序悔亡者輔頰/車也能止於輔頰也以處其中故口)(无擇言也言有倫序能亡其悔故曰艮"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九敦艮吉注居止之極極止者也敦重在上不䧟非",
+      "start_char": 2800,
+      "end_char": 2942,
+      "char_count": 142,
+      "line_count": 9,
+      "preview": "上九敦艮吉注居止之極極止者也敦重在上不䧟非妄宜其吉也象曰敦艮之吉以厚終也疏(正義曰敦艮/吉者敦厚也)(上九居艮之極極止者也在上能用敦厚以自止不䧟/非妄宜其吉也故曰敦艮吉也象曰以厚終者言上九)("
+    }
+  ]
+}

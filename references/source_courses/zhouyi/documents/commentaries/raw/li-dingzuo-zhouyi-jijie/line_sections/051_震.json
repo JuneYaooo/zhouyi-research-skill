@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 51,
+  "name": "震",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/051_震.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/051_震.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/051_震.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_010.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_010.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷10",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 375,
+      "char_count": 373,
+      "line_count": 39,
+      "preview": "䷲(震下/震上)震亨鄭𤣥曰震為雷雷動物之氣也雷之發聲猶人君出政敎以動中國之人也故謂之震人君有善聲敎則嘉㑹之禮通矣震來虩虩虞翻曰臨二之四天地交故通虩虩謂四也來應初命四變而來應已四失位多懼故虩虩之"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰震亨震來虩虩恐致福也",
+      "start_char": 375,
+      "end_char": 687,
+      "char_count": 310,
+      "line_count": 33,
+      "preview": "彖曰震亨震來虩虩恐致福也虞翻曰懼變承五應初故恐致福也笑言啞啞後有則也虞翻曰則法也坎為則也震驚百里驚遠而懼邇也虞翻曰遠謂四近謂初震為百謂四出驚遠初應懼近也出可以守宗廟社稷以為祭主也虞翻曰為五出之"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰洊雷震君子以恐懼修省",
+      "start_char": 687,
+      "end_char": 753,
+      "char_count": 64,
+      "line_count": 7,
+      "preview": "象曰洊雷震君子以恐懼修省虞翻曰君子謂臨二二出之坤四體以修身坤為身二之四以陽照坤故以恐懼修省老子曰修之身德乃眞也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九震來虩虩後笑言啞啞吉",
+      "start_char": 753,
+      "end_char": 900,
+      "char_count": 145,
+      "line_count": 17,
+      "preview": "初九震來虩虩後笑言啞啞吉虞翻曰虩虩謂四也初位在下故言後笑啞啞得位吉故也○干寳曰得震之正首震之象者震來虩虩羑里之厄也笑言啞啞後受方國也象曰震來虩虩恐致福也虞翻曰陽稱福笑言啞啞後有則也虞翻曰得正故"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二震來厲億喪貝躋于九陵勿逐七日得",
+      "start_char": 900,
+      "end_char": 1226,
+      "char_count": 324,
+      "line_count": 29,
+      "preview": "六二震來厲億喪貝躋于九陵勿逐七日得虞翻曰厲危也乘剛故厲億惜辭也坤為喪三動離為蠃蚌故稱貝在艮山下故稱陵震為足足乘初九故躋于九陵震為逐謂四已體復象故喪且勿逐三動時離為日震數七故七日得者也象曰震來厲"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三震蘇蘇震行无眚象曰震蘇蘇位不當也",
+      "start_char": 1226,
+      "end_char": 1305,
+      "char_count": 77,
+      "line_count": 7,
+      "preview": "六三震蘇蘇震行无眚象曰震蘇蘇位不當也虞翻曰死而復生稱蘇三死坤中動出得正震為生故蘇蘇坎為眚三出得正坎象不見故无眚春秋𫝊曰晉獲秦諜六日而蘇也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四震遂泥",
+      "start_char": 1305,
+      "end_char": 1388,
+      "char_count": 81,
+      "line_count": 9,
+      "preview": "九四震遂泥虞翻曰坤土得雨為泥位在坎中故遂泥也象曰震遂泥未光也虞翻曰在坎隂中與屯五同義故未光也"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五震往來厲",
+      "start_char": 1388,
+      "end_char": 1546,
+      "char_count": 156,
+      "line_count": 19,
+      "preview": "六五震往來厲虞翻曰往謂乘陽來謂應隂失位乘剛故往來厲也億无喪有事虞翻曰坤為喪也事謂祭祀之事出而體隨王享于西山則可以守宗廟社稷為祭主故无喪有事也象曰震往來厲危行也虞翻曰乘剛山頂故危行也其事在中大无"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六震索索視矍矍",
+      "start_char": 1546,
+      "end_char": 1846,
+      "char_count": 300,
+      "line_count": 35,
+      "preview": "上六震索索視矍矍虞翻曰上謂四也欲之三隔坎故震索索三已動應在離故矍矍者也征凶震不于其躬于其鄰无咎婚媾有言虞翻曰上得位震為征故征凶四變時坤為躬鄰謂五也四上之五震東兊西故稱鄰之五得正故不於其躬於其鄰"
+    }
+  ]
+}

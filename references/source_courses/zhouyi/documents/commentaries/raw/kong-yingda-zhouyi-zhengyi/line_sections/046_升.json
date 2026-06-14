@@ -1,0 +1,106 @@
+{
+  "source_id": "kong-yingda-zhouyi-zhengyi",
+  "source_title": "孔颖达《周易正义》/《周易注疏》",
+  "order": 46,
+  "name": "升",
+  "excerpt_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/by_hexagram/046_升.md",
+  "section_file": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/046_升.md",
+  "section_json": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/line_sections/046_升.json",
+  "kanripo_repo": "KR1a0007",
+  "kanripo_file": "KR1a0007_026.txt",
+  "raw_txt": "documents/commentaries/raw/kong-yingda-zhouyi-zhengyi/kanripo/KR1a0007_026.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易正義/46升",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 278,
+      "char_count": 276,
+      "line_count": 17,
+      "preview": "䷭(巽下/坤上)升元亨用見大人勿恤注巽順可以升陽爻不當尊位无嚴剛之正則未免於憂故用見大人乃勿恤也南征吉注以柔之南則麗乎大眀也音義(升式陵反序卦云/上也上音時掌反)(鄭本作昇馬云髙也震宫/四世卦"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰柔以時升注柔以其時乃得升也巽而順剛中而",
+      "start_char": 278,
+      "end_char": 605,
+      "char_count": 325,
+      "line_count": 19,
+      "preview": "彖曰柔以時升注柔以其時乃得升也巽而順剛中而應是以大亨注純柔則不能自升剛亢則物不從既以時升又巽而順剛中而應以此而升故得大亨用見大人勿恤有慶也南征吉志行也注巽順以升至于大眀志行之謂也疏(正義曰柔以"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰地中生木升君子以順德積小以高大音義(順如/字王)",
+      "start_char": 605,
+      "end_char": 782,
+      "char_count": 175,
+      "line_count": 9,
+      "preview": "象曰地中生木升君子以順德積小以高大音義(順如/字王)(肅同本又作慎師同徳姚本作/得以髙大本或作以成髙大)疏(正義曰地中生木升/者地中生木始於細)(微以至髙大故為升象也君子以順徳積小以髙大者/地"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六允升大吉注允當也巽卦三爻皆升者也雖无其",
+      "start_char": 782,
+      "end_char": 983,
+      "char_count": 199,
+      "line_count": 13,
+      "preview": "初六允升大吉注允當也巽卦三爻皆升者也雖无其應處升之初與九二九三合志俱升當升之時升必大得是以大吉也象曰允升大吉上合志也音義(當如字/下同)疏(正義曰允升大吉者允當也巽卦三爻皆應升上而/二三有應於"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二孚乃利用禴无咎注與五為應往必見任體夫剛",
+      "start_char": 983,
+      "end_char": 1168,
+      "char_count": 183,
+      "line_count": 11,
+      "preview": "九二孚乃利用禴无咎注與五為應往必見任體夫剛德進不求寵閑邪存誠志在大業故乃利用納約于神眀矣象曰九二之孚有喜也音義(邪似/嗟反)疏(正義曰孚乃/利用禴无咎)(者九二與五為應往升於五必見信任故曰孚二"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三升虛邑注履得其位以陽升隂以斯而舉莫之違",
+      "start_char": 1168,
+      "end_char": 1318,
+      "char_count": 148,
+      "line_count": 9,
+      "preview": "九三升虛邑注履得其位以陽升隂以斯而舉莫之違距故若升虛邑也象曰升虛邑无所疑也注往必得邑音義(虛如字空也徐去/餘反馬云丘也)疏(正義曰升虛邑者九三履得/其位升於上六上六體是隂)(柔不距於已若升空虚"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "六四王用亨于岐山吉无咎注處升之際下升而進可",
+      "start_char": 1318,
+      "end_char": 1589,
+      "char_count": 269,
+      "line_count": 17,
+      "preview": "六四王用亨于岐山吉无咎注處升之際下升而進可納而不可距也距下之進攘來自専則殃咎至焉若能不距而納順物之情以通庶志則得吉而无咎矣岐山之㑹順事之情无不納也象曰王用亨于岐山順事也音義(亨許庚反通也馬鄭陸"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五貞吉升階注升得尊位體柔而應納而不距任而",
+      "start_char": 1589,
+      "end_char": 1720,
+      "char_count": 129,
+      "line_count": 7,
+      "preview": "六五貞吉升階注升得尊位體柔而應納而不距任而不専故得貞吉升階而尊也象曰貞吉升階大得志也疏(正義曰貞吉升階者六五以柔居尊位納於九二不/自専權故得貞吉升階保其尊貴而踐阼矣故曰貞)(吉升階也象曰大得志"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六冥升利于不息之貞注處升之極進而不息者也",
+      "start_char": 1720,
+      "end_char": 1973,
+      "char_count": 253,
+      "line_count": 15,
+      "preview": "上六冥升利于不息之貞注處升之極進而不息者也進而不息故雖㝠猶升也故施於不息之正則可用於為物之主則喪矣終於不息消之道也象曰冥升在上消不富也注勞不可久也音義(冥覓經反闇昧之義也/注同又云日冥也喪息)"
+    }
+  ]
+}

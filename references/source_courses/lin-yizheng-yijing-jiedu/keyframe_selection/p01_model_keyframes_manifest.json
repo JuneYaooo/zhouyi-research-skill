@@ -1,0 +1,234 @@
+{
+  "lesson": "p01",
+  "candidate_interval_seconds": 60,
+  "candidate_count": 76,
+  "selected_count": 10,
+  "selected_dir": "keyframes_model_selected/p01",
+  "selected": [
+    {
+      "frame": "frame_0026.jpg",
+      "timestamp": "25:00",
+      "reason": "板书首次清晰展示乾卦六爻的结构与爻题（如初九等）",
+      "keywords": [
+        "乾卦",
+        "六爻",
+        "爻题"
+      ],
+      "selected_path": "keyframes_model_selected/p01/frame_0026.jpg"
+    },
+    {
+      "frame": "frame_0035.jpg",
+      "timestamp": "34:00",
+      "reason": "完整且清晰地呈现乾卦六个爻的名称排列，无讲者遮挡",
+      "keywords": [
+        "乾卦",
+        "初九",
+        "上九",
+        "爻位"
+      ],
+      "selected_path": "keyframes_model_selected/p01/frame_0035.jpg"
+    },
+    {
+      "frame": "frame_0043.jpg",
+      "timestamp": "42:00",
+      "reason": "讲者配合手势，明确标示出“天、人、地”三才结构与六爻的对应关系",
+      "keywords": [
+        "三才",
+        "天",
+        "人",
+        "地"
+      ],
+      "selected_path": "keyframes_model_selected/p01/frame_0043.jpg"
+    },
+    {
+      "frame": "frame_0048.jpg",
+      "timestamp": "47:00",
+      "reason": "本阶段板书内容最丰富的画面，右侧补充了额外的卦解分析文字",
+      "keywords": [
+        "卦解",
+        "板书完整"
+      ],
+      "selected_path": "keyframes_model_selected/p01/frame_0048.jpg"
+    },
+    {
+      "frame": "frame_0053.jpg",
+      "timestamp": "52:00",
+      "reason": "板书右侧展示两仪生四象的推演过程",
+      "keywords": [
+        "两仪",
+        "四象",
+        "推演"
+      ],
+      "selected_path": "keyframes_model_selected/p01/frame_0053.jpg"
+    },
+    {
+      "frame": "frame_0058.jpg",
+      "timestamp": "57:00",
+      "reason": "讲者在左侧板书六爻卦画并进行结构分组",
+      "keywords": [
+        "卦画",
+        "六爻",
+        "爻位"
+      ],
+      "selected_path": "keyframes_model_selected/p01/frame_0058.jpg"
+    },
+    {
+      "frame": "frame_0063.jpg",
+      "timestamp": "62:00",
+      "reason": "板书新增“册”字，开始讲解《易经》的文本载体",
+      "keywords": [
+        "册",
+        "文本载体"
+      ],
+      "selected_path": "keyframes_model_selected/p01/frame_0063.jpg"
+    },
+    {
+      "frame": "frame_0065.jpg",
+      "timestamp": "64:00",
+      "reason": "讲者绘制多条竖线代表竹简（册）的形象",
+      "keywords": [
+        "竹简",
+        "册",
+        "象形"
+      ],
+      "selected_path": "keyframes_model_selected/p01/frame_0065.jpg"
+    },
+    {
+      "frame": "frame_0069.jpg",
+      "timestamp": "68:00",
+      "reason": "板书增加“卷”字，对比竹简与帛书等不同载体形态",
+      "keywords": [
+        "卷",
+        "帛书",
+        "简帛"
+      ],
+      "selected_path": "keyframes_model_selected/p01/frame_0069.jpg"
+    },
+    {
+      "frame": "frame_0073.jpg",
+      "timestamp": "72:00",
+      "reason": "黑板呈现完整的“册”与“卷”展开状态的示意图形",
+      "keywords": [
+        "竹简",
+        "卷轴",
+        "书籍形态"
+      ],
+      "selected_path": "keyframes_model_selected/p01/frame_0073.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "selected": [
+        {
+          "frame": "frame_0026.jpg",
+          "timestamp": "25:00",
+          "reason": "板书首次清晰展示乾卦六爻的结构与爻题（如初九等）",
+          "keywords": [
+            "乾卦",
+            "六爻",
+            "爻题"
+          ]
+        },
+        {
+          "frame": "frame_0035.jpg",
+          "timestamp": "34:00",
+          "reason": "完整且清晰地呈现乾卦六个爻的名称排列，无讲者遮挡",
+          "keywords": [
+            "乾卦",
+            "初九",
+            "上九",
+            "爻位"
+          ]
+        },
+        {
+          "frame": "frame_0043.jpg",
+          "timestamp": "42:00",
+          "reason": "讲者配合手势，明确标示出“天、人、地”三才结构与六爻的对应关系",
+          "keywords": [
+            "三才",
+            "天",
+            "人",
+            "地"
+          ]
+        },
+        {
+          "frame": "frame_0048.jpg",
+          "timestamp": "47:00",
+          "reason": "本阶段板书内容最丰富的画面，右侧补充了额外的卦解分析文字",
+          "keywords": [
+            "卦解",
+            "板书完整"
+          ]
+        }
+      ],
+      "dropped_summary": "大量未选帧为无板书的纯讲者画面，或与已选关键帧的板书内容高度重复、仅有讲者动作变化。",
+      "success": true
+    },
+    {
+      "selected": [
+        {
+          "frame": "frame_0053.jpg",
+          "timestamp": "52:00",
+          "reason": "板书右侧展示两仪生四象的推演过程",
+          "keywords": [
+            "两仪",
+            "四象",
+            "推演"
+          ]
+        },
+        {
+          "frame": "frame_0058.jpg",
+          "timestamp": "57:00",
+          "reason": "讲者在左侧板书六爻卦画并进行结构分组",
+          "keywords": [
+            "卦画",
+            "六爻",
+            "爻位"
+          ]
+        },
+        {
+          "frame": "frame_0063.jpg",
+          "timestamp": "62:00",
+          "reason": "板书新增“册”字，开始讲解《易经》的文本载体",
+          "keywords": [
+            "册",
+            "文本载体"
+          ]
+        },
+        {
+          "frame": "frame_0065.jpg",
+          "timestamp": "64:00",
+          "reason": "讲者绘制多条竖线代表竹简（册）的形象",
+          "keywords": [
+            "竹简",
+            "册",
+            "象形"
+          ]
+        },
+        {
+          "frame": "frame_0069.jpg",
+          "timestamp": "68:00",
+          "reason": "板书增加“卷”字，对比竹简与帛书等不同载体形态",
+          "keywords": [
+            "卷",
+            "帛书",
+            "简帛"
+          ]
+        },
+        {
+          "frame": "frame_0073.jpg",
+          "timestamp": "72:00",
+          "reason": "黑板呈现完整的“册”与“卷”展开状态的示意图形",
+          "keywords": [
+            "竹简",
+            "卷轴",
+            "书籍形态"
+          ]
+        }
+      ],
+      "dropped_summary": "讲者站位变化但板书内容未见显著更新，或画面高度重复的冗余帧",
+      "success": true
+    }
+  ],
+  "candidate_source_note": "76 candidate frames were used during distillation but are not packaged in this runtime skill."
+}

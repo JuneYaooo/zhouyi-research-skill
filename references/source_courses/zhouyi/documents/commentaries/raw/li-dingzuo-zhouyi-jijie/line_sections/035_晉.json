@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 35,
+  "name": "晉",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/035_晉.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/035_晉.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/035_晉.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_007.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_007.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷07",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 122,
+      "char_count": 120,
+      "line_count": 11,
+      "preview": "䷢(坤下/離上)晉康侯用錫馬蕃庶晝日三接虞翻曰觀四之五晉進也坤為康康安也初動體屯震為侯故曰康侯震為馬坤為用故用錫馬艮為多坤為衆故繁庶離日在上故晝日三隂在下故三接矣"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰晉進也眀出地上順而麗乎大眀",
+      "start_char": 122,
+      "end_char": 495,
+      "char_count": 371,
+      "line_count": 39,
+      "preview": "彖曰晉進也眀出地上順而麗乎大眀崔憬曰渾天之義日從地出而升于天故曰眀出地上坤臣道也日君德也臣以功進君以恩接是以順而麗乎大眀雖一卦名晉而五爻為主故言柔進而上行也柔進而上行蜀才曰此本觀卦案九五降四六"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰眀出地上晉君子以自昭眀德",
+      "start_char": 495,
+      "end_char": 611,
+      "char_count": 114,
+      "line_count": 11,
+      "preview": "象曰眀出地上晉君子以自昭眀德鄭𤣥曰地雖生萬物日出於上其功乃著故君子法之而以眀自昭其德○虞翻曰君子謂觀乾乾為德坤為自離為眀乾五動已離日自照故以自昭眀德也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六晉如摧如貞吉罔孚裕无咎",
+      "start_char": 611,
+      "end_char": 766,
+      "char_count": 153,
+      "line_count": 17,
+      "preview": "初六晉如摧如貞吉罔孚裕无咎虞翻曰晉進摧憂愁也應在四故晉如失位故摧如動得位故貞吉應離為罔四坎稱孚坤弱為裕欲四之五成巽初受其命故无咎也象曰晉如摧如獨行正也虞翻曰初動震為行初一稱獨也裕无咎未受命也虞"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二晉如愁如貞吉",
+      "start_char": 766,
+      "end_char": 925,
+      "char_count": 157,
+      "line_count": 17,
+      "preview": "六二晉如愁如貞吉虞翻曰坎為應在坎上故愁如得位處中故貞吉也受兹介福于其王母虞翻曰乾為介福艮為手坤為虛故稱受介大也謂五已正中乾為王坤為母故受兹介福于其王母象曰受兹介福以中正也九家易曰五動得正中故二"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "六三衆允悔亡",
+      "start_char": 925,
+      "end_char": 1036,
+      "char_count": 109,
+      "line_count": 13,
+      "preview": "六三衆允悔亡虞翻曰坤為衆允信也土性信故衆允三失正與上易位則悔亡故象曰上行也此則成小過小過故有飛鳥之象焉臼杵之利見鼫鼠出入坎穴蓋取諸此也象曰衆允之志上行也虞翻曰坎為志三之上成震故曰上行也"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四晉如鼫鼠貞厲",
+      "start_char": 1036,
+      "end_char": 1212,
+      "char_count": 174,
+      "line_count": 17,
+      "preview": "九四晉如鼫鼠貞厲九家易曰鼫鼠喻貪謂四也體離欲升體坎欲降游不度瀆不出坎也飛不上屋不至上也緣不極木不出離也穴不掩身五坤薄也走不先足外震在下也五伎皆劣四爻當之故曰晉如鼫鼠也象曰鼫鼠貞厲位不當也翟𤣥曰"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五悔亡矢得勿恤往吉无不利",
+      "start_char": 1212,
+      "end_char": 1365,
+      "char_count": 151,
+      "line_count": 15,
+      "preview": "六五悔亡矢得勿恤往吉无不利荀爽曰五從坤動而來為離離者射出故曰矢得隂居尊位故有悔也以中盛眀光照四海故悔亡勿恤吉无不利也象曰矢得勿恤往有慶也虞翻曰動之乾乾為慶也矢古誓字誓信也勿无䘏憂也五變得正坎象"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九晉其角",
+      "start_char": 1365,
+      "end_char": 1586,
+      "char_count": 221,
+      "line_count": 25,
+      "preview": "上九晉其角虞翻曰五已變之乾為首位在首上稱角故晉其角也維用伐邑厲吉无咎貞吝虞翻曰坤為邑動成震而體師象坎為心故維用伐邑得位乘五故厲吉无咎而貞吝矣象曰維用伐邑道未光也荀爽曰陽雖在上動入㝠逸故道未光也"
+    }
+  ]
+}

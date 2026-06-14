@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 49,
+  "name": "革",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/049_革.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/049_革.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/049_革.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_010.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_010.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷10",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 174,
+      "char_count": 172,
+      "line_count": 17,
+      "preview": "䷰(離下/兑上)革鄭𤣥曰革改也水火相息而更用事猶王者受命改正朔易服色故謂之革也已日乃孚元亨利貞悔亡虞翻曰遯上之初與蒙旁通悔亡謂四也四失正動得位故悔亡離為日孚謂坎四動體離五在坎中故已日乃孚以成旣"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰革水火相息",
+      "start_char": 174,
+      "end_char": 682,
+      "char_count": 506,
+      "line_count": 55,
+      "preview": "彖曰革水火相息虞翻曰息長也離為火兊為水繋曰潤之以風雨風巽雨兌也四革之正坎見故獨於此稱水也二女同居其志不相得曰革虞翻曰二女離兌體同人象蒙艮為居故二女同居四變體兩坎象二女有志離火志上兌水志下故其志"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰澤中有火革",
+      "start_char": 682,
+      "end_char": 822,
+      "char_count": 138,
+      "line_count": 15,
+      "preview": "象曰澤中有火革崔憬曰火就燥澤資溼二物不相得終宜易之故曰澤中有火革也君子以治厯眀時虞翻曰君子遯乾也厯象謂日月星辰也離為眀坎為月離為日蒙艮為星四動成坎離日月得正天地革而四時成故君子以治厯眀時也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初九鞏用黃牛之革",
+      "start_char": 822,
+      "end_char": 941,
+      "char_count": 117,
+      "line_count": 13,
+      "preview": "初九鞏用黃牛之革干寳曰鞏固也離為牝牛離爻本坤黃牛之象也在革之初而无應據未可以動故曰鞏用黄牛之革此喻文王雖有聖德天下歸周三分有二而服事殷其義也象曰鞏用黃牛不可以有為也虞翻曰得位无應動而必凶故不可"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "六二已日乃革之征吉无咎",
+      "start_char": 941,
+      "end_char": 1115,
+      "char_count": 172,
+      "line_count": 17,
+      "preview": "六二已日乃革之征吉无咎荀爽曰日以喻君也謂五已居位為君二乃革意去三應五故曰已日乃革之上行應五去卑事尊故曰征吉无咎也象曰已日革之行有嘉也崔憬曰得位以正居中有應則是湯武行善桀紂行惡各終其日然後革之故"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三征凶貞厲",
+      "start_char": 1115,
+      "end_char": 1429,
+      "char_count": 312,
+      "line_count": 31,
+      "preview": "九三征凶貞厲荀爽曰三應於上欲往應之為隂所乘故曰征凶若正居三而據二隂則五來危之故曰貞厲也革言三就有孚翟𤣥曰言三就上二陽乾得共有信據於二隂故曰革言三就有孚於二矣象曰革言三就又何之矣崔憬曰雖得位以正"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四悔亡有孚改命吉",
+      "start_char": 1429,
+      "end_char": 1676,
+      "char_count": 245,
+      "line_count": 25,
+      "preview": "九四悔亡有孚改命吉虞翻曰革而當其悔乃亡孚謂五也巽為命四動五坎改巽故改命吉四乾為君進退无恒在離焚棄體大過死傳以比桀紂湯武革命順天應人故改命吉也象曰改命之吉信志也虞翻曰四動成坎故信志也○干寳曰爻入"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "九五大人虎變未占有孚",
+      "start_char": 1676,
+      "end_char": 1891,
+      "char_count": 213,
+      "line_count": 21,
+      "preview": "九五大人虎變未占有孚虞翻曰乾為大人謂五也蒙坤為虎變傳論湯武以坤臣為君占視也離為占四未之正五未在坎故未占有孚也○馬融曰大人虎變虎變威德折衝萬里望風而信以喻舜舞干羽而有苖自服周公修文德越裳獻雉故曰"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上六君子豹變",
+      "start_char": 1891,
+      "end_char": 2332,
+      "char_count": 441,
+      "line_count": 45,
+      "preview": "上六君子豹變虞翻曰蒙艮為君子為豹從乾而更故君子豹變也小人革面征凶居貞吉虞翻曰隂稱小人也面謂四革為離以順承五故小人革面乘陽失正故征凶得位故居貞吉蒙艮為居也象曰君子豹變其文蔚也陸績曰兊之陽爻稱虎隂"
+    }
+  ]
+}

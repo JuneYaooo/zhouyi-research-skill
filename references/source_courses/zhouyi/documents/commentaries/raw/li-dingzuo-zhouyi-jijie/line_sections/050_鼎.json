@@ -1,0 +1,106 @@
+{
+  "source_id": "li-dingzuo-zhouyi-jijie",
+  "source_title": "李鼎祚《周易集解》",
+  "order": 50,
+  "name": "鼎",
+  "excerpt_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/by_hexagram/050_鼎.md",
+  "section_file": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/050_鼎.md",
+  "section_json": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/line_sections/050_鼎.json",
+  "kanripo_repo": "KR1a0008",
+  "kanripo_file": "KR1a0008_010.txt",
+  "raw_txt": "documents/commentaries/raw/li-dingzuo-zhouyi-jijie/kanripo/KR1a0008_010.txt",
+  "source_url": "https://zh.wikisource.org/wiki/周易集解_(四庫全書本)/卷10",
+  "section_count": 9,
+  "sections": [
+    {
+      "section_id": "guaci",
+      "label": "卦辞与卦名",
+      "heading": "",
+      "start_char": 0,
+      "end_char": 150,
+      "char_count": 148,
+      "line_count": 15,
+      "preview": "䷱(巽下/離上)鼎鄭𤣥曰鼎象也卦有木火之用互體乾兌乾為金兌為澤澤鍾金而含水爨以木火鼎亨孰物之象鼎亨孰以養人猶聖君興仁義之道以教天下也故謂之鼎矣元吉亨虞翻曰大壯上之初與屯旁通天地交柔進上行得中應"
+    },
+    {
+      "section_id": "tuan",
+      "label": "彖传",
+      "heading": "彖曰鼎象也以木巽火亨飪也",
+      "start_char": 150,
+      "end_char": 706,
+      "char_count": 554,
+      "line_count": 55,
+      "preview": "彖曰鼎象也以木巽火亨飪也荀爽曰震入離下中有乾象木火在外金在其内鼎鑊烹飪之象也○虞翻曰六十四卦皆觀繫辭而獨於鼎言象何也象事知器故獨言象也○九家易曰鼎言象者卦也木火互有乾兌乾金兌澤澤者水也爨以木火"
+    },
+    {
+      "section_id": "xiang",
+      "label": "象传",
+      "heading": "象曰木上有火鼎",
+      "start_char": 706,
+      "end_char": 832,
+      "char_count": 124,
+      "line_count": 15,
+      "preview": "象曰木上有火鼎荀爽曰木火相因金在其間調和五味所以養人鼎之象也君子以正位凝命虞翻曰君子謂三也鼎五爻失正獨三得位故以正位凝成也體姤謂隂始凝初巽為命故君子以正位凝命也"
+    },
+    {
+      "section_id": "yao_1",
+      "label": "初爻",
+      "heading": "初六鼎顚趾",
+      "start_char": 832,
+      "end_char": 1046,
+      "char_count": 212,
+      "line_count": 25,
+      "preview": "初六鼎顚趾虞翻曰趾足也應在四大壯震為足折入大過大過顚也故鼎顚趾也利出否得妾以其子无咎虞翻曰初隂在下故否利出之四故曰利出兑為妾四變得正成震震為長子繼世守宗廟而為祭主故得妾以其子无咎矣象曰鼎顚趾未"
+    },
+    {
+      "section_id": "yao_2",
+      "label": "二爻",
+      "heading": "九二鼎有實我仇有疾不我能卽吉",
+      "start_char": 1046,
+      "end_char": 1204,
+      "char_count": 156,
+      "line_count": 17,
+      "preview": "九二鼎有實我仇有疾不我能卽吉虞翻曰二為實故鼎有實也坤為我謂四也二據四婦故相與為仇謂三變時四體坎坎為疾故我仇有疾四之二歴險二動得正故不我能卽吉象曰鼎有實愼所之也虞翻曰二變之正艮為慎我仇有疾終无尤"
+    },
+    {
+      "section_id": "yao_3",
+      "label": "三爻",
+      "heading": "九三鼎耳革其行塞雉膏不食",
+      "start_char": 1204,
+      "end_char": 1413,
+      "char_count": 207,
+      "line_count": 23,
+      "preview": "九三鼎耳革其行塞雉膏不食虞翻曰動成兩坎坎為耳而革在乾故鼎耳革初四變時震為行鼎以耳行伏坎震折而入乾故其行塞離為雉坎為膏初四已變三動體頤頤中无物離象不見故雉膏不食方雨虧悔終吉虞翻曰謂四已變三動成坤"
+    },
+    {
+      "section_id": "yao_4",
+      "label": "四爻",
+      "heading": "九四鼎折足覆公餗其形渥凶",
+      "start_char": 1413,
+      "end_char": 1647,
+      "char_count": 232,
+      "line_count": 23,
+      "preview": "九四鼎折足覆公餗其形渥凶虞翻曰謂四變時震為足足折入兊故鼎折足兌為形渥大形也鼎足折則公餗覆言不勝任象入大過死凶故鼎足折覆公餗其形渥凶○九家易曰鼎者三足一體猶三公承天子也三公謂調隂陽鼎謂調五味足折"
+    },
+    {
+      "section_id": "yao_5",
+      "label": "五爻",
+      "heading": "六五鼎黃耳金鉉利貞",
+      "start_char": 1647,
+      "end_char": 1889,
+      "char_count": 240,
+      "line_count": 23,
+      "preview": "六五鼎黃耳金鉉利貞虞翻曰離為黃三變坎為耳故鼎黃耳鉉謂三貫鼎兩耳乾為金故金鉉動而得正故利貞○干寳曰凡舉鼎者鉉也尚三公者王也金喻可貴中之美也故曰金鉉鉉鼎得其物施令得其道故曰利貞也象曰鼎黃耳中以為實"
+    },
+    {
+      "section_id": "yao_6",
+      "label": "上爻",
+      "heading": "上九鼎玉鉉大吉无不利",
+      "start_char": 1889,
+      "end_char": 2245,
+      "char_count": 356,
+      "line_count": 33,
+      "preview": "上九鼎玉鉉大吉无不利虞翻曰鉉謂三乾為玉鉉體大有上九自天祐之位貴據五三動承上故大吉无不利謂三虧悔應上成未濟雖不當位六位相應故剛柔節彖曰巽耳目聰眀為此九三發也○干寳曰玉又貴於金者凡烹飪之事自鑊升於"
+    }
+  ]
+}
